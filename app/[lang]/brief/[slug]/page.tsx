@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import { Ticker, Masthead, Footer } from "@/components/Chrome";
 import { Illo, topicIcon } from "@/components/Art";
 import { allItems, itemBySlug, fmtDate, loc, itemsByIsland } from "@/lib/data";
-import { isLang, LANGS, t, type Lang, pick, OG_LOCALE } from "@/lib/i18n";
+import { isLang, LANGS, t, type Lang, pick, OG_LOCALE, NEWSLETTER } from "@/lib/i18n";
 import { HitBeacon } from "@/components/HitBeacon";
 import { ArticleTracker } from "@/components/Analytics";
 import { MostRead } from "@/components/MostRead";
@@ -83,7 +83,7 @@ export default async function BriefPage({ params }: { params: Promise<{ lang: st
           </article>
           <aside className="side">
             <MostRead lang={lang} exclude={item.id} />
-            <div className="box dark">
+            {NEWSLETTER && <div className="box dark">
               <span className="k">{d.islands[item.island]} · {pick(lang, "Monday brief", "maandagbrief", "resumen del lunes")}</span>
               <h2>{pick(lang, "Every Monday: the five stories that matter.", "Elke maandag de vijf berichten die ertoe doen.", "Cada lunes: las cinco noticias que importan.")}</h2>
               <form action="/api/subscribe" method="post" style={{ display: "flex", flexDirection: "column", gap: 8 }}>
@@ -92,7 +92,7 @@ export default async function BriefPage({ params }: { params: Promise<{ lang: st
                 <input type="email" name="email" required placeholder="you@company.aw" aria-label={d.workEmail} />
                 <button type="submit">{d.subscribeShort}</button>
               </form>
-            </div>
+            </div>}
             <div className="box">
               <h2>{pick(lang, "Related", "Gerelateerd", "Relacionado")}</h2>
               {related.map((r) => (
