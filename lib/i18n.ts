@@ -1,3 +1,6 @@
+/** Monday newsletter is not offered yet; flip to true to show all sign-up spots again. */
+export const NEWSLETTER = false;
+
 export const LANGS = ["en", "nl", "es"] as const;
 export type Lang = (typeof LANGS)[number];
 export const ISLANDS = ["aruba", "curacao", "bonaire"] as const;
@@ -31,7 +34,7 @@ const dict = {
     source: "Source",
     alsoCovered: "Also covered by",
     threeIslands: "Three islands, three economies",
-    threeIslandsSub: "Each with its own feed and Monday brief",
+    threeIslandsSub: "Each with its own feed",
     open: "Open",
     latest: "Latest",
     today: "Today",
@@ -54,13 +57,13 @@ const dict = {
     minRead: "min read",
     published: "Published",
     islandSection: "Island section",
-    sourcesLine: (_n: number) => `Weekly brief every Monday.`,
+    sourcesLine: (_n: number) => `Updated every hour.`,
     aboutTitle: "About Negoshi",
     aboutSteps: [
       ["Focus", "Business, economy and politics of Aruba, Curaçao and Bonaire. Nothing else."],
-      ["Per island", "Each island has its own section and its own Monday brief. Pick one or all three."],
+      ["Per island", "Each island has its own section. Follow one or all three."],
       ["Three languages", "Every story in English, Dutch and Spanish."],
-      ["Every Monday", "The week's business news in your inbox before your first meeting."],
+      ["Every hour", "New stories as they happen, short and to the point."],
     ],
   },
   nl: {
@@ -81,7 +84,7 @@ const dict = {
     source: "Bron",
     alsoCovered: "Ook gemeld door",
     threeIslands: "Drie eilanden, drie economieën",
-    threeIslandsSub: "Elk met een eigen feed en een eigen maandagbrief",
+    threeIslandsSub: "Elk met een eigen feed",
     open: "Open",
     latest: "Laatste",
     today: "Vandaag",
@@ -104,13 +107,13 @@ const dict = {
     minRead: "min lezen",
     published: "Gepubliceerd",
     islandSection: "Eilandsectie",
-    sourcesLine: (_n: number) => `Wekelijkse brief elke maandag.`,
+    sourcesLine: (_n: number) => `Elk uur bijgewerkt.`,
     aboutTitle: "Over Negoshi",
     aboutSteps: [
       ["Focus", "Zaken, economie en politiek van Aruba, Curaçao en Bonaire. Verder niets."],
-      ["Per eiland", "Elk eiland heeft een eigen sectie en een eigen maandagbrief. Kies er één of alle drie."],
+      ["Per eiland", "Elk eiland heeft een eigen sectie. Volg er één of alle drie."],
       ["Drie talen", "Elk bericht in het Engels, Nederlands en Spaans."],
-      ["Elke maandag", "Het zakennieuws van de week in je inbox, voor je eerste afspraak."],
+      ["Elk uur", "Nieuwe berichten zodra ze er zijn, kort en to the point."],
     ],
   },
   es: {
@@ -131,7 +134,7 @@ const dict = {
     source: "Fuente",
     alsoCovered: "También publicado por",
     threeIslands: "Tres islas, tres economías",
-    threeIslandsSub: "Cada una con su propio feed y su resumen del lunes",
+    threeIslandsSub: "Cada una con su propio feed",
     open: "Abrir",
     latest: "Lo último",
     today: "Hoy",
@@ -154,13 +157,13 @@ const dict = {
     minRead: "min de lectura",
     published: "Publicado",
     islandSection: "Sección de la isla",
-    sourcesLine: (_n: number) => `Resumen semanal cada lunes.`,
+    sourcesLine: (_n: number) => `Actualizado cada hora.`,
     aboutTitle: "Sobre Negoshi",
     aboutSteps: [
       ["Enfoque", "Negocios, economía y política de Aruba, Curaçao y Bonaire. Nada más."],
-      ["Por isla", "Cada isla tiene su propia sección y su propio resumen del lunes. Elige una o las tres."],
+      ["Por isla", "Cada isla tiene su propia sección. Sigue una o las tres."],
       ["Tres idiomas", "Cada noticia en inglés, neerlandés y español."],
-      ["Cada lunes", "Las noticias de negocios de la semana en tu correo, antes de tu primera reunión."],
+      ["Cada hora", "Noticias nuevas en cuanto ocurren, breves y al grano."],
     ],
   },
 } as const;
