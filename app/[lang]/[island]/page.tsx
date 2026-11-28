@@ -4,7 +4,7 @@ import { Ticker, Masthead, Footer } from "@/components/Chrome";
 import { IslandLine } from "@/components/Art";
 import { FeedItem } from "@/components/Story";
 import { itemsByIsland, sourcesByIsland } from "@/lib/data";
-import { isIsland, isLang, ISLANDS, LANGS, t, type Lang, pick } from "@/lib/i18n";
+import { isIsland, isLang, ISLANDS, LANGS, t, type Lang, pick, NEWSLETTER } from "@/lib/i18n";
 import { Charts } from "@/components/Charts";
 import { MostRead } from "@/components/MostRead";
 
@@ -40,7 +40,7 @@ export default async function IslandPage({ params }: { params: Promise<{ lang: s
             <div className="s">{d.sourcesLine(sources.length)}</div>
           </div>
           <IslandLine island={island} className="shape" />
-          <a href={`/${lang}#subscribe`} className="btn">{d.subscribe}</a>
+          {NEWSLETTER && <a href={`/${lang}#subscribe`} className="btn">{d.subscribe}</a>}
         </div>
       </div>
       <div className="wrap filters">
@@ -64,7 +64,7 @@ export default async function IslandPage({ params }: { params: Promise<{ lang: s
           <aside className="side">
             <MostRead lang={lang} />
             <Charts lang={lang} island={island} />
-            <div className="box dark">
+            {NEWSLETTER && <div className="box dark">
               <span className="k">{d.islands[island]} · {pick(lang, "Monday brief", "maandagbrief", "resumen del lunes")}</span>
               <h2>{pick(lang, `Every Monday: the five stories that matter for business in ${d.islands[island]}.`, `Elke maandag: de vijf berichten die ertoe doen voor ${d.islands[island]}.`, `Cada lunes: las cinco noticias que importan para los negocios en ${d.islands[island]}.`)}</h2>
               <form action="/api/subscribe" method="post" style={{ display: "flex", flexDirection: "column", gap: 8 }}>
@@ -73,7 +73,7 @@ export default async function IslandPage({ params }: { params: Promise<{ lang: s
                 <input type="email" name="email" required placeholder="you@company.aw" aria-label={d.workEmail} />
                 <button type="submit">{d.subscribeShort}</button>
               </form>
-            </div>
+            </div>}
             <div className="box">
               <h2>{pick(lang, "Sponsored", "Partner", "Patrocinado")}</h2>
               <div style={{ height: 120, border: "1px dashed #cfcbc0", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 13, color: "var(--muted)" }}>
