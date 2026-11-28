@@ -1,6 +1,6 @@
 import { Logo } from "./Logo";
 import { MailArt } from "./Art";
-import { ISLANDS, LANGS, LANG_NAME, type Island, type Lang, t, extra, pick, LOCALE } from "@/lib/i18n";
+import { ISLANDS, LANGS, LANG_NAME, type Island, type Lang, t, extra, pick, LOCALE, NEWSLETTER } from "@/lib/i18n";
 import { indicatorLabel, liveIndicators } from "@/lib/data";
 
 export function Ticker({ lang }: { lang: Lang }) {
@@ -47,7 +47,7 @@ export function Masthead({ lang, island, path, geo }: { lang: Lang; island?: Isl
               <a key={l} href={`/${l}${path}`} hrefLang={l} className={lang === l ? "on" : ""}>{LANG_NAME[l]}</a>
             ))}
           </div>
-          <a href={`/${lang}#subscribe`} className="btn sub"><span className="long">{d.subscribe}</span><span className="short">{d.subscribeShort}</span></a>
+          {NEWSLETTER && <a href={`/${lang}#subscribe`} className="btn sub"><span className="long">{d.subscribe}</span><span className="short">{d.subscribeShort}</span></a>}
         </div>
       </div>
       <div className="wrap nav">
@@ -113,6 +113,7 @@ export function Footer({ lang }: { lang: Lang }) {
 }
 
 export function Newsletter({ lang }: { lang: Lang }) {
+  if (!NEWSLETTER) return null;
   const d = t(lang);
   return (
     <section className="nl" id="subscribe">
