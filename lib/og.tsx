@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { N_PATH } from "@/components/Logo";
 import { Illo, type IconKey } from "@/components/Art";
 
 export const OG_SIZE = { width: 1200, height: 630 };
@@ -75,9 +76,9 @@ export async function shareCard({ title, island, kicker, icon, seed }: { title: 
         <div style={{ flex: 1, display: "flex", flexDirection: "column", padding: "52px 48px 48px 56px", justifyContent: "space-between" }}>
           <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
             <svg width="48" height="48" viewBox="0 0 48 48">
-              <rect x="4" y="28" width="11" height="16" rx="2.5" fill="#1F5FBF" />
-              <rect x="18.5" y="17" width="11" height="27" rx="2.5" fill="#D9562B" />
-              <rect x="33" y="4" width="11" height="40" rx="2.5" fill="#0F8F7E" />
+              <rect width="48" height="48" rx="9" fill="#141415" />
+              <path d={N_PATH} fill="#fff" />
+              <rect x="35" y="30" width="7" height="7" fill="#F5C518" />
             </svg>
             <div style={{ display: "flex", alignItems: "flex-end", fontSize: 40, fontWeight: 700, color: INK, fontFamily: font ? "Fraunces" : undefined }}>
               Negoshi
