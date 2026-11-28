@@ -417,3 +417,20 @@ html body .wrap.page, html body .wrap.in, html body .wrap.inner, html body .wrap
 .chart table { border-collapse: collapse; margin-top: 6px; width: 100%; }
 .chart th, .chart td { text-align: right; padding: 2px 6px; border-bottom: 1px solid #eee9de; }
 .chart th:first-child, .chart td:first-child { text-align: left; }
+
+/* ---------- about: founder (28 Nov) ---------- */
+.founder { display: grid; grid-template-columns: 1fr; gap: 28px; margin: 8px 0 40px; }
+@media (min-width: 900px) { .founder { grid-template-columns: 280px 1fr; gap: 48px; } }
+.founder figure { margin: 0; }
+.founder img { width: 100%; height: auto; display: block; aspect-ratio: 2 / 3; object-fit: cover; background: var(--sand); }
+@media (max-width: 899px) { .founder img { max-width: 220px; } }
+.founder figcaption { display: flex; flex-direction: column; margin-top: 10px; }
+.founder figcaption b { font-family: var(--font-fraunces), serif; font-size: 18px; }
+.founder figcaption span { font-size: 13px; color: var(--muted); }
+.founder-text { max-width: 640px; }
+.founder-text p { font-size: 17px; line-height: 1.6; margin: 0 0 16px; }
+.founder-text .lede { font-family: var(--font-fraunces), serif; font-size: 24px; line-height: 1.35; font-weight: 600; }
+.founder-text h3 { font-family: var(--font-fraunces), serif; font-size: 20px; margin: 28px 0 10px; }
+.founder-text ul { margin: 0 0 18px; padding-left: 20px; font-size: 16px; line-height: 1.6; }
+.founder-text .muted { color: var(--muted); font-size: 15px; }
+.founder-text a { color: var(--ink); text-decoration: underline; }
