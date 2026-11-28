@@ -4,7 +4,7 @@ import { cookies, headers } from "next/headers";
 import { Ticker, Masthead, Footer, Newsletter } from "@/components/Chrome";
 import { Story, SkylineArt, BarsArt, LineArt, ParliamentArt, DocumentArt, PenArt, IslandLine } from "@/components/Story";
 import { allItems, allReports, bandIndicators, itemsByIsland, loc, relTime, sourcesByIsland, locReport, indicatorLabel } from "@/lib/data";
-import { isLang, ISLANDS, t, extra, type Lang, pick } from "@/lib/i18n";
+import { isLang, ISLANDS, t, extra, type Lang, pick, NEWSLETTER } from "@/lib/i18n";
 import { Charts } from "@/components/Charts";
 import { MostReadStrip } from "@/components/MostReadStrip";
 import { analysisFor } from "@/lib/analysis";
@@ -71,7 +71,7 @@ export default async function Home({ params, searchParams }: { params: Promise<{
                 </span>
               </a>
             ))}
-            <a className="more" href="#subscribe">{pick(lang, "Get this in your inbox every Monday →", "Elke maandag in je inbox →", "Recíbelo en tu correo cada lunes →")}</a>
+            {NEWSLETTER && <a className="more" href="#subscribe">{pick(lang, "Get this in your inbox every Monday →", "Elke maandag in je inbox →", "Recíbelo en tu correo cada lunes →")}</a>}
           </aside>
         </section>
 
