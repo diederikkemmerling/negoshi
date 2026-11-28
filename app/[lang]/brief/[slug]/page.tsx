@@ -6,6 +6,7 @@ import { Illo, topicIcon } from "@/components/Art";
 import { allItems, itemBySlug, fmtDate, loc, itemsByIsland } from "@/lib/data";
 import { isLang, LANGS, t, type Lang, pick, OG_LOCALE } from "@/lib/i18n";
 import { HitBeacon } from "@/components/HitBeacon";
+import { ArticleTracker } from "@/components/Analytics";
 import { MostRead } from "@/components/MostRead";
 
 export function generateStaticParams() {
@@ -53,6 +54,7 @@ export default async function BriefPage({ params }: { params: Promise<{ lang: st
             <div className="kicker"><span className={`tag-${item.island}`}>{d.islands[item.island]}</span><span className="sep">/</span><span style={{ color: "var(--muted)" }}>{d.topics[item.topic]}</span></div>
             <h1>{l.title}</h1>
             {!item.sample && <HitBeacon id={item.id} />}
+            {!item.sample && <ArticleTracker id={item.id} island={item.island} topic={item.topic} lang={lang} />}
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
               "@context": "https://schema.org", "@type": "NewsArticle", headline: l.title, description: l.standfirst, inLanguage: lang,
               datePublished: item.published_at, dateModified: item.published_at, articleSection: d.topics[item.topic],
