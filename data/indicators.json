@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T18:28:54.735Z",
+  "updated_at": "2026-11-29T18:52:23.785Z",
   "items": [
     {
       "id": "usd-eur",
@@ -14,7 +14,7 @@
       "value": "0.913",
       "period": "2026-11-27",
       "change": null,
-      "updated_at": "2026-11-28T18:28:54.735Z"
+      "updated_at": "2026-11-29T18:52:23.785Z"
     },
     {
       "id": "eur-awg",
@@ -29,7 +29,7 @@
       "value": "1.961",
       "period": "2026-11-27",
       "change": null,
-      "updated_at": "2026-11-28T18:28:54.735Z"
+      "updated_at": "2026-11-29T18:52:23.785Z"
     },
     {
       "id": "usd-cop",
@@ -42,9 +42,9 @@
       "note_en": null,
       "note_nl": null,
       "value": "3,575",
-      "period": "2026-11-28",
+      "period": "2026-11-29",
       "change": null,
-      "updated_at": "2026-11-28T18:28:54.735Z"
+      "updated_at": "2026-11-29T18:52:23.785Z"
     },
     {
       "id": "brent",
@@ -59,7 +59,7 @@
       "value": "91.80",
       "period": "2026-11-24",
       "change": null,
-      "updated_at": "2026-11-28T18:28:54.735Z"
+      "updated_at": "2026-11-29T18:52:23.785Z"
     },
     {
       "id": "cpi-aw",
@@ -88,7 +88,7 @@
       "value": "1.5",
       "period": "Sep 2026",
       "change": null,
-      "updated_at": "2026-11-28T18:28:54.735Z"
+      "updated_at": "2026-11-29T18:52:23.785Z"
     },
     {
       "id": "arrivals-aw",
