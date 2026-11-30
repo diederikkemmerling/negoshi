@@ -1,0 +1,32 @@
+name: Negoshi photos
+
+on:
+  schedule:
+    - cron: "23 9 * * *" # daily, 09:23 UTC (05:23 Aruba)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pipeline
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --no-audit --no-fund sharp
+      - name: Sync photos from Drive
+        run: node scripts/photos.mjs
+      - name: Commit
+        run: |
+          git config user.name "negoshi-bot"
+          git config user.email "bot@negoshi.news"
+          git add public/photos data/photos.json
+          git diff --cached --quiet || (git commit -m "photos: sync from Drive" && git pull --rebase && git push)
