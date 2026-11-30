@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:06:39.075Z",
+ "updated": "2026-11-30T14:20:49.017Z",
  "photos": [
   {
    "id": "1-Il9YYn33XKe9Q190wgfvLVpmocwzFK-",
@@ -10,12 +10,6 @@
   {
    "id": "1UgQxqdDM9aldKTTJOcLZq3pUVhdVgyly",
    "file": "algemeen-geld2.jpg",
-   "island": "algemeen",
-   "subject": "geld"
-  },
-  {
-   "id": "1yLN76th6EC4OqS9-J5J1ZpP8BihdcPQM",
-   "file": "algemeen-geld3.jpg",
    "island": "algemeen",
    "subject": "geld"
   },
@@ -100,12 +94,6 @@
   {
    "id": "1ocTHbEj8ak_NPQ7Y47b0rcBZTEp5VIVB",
    "file": "aruba-energie1.jpg",
-   "island": "aruba",
-   "subject": "energie"
-  },
-  {
-   "id": "1rHv61Jbgl12hbzuXa8VSmHll-3lS9H2z",
-   "file": "aruba-energie2.jpg",
    "island": "aruba",
    "subject": "energie"
   },
@@ -424,6 +412,12 @@
   {
    "id": "1vwJuN2p8rbe9-Dq7yJC4me9HnvNYaEhC",
    "file": "aruba-vliegveld5.jpg",
+   "island": "aruba",
+   "subject": "vliegveld"
+  },
+  {
+   "id": "1rHv61Jbgl12hbzuXa8VSmHll-3lS9H2z",
+   "file": "aruba-vliegveld6.jpg",
    "island": "aruba",
    "subject": "vliegveld"
   },
