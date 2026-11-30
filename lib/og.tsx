@@ -64,7 +64,7 @@ function svgUri(node: React.ReactElement) {
   return `data:image/svg+xml;base64,${Buffer.from(svg).toString("base64")}`;
 }
 
-export async function shareCard({ title, island, kicker, icon, seed }: { title: string; island: string; kicker: string; icon: IconKey; seed: string }) {
+export async function shareCard({ title, island, kicker, icon, seed, photo }: { title: string; island: string; kicker: string; icon: IconKey; seed: string; photo?: string }) {
   const isl = ISLAND[island] || ISLAND.abc;
   const font = await fraunces();
   const size = title.length > 110 ? 46 : title.length > 80 ? 52 : title.length > 55 ? 60 : 68;
@@ -99,10 +99,17 @@ export async function shareCard({ title, island, kicker, icon, seed }: { title: 
             negoshi.news
           </div>
         </div>
-        <div style={{ width: 470, height: "100%", display: "flex", alignItems: "center", justifyContent: "center", paddingRight: 24 }}>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={art} width={460} height={460} alt="" />
-        </div>
+        {photo ? (
+          <div style={{ width: 500, height: "100%", display: "flex" }}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={photo} width={500} height={630} alt="" style={{ objectFit: "cover" }} />
+          </div>
+        ) : (
+          <div style={{ width: 470, height: "100%", display: "flex", alignItems: "center", justifyContent: "center", paddingRight: 24 }}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={art} width={460} height={460} alt="" />
+          </div>
+        )}
       </div>
     ),
     { ...OG_SIZE, fonts: font ? [{ name: "Fraunces", data: font, weight: 700, style: "normal" }] : undefined, headers: { "Cache-Control": "public, max-age=86400, s-maxage=604800" } },
