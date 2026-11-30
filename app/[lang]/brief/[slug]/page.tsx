@@ -3,6 +3,8 @@ import { connection } from "next/server";
 import type { Metadata } from "next";
 import { Ticker, Masthead, Footer } from "@/components/Chrome";
 import { Illo, topicIcon } from "@/components/Art";
+import { Cover } from "@/components/Cover";
+import { photoFor } from "@/lib/photos";
 import { allItems, itemBySlug, fmtDate, loc, itemsByIsland } from "@/lib/data";
 import { isLang, LANGS, t, type Lang, pick, OG_LOCALE, NEWSLETTER } from "@/lib/i18n";
 import { HitBeacon } from "@/components/HitBeacon";
@@ -58,14 +60,14 @@ export default async function BriefPage({ params }: { params: Promise<{ lang: st
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
               "@context": "https://schema.org", "@type": "NewsArticle", headline: l.title, description: l.standfirst, inLanguage: lang,
               datePublished: item.published_at, dateModified: item.published_at, articleSection: d.topics[item.topic],
-              image: [`https://negoshi.news/${lang}/brief/${item.slug}/opengraph-image`],
+              image: [...(photoFor(item) ? [`https://negoshi.news${photoFor(item)}`] : []), `https://negoshi.news/${lang}/brief/${item.slug}/opengraph-image`],
               mainEntityOfPage: `https://negoshi.news/${lang}/brief/${item.slug}`,
               author: { "@type": "Organization", name: "Negoshi", url: "https://negoshi.news" },
               publisher: { "@type": "Organization", name: "Negoshi", logo: { "@type": "ImageObject", url: "https://negoshi.news/icon.svg" } },
             }).replace(/</g, "\\u003c") }} />
             <p className="standfirst">{l.standfirst}</p>
             <div className="art">
-              <Illo icon={topicIcon(item.topic)} island={item.island} seed={item.slug} ratio="wide" />
+              <Cover item={item} eager fallback={<Illo icon={topicIcon(item.topic)} island={item.island} seed={item.slug} ratio="wide" />} />
             </div>
             <div className="byline">
               <span style={{ display: "flex", alignItems: "center", gap: 8 }}><span className="n">N</span><b style={{ color: "var(--ink)" }}>{d.negoshiBrief}</b></span>
