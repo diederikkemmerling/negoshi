@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { Cover } from "@/components/Cover";
 import { connection } from "next/server";
 import { cookies, headers } from "next/headers";
 import { Ticker, Masthead, Footer, Newsletter } from "@/components/Chrome";
@@ -46,7 +47,7 @@ export default async function Home({ params, searchParams }: { params: Promise<{
         <section className="hero">
           <article className="lead">
             <div className="art">
-              <SkylineArt island={lead.island} seed={lead.slug} />
+              <Cover item={lead} eager fallback={<SkylineArt island={lead.island} seed={lead.slug} />} />
               <div className="pill">
                 <span className="pill-y">{d.leadStory}</span>
                 <span className="pill-k">{d.islands[lead.island]} · {d.topics[lead.topic]}</span>
@@ -115,7 +116,7 @@ export default async function Home({ params, searchParams }: { params: Promise<{
             return (
               <div className="col" key={topic} id={topic}>
                 <h2 className="label-h">{d.topics[topic]}</h2>
-                {list[0] && <Story item={list[0]} lang={lang} big art={<Art island={list[0].island} seed={list[0].slug} />} />}
+                {list[0] && <Story item={list[0]} lang={lang} big art={<Cover item={list[0]} fallback={<Art island={list[0].island} seed={list[0].slug} />} />} />}
                 {list.slice(1, 5).map((it) => <Story key={it.id} item={it} lang={lang} />)}
               </div>
             );
