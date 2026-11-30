@@ -23,10 +23,16 @@ const message = `${ISLAND[item.island] || ""} | ${item.title}\n\n${item.standfir
 console.log(`${item.reason}: ${item.title}\n${item.url}`);
 if (DRY) process.exit(0);
 
-const r = await fetch(`https://graph.facebook.com/v23.0/me/feed`, {
+// FB_PAGE_TOKEN is a system-user token; exchange it for the Page's own token, then post as the Page.
+const PAGE_ID = process.env.FB_PAGE_ID || "1530900640097334";
+const pr = await fetch(`https://graph.facebook.com/v23.0/${PAGE_ID}?fields=access_token`, { headers: { authorization: `Bearer ${TOKEN}` } });
+const page = await pr.json();
+const pageToken = page.access_token || TOKEN;
+if (!page.access_token) console.log("no page token returned, trying the given token directly:", page.error?.message || "");
+const r = await fetch(`https://graph.facebook.com/v23.0/${PAGE_ID}/feed`, {
   method: "POST",
   headers: { "content-type": "application/json" },
-  body: JSON.stringify({ message, link: item.url, access_token: TOKEN }),
+  body: JSON.stringify({ message, link: item.url, access_token: pageToken }),
 });
 const out = await r.json();
 if (!r.ok || out.error) { console.error("facebook error", out.error?.message || r.status); process.exit(1); }
