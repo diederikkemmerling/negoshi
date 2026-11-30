@@ -56,6 +56,118 @@
     }
   },
   {
+    "id": "71fdd7c4dc84",
+    "slug": "aruba-s-core-inflation-averages-1-2-over-the-past-12-months-cbs-says-71fdd7",
+    "island": "aruba",
+    "topic": "economy",
+    "published_at": "2026-11-29T21:27:02.000Z",
+    "source_id": "bondia",
+    "source_name": "Bon Dia Aruba",
+    "source_url": "https://www.bondia.com/cbs-aumento-di-12-porciento-di-inflacion-basico-den-ultimo-12-luna",
+    "also_covered": [],
+    "en": {
+      "title": "Aruba's core inflation averages 1.2% over the past 12 months, CBS says",
+      "standfirst": "Aruba's statistics bureau CBS reports that core inflation, which strips out energy and food, rose 1.2% in the 12 months to October 2026. Energy prices rose 2.8% and food prices 2.6% over the same period.",
+      "keypoints": [
+        "Core inflation (CPIC) rose 1.2% in the 12 months to October 2026, on an annual-average basis.",
+        "The energy index, covering electricity, water, gasoline and diesel, rose 2.8%.",
+        "The food index rose 2.6%, more than twice the core rate.",
+        "CPI data is used for wage indexation, converting GDP to real terms and setting inflation targets."
+      ],
+      "body": [
+        "CBS says the core consumer price index (CPIC) rose 1.2% in the 12 months to October 2026. The figure compares the average index level of the latest 12 months with that of the 12 months before, so it reflects a smoothed trend rather than a single month's move.",
+        "Over the same period, the energy index, which covers electricity, water, gasoline and diesel, rose 2.8%. Food prices rose 2.6%. Both categories are left out of the core measure because their prices tend to swing sharply, so they rose faster than the core figure.",
+        "CBS notes that economists often watch core inflation to judge medium- and long-term price trends and to guide monetary policy. It also lists three uses for the CPI: adjusting wages for lost purchasing power through indexation, converting nominal GDP into real terms in the national accounts, and giving governments or central banks a basis for inflation targets."
+      ]
+    },
+    "nl": {
+      "title": "Kerninflatie Aruba gemiddeld 1,2% over afgelopen 12 maanden, meldt CBS",
+      "standfirst": "Het statistiekbureau CBS meldt dat de kerninflatie, exclusief energie en voedsel, in de 12 maanden tot oktober 2026 met 1,2% steeg. Energie werd 2,8% duurder en voedsel 2,6%.",
+      "keypoints": [
+        "De kerninflatie (CPIC) steeg met 1,2% in de 12 maanden tot oktober 2026, op basis van jaargemiddelden.",
+        "De energie-index, met elektriciteit, water, benzine en diesel, steeg met 2,8%.",
+        "De voedselindex steeg met 2,6%, ruim het dubbele van de kerninflatie.",
+        "De CPI dient voor loonindexering, omrekening van bbp naar reële termen en inflatiedoelen."
+      ],
+      "body": [
+        "Volgens het CBS steeg de kernconsumentenprijsindex (CPIC) met 1,2% in de 12 maanden tot oktober 2026. Daarvoor wordt het gemiddelde indexniveau van de laatste 12 maanden vergeleken met dat van de 12 maanden daarvoor. Het cijfer toont dus een afgevlakte trend en geen maandelijkse schommeling.",
+        "In dezelfde periode steeg de energie-index, met elektriciteit, water, benzine en diesel, met 2,8%. Voedsel werd 2,6% duurder. Beide categorieën vallen buiten de kerninflatie omdat hun prijzen sterk kunnen schommelen. Ze stegen sneller dan het kerncijfer.",
+        "Het CBS wijst erop dat economen kerninflatie vaak volgen om de prijsontwikkeling op middellange en lange termijn en het monetaire beleid te beoordelen. Ook noemt het drie toepassingen van de CPI: werknemers compenseren voor koopkrachtverlies via indexering, het bbp in de nationale rekeningen van nominaal naar reëel omzetten, en een grondslag bieden voor inflatiedoelen van overheden of centrale banken."
+      ]
+    },
+    "es": {
+      "title": "La inflación básica de Aruba promedia 1,2% en los últimos 12 meses, según el CBS",
+      "standfirst": "La oficina de estadísticas CBS informa que la inflación básica, que excluye energía y alimentos, subió 1,2% en los 12 meses a octubre de 2026. La energía se encareció 2,8% y los alimentos 2,6%.",
+      "keypoints": [
+        "La inflación básica (CPIC) subió 1,2% en los 12 meses a octubre de 2026, en promedio anual.",
+        "El índice de energía, que incluye electricidad, agua, gasolina y diésel, subió 2,8%.",
+        "El índice de alimentos subió 2,6%, más del doble de la inflación básica.",
+        "El IPC sirve para indexar salarios, convertir el PIB a términos reales y fijar metas de inflación."
+      ],
+      "body": [
+        "Según el CBS, el índice básico de precios al consumidor (CPIC) subió 1,2% en los 12 meses a octubre de 2026. La cifra compara el nivel promedio del índice de los últimos 12 meses con el de los 12 meses anteriores, por lo que refleja una tendencia suavizada y no un movimiento mensual.",
+        "En el mismo periodo, el índice de energía, que abarca electricidad, agua, gasolina y diésel, subió 2,8%. Los alimentos se encarecieron 2,6%. Ambas categorías quedan fuera de la inflación básica porque sus precios pueden variar mucho, y avanzaron más rápido que la cifra básica.",
+        "El CBS señala que muchos economistas siguen la inflación básica para evaluar la tendencia de precios a mediano y largo plazo y orientar la política monetaria. También menciona tres usos del IPC: compensar a los trabajadores por la pérdida de poder adquisitivo mediante la indexación, pasar el PIB de términos nominales a reales en las cuentas nacionales, y dar a gobiernos o bancos centrales una base para fijar metas de inflación."
+      ]
+    }
+  },
+  {
+    "id": "41211832fb3b",
+    "slug": "aruba-pilots-data-sharing-between-three-public-departments-under-privacy-safegua-412118",
+    "island": "aruba",
+    "topic": "politics",
+    "published_at": "2026-11-29T21:25:15.000Z",
+    "source_id": "bondia",
+    "source_name": "Bon Dia Aruba",
+    "source_url": "https://www.bondia.com/responsabilidad-den-un-mundo-di-data-digitalisa-digitalisacion-y-comparti-informacion-ta-mas-un-reto-legal-cu-tecnico",
+    "also_covered": [],
+    "en": {
+      "title": "Aruba pilots data sharing between three public departments under privacy safeguards",
+      "standfirst": "Aruba's government is testing how DIMAS, DIMP and the Census office can share data, with a joint technical and legal team setting the rules. Privacy experts at a Dutch Caribbean data conference said protection should shape research, not block it.",
+      "keypoints": [
+        "A pilot project links three public bodies: DIMAS, DIMP and Census.",
+        "A team of technical and legal staff will decide what data is shared and with whom.",
+        "Each resident is to receive a digital ID tied to their ID number, as well as digital signature validation.",
+        "Sharing data inside the Kingdom is complicated because partners are not all governed by the same privacy laws."
+      ],
+      "body": [
+        "Aruba is running a pilot to let three public departments, DIMAS, DIMP and Census, exchange information. Jeremy Erasmus, adviser at the Ministry of Innovation and head of the pilot committee on public-sector digitalisation and automation, said surveys show government bodies share too little with one another.",
+        "He said the existing digitalisation plan had to be adapted for artificial intelligence and risk, and that legal and technical staff now work together to decide what is shared. Departments have different priorities, mandates and laws. Aligning all actors is meant to keep the project from being tied to a single government term. One platform decision is a digital identity for each person, linked to their ID number, along with digital signature validation. The government also plans extra services for people unfamiliar with digital tools.",
+        "At the Dutch Caribbean Data Competence conference, privacy and banking security expert Sandy Odor argued that privacy frames responsible research rather than blocking it. He said data holders should first define the purpose, share only what is necessary and agree on applicable rules, since partners across the Kingdom are not all under the same privacy laws."
+      ]
+    },
+    "nl": {
+      "title": "Aruba test gegevensuitwisseling tussen drie overheidsdiensten met privacywaarborgen",
+      "standfirst": "De Arubaanse regering test hoe DIMAS, DIMP en het Census-bureau gegevens kunnen delen, onder leiding van een gezamenlijk technisch en juridisch team. Privacydeskundigen zeiden op een Dutch Caribbean-dataconferentie dat privacybescherming onderzoek moet vormgeven, niet blokkeren.",
+      "keypoints": [
+        "Een pilot verbindt drie overheidsorganen: DIMAS, DIMP en Census.",
+        "Een team van technische en juridische medewerkers bepaalt welke gegevens met wie worden gedeeld.",
+        "Elke inwoner krijgt een digitale identiteit gekoppeld aan het ID-nummer, plus validatie van digitale handtekeningen.",
+        "Gegevens delen binnen het Koninkrijk is lastig doordat niet alle partners dezelfde privacywetten kennen."
+      ],
+      "body": [
+        "Aruba voert een pilot uit waarin drie overheidsdiensten, DIMAS, DIMP en Census, informatie kunnen uitwisselen. Jeremy Erasmus, adviseur van het Ministerie van Innovatie en voorzitter van de pilotcommissie voor digitalisering en automatisering van de overheid, zei dat enquêtes laten zien dat overheidsorganen te weinig met elkaar delen.",
+        "Volgens hem moest het bestaande digitaliseringsplan worden aangepast aan kunstmatige intelligentie en risico's. Juridische en technische medewerkers bepalen nu samen welke gegevens worden gedeeld. Diensten hebben verschillende prioriteiten, mandaten en wetten. Door alle betrokkenen op één lijn te krijgen, moet het project niet aan één regeerperiode gebonden zijn. Eén besluit is een digitale identiteit per persoon, gekoppeld aan het ID-nummer, en validatie van digitale handtekeningen. De overheid wil ook extra dienstverlening voor mensen die niet vertrouwd zijn met digitale middelen.",
+        "Op de conferentie Dutch Caribbean Data Competence betoogde Sandy Odor, expert in bancaire beveiliging en privacy, dat privacy het kader voor verantwoord onderzoek vormt en het niet blokkeert. Dataverzamelaars moeten eerst het doel bepalen, alleen noodzakelijke gegevens delen en afspraken maken over de toepasselijke regels, omdat niet alle partners in het Koninkrijk onder dezelfde privacywetten vallen."
+      ]
+    },
+    "es": {
+      "title": "Aruba prueba el intercambio de datos entre tres departamentos públicos con salvaguardas de privacidad",
+      "standfirst": "El Gobierno de Aruba prueba cómo DIMAS, DIMP y la oficina del Censo pueden compartir datos, con un equipo técnico y legal que fija las reglas. Expertos en privacidad dijeron en una conferencia de datos del Caribe neerlandés que la protección debe orientar la investigación, no bloquearla.",
+      "keypoints": [
+        "Un proyecto piloto conecta tres entidades públicas: DIMAS, DIMP y Censo.",
+        "Un equipo técnico y legal decidirá qué datos se comparten y con quién.",
+        "Cada residente recibirá una identidad digital ligada a su número de identificación, además de validación de firma digital.",
+        "Compartir datos dentro del Reino es complejo porque no todos los socios se rigen por las mismas leyes de privacidad."
+      ],
+      "body": [
+        "Aruba ejecuta un piloto para que tres departamentos públicos, DIMAS, DIMP y Censo, puedan intercambiar información. Jeremy Erasmus, asesor del Ministerio de Innovación y jefe de la comisión piloto de digitalización y automatización del sector público, dijo que las encuestas muestran que las entidades del Gobierno comparten muy poco entre sí.",
+        "Explicó que el plan de digitalización existente debió adaptarse a la inteligencia artificial y a los riesgos, y que personal legal y técnico decide ahora qué se comparte. Los departamentos tienen prioridades, mandatos y leyes distintos. Alinear a todos los actores busca que el proyecto no dependa de un solo periodo de gobierno. Una de las decisiones es dar a cada persona una identidad digital vinculada a su número de identificación, junto con la validación de firmas digitales. El Gobierno también prevé servicios adicionales para quienes no están familiarizados con lo digital.",
+        "En la conferencia Dutch Caribbean Data Competence, Sandy Odor, experto en seguridad y privacidad bancaria, sostuvo que la privacidad es el marco de una investigación responsable y no un obstáculo. Quien recopila datos debe definir primero el propósito, compartir solo lo necesario y acordar las reglas aplicables, pues no todos los socios del Reino se rigen por las mismas leyes de privacidad."
+      ]
+    }
+  },
+  {
     "id": "4933134b7695",
     "slug": "aruba-braces-for-visits-from-all-three-major-rating-agencies-in-early-2027-493313",
     "island": "aruba",
@@ -120,7 +232,9 @@
     "source_id": "masnoticia",
     "source_name": "Masnoticia",
     "source_url": "https://masnoticia.com/minister-geoffrey-wever-ta-fortalece-supervision-y-transparencia-di-23-compania-estatal/",
-    "also_covered": [],
+    "also_covered": [
+      "https://www.bondia.com/comunicado-di-gobierno-minister-geoffrey-wever-ta-fortalece-supervision-y-transparencia-di-23-compania-estatal"
+    ],
     "en": {
       "title": "Aruba adopts shareholding and dividend policy for its 23 state-owned companies",
       "standfirst": "Aruba's government has put a policy in place to oversee its stakes in 23 state companies more closely and to set clearer rules on dividends. Finance Minister Geoffrey Wever says the aim is better information, accountability and financial discipline.",
@@ -694,7 +808,8 @@
     "source_url": "https://www.curacao.nu/nieuws/economie/99082/zes-op-de-tien-terugbetalers-op-de-eilanden-heeft-betalingsachterstand-bij-duo-xq5b9e",
     "also_covered": [
       "https://www.bonaire.nu/nieuws/economie/99081/zes-op-de-tien-terugbetalers-op-de-eilanden-heeft-betalingsachterstand-bij-duo-qv2aed",
-      "https://www.aruba.nu/nieuws/economie/99075/zes-op-de-tien-terugbetalers-op-de-eilanden-heeft-betalingsachterstand-bij-duo"
+      "https://www.aruba.nu/nieuws/economie/99075/zes-op-de-tien-terugbetalers-op-de-eilanden-heeft-betalingsachterstand-bij-duo",
+      "https://www.bondia.com/seis-di-cada-dies-persona-cu-debe-duo-tin-pago-atrasa"
     ],
     "en": {
       "title": "Six in ten DUO student-debt repayers in the Dutch Caribbean are in arrears",
@@ -739,62 +854,6 @@
         "Los exestudiantes que viven en las islas del Caribe se atrasan mucho más en el pago de sus préstamos de estudio que los residentes en los Países Bajos. Según DUO, la agencia neerlandesa de financiación educativa, el 60% de sus deudores en las islas tiene pagos atrasados, frente al 15% en los Países Bajos europeos.",
         "La coordinadora para el Caribe, Monique Hoogerwerf, señala primero la información de ingresos. En los Países Bajos DUO la obtiene automáticamente de la administración tributaria; en las islas los deudores deben entregarla cada año. Pocos lo hacen y terminan pagando mensualmente más de lo que pueden. Otras causas son los préstamos múltiples, con servicios básicos como prioridad, y las cartas que llegan tarde. DUO intenta limitar los envíos a agencias de cobro e indica a los alguaciles, por ejemplo, no embargar un auto necesario para trabajar.",
         "La deuda también es mayor: en promedio unos 30.000 euros en las islas. DUO lo atribuye a que los estudiantes isleños cuentan menos con el apoyo familiar y, posiblemente, a que más abandonan sin diploma, con lo que la beca no se convierte en donación. Admite que no hay pruebas firmes de esto último. Recomienda pedir prestado solo lo necesario y mantener el contacto con DUO."
-      ]
-    }
-  },
-  {
-    "id": "b1d45c79f891",
-    "slug": "curacao-government-to-pay-civil-servants-an-8-compensation-at-end-of-december-b1d45c",
-    "island": "curacao",
-    "topic": "economy",
-    "published_at": "2026-11-28T08:00:00.000Z",
-    "source_id": "extra",
-    "source_name": "Extra",
-    "source_url": "https://extra.cw/fin-di-desember-lo-paga-8-na-amtenarnan",
-    "also_covered": [],
-    "en": {
-      "title": "Curaçao government to pay civil servants an 8% compensation at end of December",
-      "standfirst": "Curaçao's Minister of Personnel Affairs, Shalten Hato, has said the government will pay public employees an 8% compensation at the end of December 2026. The announcement gives a payment date for a measure that affects the public workforce.",
-      "keypoints": [
-        "The 8% compensation is due at the end of December 2026.",
-        "Minister of Personnel Affairs Shalten Hato made the announcement.",
-        "It applies to Curaçao's civil servants.",
-        "The visible text does not say how the payment is calculated or what it covers."
-      ],
-      "body": [
-        "Curaçao's government will pay civil servants a compensation of 8% at the end of December 2026. Minister of Personnel Affairs Shalten Hato announced the payment, according to local newspaper Extra.",
-        "The announcement sets a timeline for a payment that public employees have been waiting on. It also affects the government's cash needs in the final month of the year.",
-        "Only the opening of the article was publicly available. It does not show what the 8% is calculated on, whether it is a one-off or recurring payment, or which employee groups are covered. Those details should become clearer when the government publishes the full arrangement."
-      ]
-    },
-    "nl": {
-      "title": "Curaçaose regering betaalt ambtenaren eind december een compensatie van 8%",
-      "standfirst": "Minister van Personeelszaken Shalten Hato heeft aangekondigd dat de regering eind december 2026 een compensatie van 8% uitbetaalt aan overheidspersoneel. Daarmee is er een betaaldatum voor een maatregel die het overheidsapparaat raakt.",
-      "keypoints": [
-        "De compensatie van 8% wordt eind december 2026 uitbetaald.",
-        "Minister van Personeelszaken Shalten Hato deed de aankondiging.",
-        "De maatregel geldt voor ambtenaren van Curaçao.",
-        "Uit de zichtbare tekst blijkt niet hoe de betaling wordt berekend of wat ze dekt."
-      ],
-      "body": [
-        "De Curaçaose regering betaalt eind december 2026 een compensatie van 8% aan ambtenaren. Minister van Personeelszaken Shalten Hato maakte dit bekend, meldt de lokale krant Extra.",
-        "De aankondiging geeft een tijdpad voor een uitbetaling waarop overheidspersoneel wacht. Ook voor de overheidsfinanciën in de laatste maand van het jaar is het relevant.",
-        "Alleen het begin van het artikel was openbaar. Daaruit blijkt niet waarover de 8% wordt berekend, of het om een eenmalige of terugkerende betaling gaat, en welke groepen personeel eronder vallen. Dat zal duidelijker worden zodra de regering de volledige regeling bekendmaakt."
-      ]
-    },
-    "es": {
-      "title": "El Gobierno de Curazao pagará a los funcionarios una compensación del 8% a fines de diciembre",
-      "standfirst": "El ministro de Asuntos de Personal, Shalten Hato, anunció que el Gobierno pagará a los empleados públicos una compensación del 8% a fines de diciembre de 2026. El anuncio fija una fecha para una medida que afecta a la plantilla pública.",
-      "keypoints": [
-        "La compensación del 8% se pagará a fines de diciembre de 2026.",
-        "El anuncio lo hizo el ministro de Asuntos de Personal, Shalten Hato.",
-        "La medida aplica a los funcionarios de Curazao.",
-        "El texto visible no explica cómo se calcula el pago ni qué cubre."
-      ],
-      "body": [
-        "El Gobierno de Curazao pagará a los funcionarios una compensación del 8% a fines de diciembre de 2026. El ministro de Asuntos de Personal, Shalten Hato, hizo el anuncio, según el diario local Extra.",
-        "El anuncio fija un calendario para un pago que los empleados públicos esperaban. También es relevante para las finanzas públicas en el último mes del año.",
-        "Solo estuvo disponible el inicio del artículo. No se indica sobre qué base se calcula el 8%, si el pago es único o recurrente, ni qué grupos de empleados abarca. Estos detalles deberían aclararse cuando el Gobierno publique el arreglo completo."
       ]
     }
   },
@@ -851,6 +910,62 @@
         "El Consejo de Ministros de Curazao aprobó una estrategia para combatir el lavado de dinero en su reunión del jueves 26 de noviembre de 2026. En la misma sesión se aprobaron ajustes de tarifas.",
         "Los ministros también acordaron la forma de otorgar permisos a artistas internacionales que se presenten durante la temporada festiva y el período de Carnaval. Esto es relevante para los organizadores de eventos y para el sector de entretenimiento y turismo de la isla.",
         "El extracto disponible no ofrece detalles sobre el contenido de la estrategia contra el lavado de dinero, qué tarifas cambiarán ni en qué magnitud. Se espera más claridad cuando el Gobierno publique las decisiones completas."
+      ]
+    }
+  },
+  {
+    "id": "b1d45c79f891",
+    "slug": "curacao-government-to-pay-civil-servants-an-8-compensation-at-end-of-december-b1d45c",
+    "island": "curacao",
+    "topic": "economy",
+    "published_at": "2026-11-28T08:00:00.000Z",
+    "source_id": "extra",
+    "source_name": "Extra",
+    "source_url": "https://extra.cw/fin-di-desember-lo-paga-8-na-amtenarnan",
+    "also_covered": [],
+    "en": {
+      "title": "Curaçao government to pay civil servants an 8% compensation at end of December",
+      "standfirst": "Curaçao's Minister of Personnel Affairs, Shalten Hato, has said the government will pay public employees an 8% compensation at the end of December 2026. The announcement gives a payment date for a measure that affects the public workforce.",
+      "keypoints": [
+        "The 8% compensation is due at the end of December 2026.",
+        "Minister of Personnel Affairs Shalten Hato made the announcement.",
+        "It applies to Curaçao's civil servants.",
+        "The visible text does not say how the payment is calculated or what it covers."
+      ],
+      "body": [
+        "Curaçao's government will pay civil servants a compensation of 8% at the end of December 2026. Minister of Personnel Affairs Shalten Hato announced the payment, according to local newspaper Extra.",
+        "The announcement sets a timeline for a payment that public employees have been waiting on. It also affects the government's cash needs in the final month of the year.",
+        "Only the opening of the article was publicly available. It does not show what the 8% is calculated on, whether it is a one-off or recurring payment, or which employee groups are covered. Those details should become clearer when the government publishes the full arrangement."
+      ]
+    },
+    "nl": {
+      "title": "Curaçaose regering betaalt ambtenaren eind december een compensatie van 8%",
+      "standfirst": "Minister van Personeelszaken Shalten Hato heeft aangekondigd dat de regering eind december 2026 een compensatie van 8% uitbetaalt aan overheidspersoneel. Daarmee is er een betaaldatum voor een maatregel die het overheidsapparaat raakt.",
+      "keypoints": [
+        "De compensatie van 8% wordt eind december 2026 uitbetaald.",
+        "Minister van Personeelszaken Shalten Hato deed de aankondiging.",
+        "De maatregel geldt voor ambtenaren van Curaçao.",
+        "Uit de zichtbare tekst blijkt niet hoe de betaling wordt berekend of wat ze dekt."
+      ],
+      "body": [
+        "De Curaçaose regering betaalt eind december 2026 een compensatie van 8% aan ambtenaren. Minister van Personeelszaken Shalten Hato maakte dit bekend, meldt de lokale krant Extra.",
+        "De aankondiging geeft een tijdpad voor een uitbetaling waarop overheidspersoneel wacht. Ook voor de overheidsfinanciën in de laatste maand van het jaar is het relevant.",
+        "Alleen het begin van het artikel was openbaar. Daaruit blijkt niet waarover de 8% wordt berekend, of het om een eenmalige of terugkerende betaling gaat, en welke groepen personeel eronder vallen. Dat zal duidelijker worden zodra de regering de volledige regeling bekendmaakt."
+      ]
+    },
+    "es": {
+      "title": "El Gobierno de Curazao pagará a los funcionarios una compensación del 8% a fines de diciembre",
+      "standfirst": "El ministro de Asuntos de Personal, Shalten Hato, anunció que el Gobierno pagará a los empleados públicos una compensación del 8% a fines de diciembre de 2026. El anuncio fija una fecha para una medida que afecta a la plantilla pública.",
+      "keypoints": [
+        "La compensación del 8% se pagará a fines de diciembre de 2026.",
+        "El anuncio lo hizo el ministro de Asuntos de Personal, Shalten Hato.",
+        "La medida aplica a los funcionarios de Curazao.",
+        "El texto visible no explica cómo se calcula el pago ni qué cubre."
+      ],
+      "body": [
+        "El Gobierno de Curazao pagará a los funcionarios una compensación del 8% a fines de diciembre de 2026. El ministro de Asuntos de Personal, Shalten Hato, hizo el anuncio, según el diario local Extra.",
+        "El anuncio fija un calendario para un pago que los empleados públicos esperaban. También es relevante para las finanzas públicas en el último mes del año.",
+        "Solo estuvo disponible el inicio del artículo. No se indica sobre qué base se calcula el 8%, si el pago es único o recurrente, ni qué grupos de empleados abarca. Estos detalles deberían aclararse cuando el Gobierno publique el arreglo completo."
       ]
     }
   },
@@ -4417,58 +4532,58 @@
     }
   },
   {
-    "id": "9b0681ee72fe",
-    "slug": "curacao-mp-asks-where-the-2027-budget-funds-the-school-safety-law-9b0681",
+    "id": "20d600aba5b9",
+    "slug": "curacao-and-dominican-republic-open-door-to-possible-trade-agreements-20d600",
     "island": "curacao",
-    "topic": "politics",
+    "topic": "economy",
     "published_at": "2026-11-26T08:00:00.000Z",
     "source_id": "extra",
     "source_name": "Extra",
-    "source_url": "https://extra.cw/unda-den-presupuesto-2027-por-mira-fondo-pa-lei-di-seguridat-na-skol",
+    "source_url": "https://extra.cw/posibel-akuerdonan-komersial-korsou-i-republika-dominikana",
     "also_covered": [],
     "en": {
-      "title": "Curaçao MP asks where the 2027 budget funds the school safety law",
-      "standfirst": "MP Gilbert Doran wants to know whether the Education Ministry has set aside money in the 2027 budget to put the school safety law into practice.",
+      "title": "Curaçao and Dominican Republic open door to possible trade agreements",
+      "standfirst": "Curaçao's minister Middelhof and Dominican chancellor Bisonó have signalled willingness to deepen economic cooperation during a diplomatic mission to the Dominican Republic. Commercial agreements between the two countries are described as possible.",
       "keypoints": [
-        "Gilbert Doran is questioning the Education Ministry's 2027 budget.",
-        "His focus is funding for the school safety law.",
-        "He asks whether money is earmarked for activities at school level.",
-        "The full article is behind a paywall, so no amounts are available."
+        "Minister Middelhof is on a diplomatic mission in the Dominican Republic.",
+        "Middelhof and Chancellor Bisonó say they are open to closer economic cooperation.",
+        "Commercial agreements between Curaçao and the Dominican Republic are being floated as a possibility.",
+        "No specific sectors, terms or timelines have been published."
       ],
       "body": [
-        "Parliamentarian Gilbert Doran has raised a question in the 2027 budget debate: does the Ministry of Education's budget actually contain funds to carry out the school safety law?",
-        "According to the available excerpt, Doran wants to know whether the ministry has reserved money to roll out activities at school level. The question is whether the law will be backed by funding or remain a legal framework only.",
-        "The ministry's answer is not yet known. The source article is paywalled and no budget figures were available, so the scale of any allocation could not be confirmed. The outcome matters for schools, which would carry out the measures, and for the ministry's 2027 spending plans."
+        "Curaçao and the Dominican Republic have indicated they want to widen their economic ties. The signal came from Curaçao's minister Middelhof and Dominican chancellor Bisonó during Middelhof's diplomatic mission to the Caribbean country.",
+        "The reporting describes the talks as opening the door to commercial agreements, but it is not a confirmed deal. The available text does not say which sectors would be covered, what an agreement would contain or when one could be concluded.",
+        "The contact fits a wider pattern of Curaçao engaging the Dominican Republic, including separate talks on security and visas. For Curaçao businesses, any trade arrangement would matter for market access and for links in tourism, aviation and services. The next step is likely to be more detailed negotiations."
       ]
     },
     "nl": {
-      "title": "Curaçaos Statenlid vraagt waar begroting 2027 geld bevat voor schoolveiligheidswet",
-      "standfirst": "Parlementariër Gilbert Doran wil weten of het ministerie van Onderwijs in de begroting 2027 geld heeft gereserveerd om de wet op schoolveiligheid uit te voeren.",
+      "title": "Curaçao en Dominicaanse Republiek openen deur voor mogelijke handelsakkoorden",
+      "standfirst": "Minister Middelhof van Curaçao en de Dominicaanse kanselier Bisonó tonen zich bereid de economische samenwerking te verdiepen tijdens een diplomatieke missie in de Dominicaanse Republiek. Commerciële akkoorden tussen beide landen worden als mogelijkheid genoemd.",
       "keypoints": [
-        "Gilbert Doran stelt vragen over de begroting 2027 van Onderwijs.",
-        "Zijn aandacht gaat uit naar financiering van de schoolveiligheidswet.",
-        "Hij vraagt of er geld is gereserveerd voor activiteiten op schoolniveau.",
-        "Het volledige artikel zit achter een betaalmuur, dus bedragen zijn niet bekend."
+        "Minister Middelhof is op diplomatieke missie in de Dominicaanse Republiek.",
+        "Middelhof en kanselier Bisonó staan open voor nauwere economische samenwerking.",
+        "Commerciële akkoorden tussen Curaçao en de Dominicaanse Republiek worden als mogelijkheid genoemd.",
+        "Er zijn geen concrete sectoren, voorwaarden of termijnen bekendgemaakt."
       ],
       "body": [
-        "Parlementariër Gilbert Doran heeft in het debat over de begroting 2027 een vraag gesteld: bevat de begroting van het ministerie van Onderwijs wel geld om de wet op schoolveiligheid uit te voeren?",
-        "Volgens het beschikbare fragment wil Doran weten of het ministerie middelen heeft vrijgemaakt om activiteiten op schoolniveau uit te rollen. De vraag is of de wet wordt ondersteund met financiering of slechts een juridisch kader blijft.",
-        "Het antwoord van het ministerie is nog niet bekend. Het bronartikel zit achter een betaalmuur en er waren geen begrotingscijfers beschikbaar, dus de omvang van een eventuele post is niet bevestigd. De uitkomst is van belang voor scholen, die de maatregelen moeten uitvoeren, en voor de uitgavenplannen van het ministerie in 2027."
+        "Curaçao en de Dominicaanse Republiek willen hun economische banden verbreden. Dat signaal kwam van minister Middelhof van Curaçao en de Dominicaanse kanselier Bisonó tijdens Middelhofs diplomatieke missie in het Caribische land.",
+        "Volgens de berichtgeving openen de gesprekken de deur naar commerciële akkoorden, maar het gaat nog niet om een bevestigde overeenkomst. Uit de beschikbare tekst blijkt niet welke sectoren worden bestreken, wat een akkoord zou inhouden of wanneer het rond zou kunnen zijn.",
+        "Het contact past in een bredere lijn waarin Curaçao de Dominicaanse Republiek opzoekt, waaronder aparte gesprekken over veiligheid en visa. Voor Curaçaose bedrijven zou een handelsregeling van belang zijn voor markttoegang en voor verbindingen in toerisme, luchtvaart en dienstverlening. De volgende stap zijn waarschijnlijk meer gedetailleerde onderhandelingen."
       ]
     },
     "es": {
-      "title": "Diputado de Curazao pregunta dónde está en el presupuesto 2027 el dinero para la ley de seguridad escolar",
-      "standfirst": "El parlamentario Gilbert Doran quiere saber si el Ministerio de Educación reservó fondos en el presupuesto 2027 para poner en práctica la ley de seguridad escolar.",
+      "title": "Curazao y República Dominicana abren la puerta a posibles acuerdos comerciales",
+      "standfirst": "El ministro Middelhof, de Curazao, y el canciller dominicano Bisonó mostraron disposición a profundizar la cooperación económica durante una misión diplomática en República Dominicana. Se menciona la posibilidad de acuerdos comerciales entre ambos países.",
       "keypoints": [
-        "Gilbert Doran cuestiona el presupuesto 2027 de Educación.",
-        "Su foco es el financiamiento de la ley de seguridad escolar.",
-        "Pregunta si hay dinero asignado para actividades a nivel de escuela.",
-        "El artículo completo está tras un muro de pago, por lo que no hay cifras."
+        "El ministro Middelhof realiza una misión diplomática en República Dominicana.",
+        "Middelhof y el canciller Bisonó se declaran abiertos a una cooperación económica más estrecha.",
+        "Se plantea la posibilidad de acuerdos comerciales entre Curazao y República Dominicana.",
+        "No se han publicado sectores, condiciones ni plazos concretos."
       ],
       "body": [
-        "El parlamentario Gilbert Doran planteó una pregunta en el debate del presupuesto 2027: ¿incluye el presupuesto del Ministerio de Educación fondos para aplicar la ley de seguridad escolar?",
-        "Según el fragmento disponible, Doran quiere saber si el ministerio reservó recursos para desplegar actividades a nivel de las escuelas. La duda es si la ley contará con financiamiento o quedará solo como marco legal.",
-        "Aún no se conoce la respuesta del ministerio. El artículo original está tras un muro de pago y no se dispuso de cifras presupuestarias, por lo que no se pudo confirmar el monto de una eventual partida. El resultado importa para las escuelas, que aplicarían las medidas, y para los planes de gasto del ministerio en 2027."
+        "Curazao y República Dominicana quieren ampliar sus vínculos económicos. La señal provino del ministro Middelhof, de Curazao, y del canciller dominicano Bisonó durante la misión diplomática de Middelhof en el país caribeño.",
+        "Según la información, las conversaciones abren la puerta a acuerdos comerciales, pero aún no se trata de un pacto confirmado. El texto disponible no indica qué sectores abarcaría, qué contendría un acuerdo ni cuándo podría concretarse.",
+        "El contacto se suma a otros acercamientos de Curazao con República Dominicana, entre ellos conversaciones separadas sobre seguridad y visas. Para las empresas curazoleñas, un arreglo comercial sería relevante para el acceso a mercados y para los vínculos en turismo, aviación y servicios. El siguiente paso probablemente serán negociaciones más detalladas."
       ]
     }
   },
@@ -4529,58 +4644,58 @@
     }
   },
   {
-    "id": "20d600aba5b9",
-    "slug": "curacao-and-dominican-republic-open-door-to-possible-trade-agreements-20d600",
+    "id": "9b0681ee72fe",
+    "slug": "curacao-mp-asks-where-the-2027-budget-funds-the-school-safety-law-9b0681",
     "island": "curacao",
-    "topic": "economy",
+    "topic": "politics",
     "published_at": "2026-11-26T08:00:00.000Z",
     "source_id": "extra",
     "source_name": "Extra",
-    "source_url": "https://extra.cw/posibel-akuerdonan-komersial-korsou-i-republika-dominikana",
+    "source_url": "https://extra.cw/unda-den-presupuesto-2027-por-mira-fondo-pa-lei-di-seguridat-na-skol",
     "also_covered": [],
     "en": {
-      "title": "Curaçao and Dominican Republic open door to possible trade agreements",
-      "standfirst": "Curaçao's minister Middelhof and Dominican chancellor Bisonó have signalled willingness to deepen economic cooperation during a diplomatic mission to the Dominican Republic. Commercial agreements between the two countries are described as possible.",
+      "title": "Curaçao MP asks where the 2027 budget funds the school safety law",
+      "standfirst": "MP Gilbert Doran wants to know whether the Education Ministry has set aside money in the 2027 budget to put the school safety law into practice.",
       "keypoints": [
-        "Minister Middelhof is on a diplomatic mission in the Dominican Republic.",
-        "Middelhof and Chancellor Bisonó say they are open to closer economic cooperation.",
-        "Commercial agreements between Curaçao and the Dominican Republic are being floated as a possibility.",
-        "No specific sectors, terms or timelines have been published."
+        "Gilbert Doran is questioning the Education Ministry's 2027 budget.",
+        "His focus is funding for the school safety law.",
+        "He asks whether money is earmarked for activities at school level.",
+        "The full article is behind a paywall, so no amounts are available."
       ],
       "body": [
-        "Curaçao and the Dominican Republic have indicated they want to widen their economic ties. The signal came from Curaçao's minister Middelhof and Dominican chancellor Bisonó during Middelhof's diplomatic mission to the Caribbean country.",
-        "The reporting describes the talks as opening the door to commercial agreements, but it is not a confirmed deal. The available text does not say which sectors would be covered, what an agreement would contain or when one could be concluded.",
-        "The contact fits a wider pattern of Curaçao engaging the Dominican Republic, including separate talks on security and visas. For Curaçao businesses, any trade arrangement would matter for market access and for links in tourism, aviation and services. The next step is likely to be more detailed negotiations."
+        "Parliamentarian Gilbert Doran has raised a question in the 2027 budget debate: does the Ministry of Education's budget actually contain funds to carry out the school safety law?",
+        "According to the available excerpt, Doran wants to know whether the ministry has reserved money to roll out activities at school level. The question is whether the law will be backed by funding or remain a legal framework only.",
+        "The ministry's answer is not yet known. The source article is paywalled and no budget figures were available, so the scale of any allocation could not be confirmed. The outcome matters for schools, which would carry out the measures, and for the ministry's 2027 spending plans."
       ]
     },
     "nl": {
-      "title": "Curaçao en Dominicaanse Republiek openen deur voor mogelijke handelsakkoorden",
-      "standfirst": "Minister Middelhof van Curaçao en de Dominicaanse kanselier Bisonó tonen zich bereid de economische samenwerking te verdiepen tijdens een diplomatieke missie in de Dominicaanse Republiek. Commerciële akkoorden tussen beide landen worden als mogelijkheid genoemd.",
+      "title": "Curaçaos Statenlid vraagt waar begroting 2027 geld bevat voor schoolveiligheidswet",
+      "standfirst": "Parlementariër Gilbert Doran wil weten of het ministerie van Onderwijs in de begroting 2027 geld heeft gereserveerd om de wet op schoolveiligheid uit te voeren.",
       "keypoints": [
-        "Minister Middelhof is op diplomatieke missie in de Dominicaanse Republiek.",
-        "Middelhof en kanselier Bisonó staan open voor nauwere economische samenwerking.",
-        "Commerciële akkoorden tussen Curaçao en de Dominicaanse Republiek worden als mogelijkheid genoemd.",
-        "Er zijn geen concrete sectoren, voorwaarden of termijnen bekendgemaakt."
+        "Gilbert Doran stelt vragen over de begroting 2027 van Onderwijs.",
+        "Zijn aandacht gaat uit naar financiering van de schoolveiligheidswet.",
+        "Hij vraagt of er geld is gereserveerd voor activiteiten op schoolniveau.",
+        "Het volledige artikel zit achter een betaalmuur, dus bedragen zijn niet bekend."
       ],
       "body": [
-        "Curaçao en de Dominicaanse Republiek willen hun economische banden verbreden. Dat signaal kwam van minister Middelhof van Curaçao en de Dominicaanse kanselier Bisonó tijdens Middelhofs diplomatieke missie in het Caribische land.",
-        "Volgens de berichtgeving openen de gesprekken de deur naar commerciële akkoorden, maar het gaat nog niet om een bevestigde overeenkomst. Uit de beschikbare tekst blijkt niet welke sectoren worden bestreken, wat een akkoord zou inhouden of wanneer het rond zou kunnen zijn.",
-        "Het contact past in een bredere lijn waarin Curaçao de Dominicaanse Republiek opzoekt, waaronder aparte gesprekken over veiligheid en visa. Voor Curaçaose bedrijven zou een handelsregeling van belang zijn voor markttoegang en voor verbindingen in toerisme, luchtvaart en dienstverlening. De volgende stap zijn waarschijnlijk meer gedetailleerde onderhandelingen."
+        "Parlementariër Gilbert Doran heeft in het debat over de begroting 2027 een vraag gesteld: bevat de begroting van het ministerie van Onderwijs wel geld om de wet op schoolveiligheid uit te voeren?",
+        "Volgens het beschikbare fragment wil Doran weten of het ministerie middelen heeft vrijgemaakt om activiteiten op schoolniveau uit te rollen. De vraag is of de wet wordt ondersteund met financiering of slechts een juridisch kader blijft.",
+        "Het antwoord van het ministerie is nog niet bekend. Het bronartikel zit achter een betaalmuur en er waren geen begrotingscijfers beschikbaar, dus de omvang van een eventuele post is niet bevestigd. De uitkomst is van belang voor scholen, die de maatregelen moeten uitvoeren, en voor de uitgavenplannen van het ministerie in 2027."
       ]
     },
     "es": {
-      "title": "Curazao y República Dominicana abren la puerta a posibles acuerdos comerciales",
-      "standfirst": "El ministro Middelhof, de Curazao, y el canciller dominicano Bisonó mostraron disposición a profundizar la cooperación económica durante una misión diplomática en República Dominicana. Se menciona la posibilidad de acuerdos comerciales entre ambos países.",
+      "title": "Diputado de Curazao pregunta dónde está en el presupuesto 2027 el dinero para la ley de seguridad escolar",
+      "standfirst": "El parlamentario Gilbert Doran quiere saber si el Ministerio de Educación reservó fondos en el presupuesto 2027 para poner en práctica la ley de seguridad escolar.",
       "keypoints": [
-        "El ministro Middelhof realiza una misión diplomática en República Dominicana.",
-        "Middelhof y el canciller Bisonó se declaran abiertos a una cooperación económica más estrecha.",
-        "Se plantea la posibilidad de acuerdos comerciales entre Curazao y República Dominicana.",
-        "No se han publicado sectores, condiciones ni plazos concretos."
+        "Gilbert Doran cuestiona el presupuesto 2027 de Educación.",
+        "Su foco es el financiamiento de la ley de seguridad escolar.",
+        "Pregunta si hay dinero asignado para actividades a nivel de escuela.",
+        "El artículo completo está tras un muro de pago, por lo que no hay cifras."
       ],
       "body": [
-        "Curazao y República Dominicana quieren ampliar sus vínculos económicos. La señal provino del ministro Middelhof, de Curazao, y del canciller dominicano Bisonó durante la misión diplomática de Middelhof en el país caribeño.",
-        "Según la información, las conversaciones abren la puerta a acuerdos comerciales, pero aún no se trata de un pacto confirmado. El texto disponible no indica qué sectores abarcaría, qué contendría un acuerdo ni cuándo podría concretarse.",
-        "El contacto se suma a otros acercamientos de Curazao con República Dominicana, entre ellos conversaciones separadas sobre seguridad y visas. Para las empresas curazoleñas, un arreglo comercial sería relevante para el acceso a mercados y para los vínculos en turismo, aviación y servicios. El siguiente paso probablemente serán negociaciones más detalladas."
+        "El parlamentario Gilbert Doran planteó una pregunta en el debate del presupuesto 2027: ¿incluye el presupuesto del Ministerio de Educación fondos para aplicar la ley de seguridad escolar?",
+        "Según el fragmento disponible, Doran quiere saber si el ministerio reservó recursos para desplegar actividades a nivel de las escuelas. La duda es si la ley contará con financiamiento o quedará solo como marco legal.",
+        "Aún no se conoce la respuesta del ministerio. El artículo original está tras un muro de pago y no se dispuso de cifras presupuestarias, por lo que no se pudo confirmar el monto de una eventual partida. El resultado importa para las escuelas, que aplicarían las medidas, y para los planes de gasto del ministerio en 2027."
       ]
     }
   },
@@ -8029,62 +8144,6 @@
     }
   },
   {
-    "id": "52a220736515",
-    "slug": "bonaire-consumer-group-big-price-gaps-persist-in-construction-materials-52a220",
-    "island": "bonaire",
-    "topic": "economy",
-    "published_at": "2026-11-24T08:00:00.000Z",
-    "source_id": "extra",
-    "source_name": "Extra",
-    "source_url": "https://extra.cw/diferensia-di-preis-grandi-ta-sigui-visibel-entre-material-di-konstrukshon",
-    "also_covered": [],
-    "en": {
-      "title": "Bonaire consumer group: big price gaps persist in construction materials",
-      "standfirst": "Bonaire's consumer foundation FTpKB has published its monthly price comparison for construction materials for October 2026. It says large price differences remain visible.",
-      "keypoints": [
-        "FTpKB published its monthly construction-materials price comparison for October 2026",
-        "The foundation says large price differences remain visible",
-        "The comparison is aimed at helping consumers and builders judge costs",
-        "Product-level prices were not available in the accessible part of the report"
-      ],
-      "body": [
-        "The Fundashon Tienda Pa Konsumidó Boneiru (FTpKB), which monitors prices for Bonaire consumers, has released its monthly comparison of construction-material prices for October 2026. Its main finding is that large price differences continue to show up across the materials surveyed.",
-        "The finding matters for homeowners, small contractors and anyone planning renovation or building work on the island. Construction costs are a major part of project budgets, and wide gaps between prices mean the choice of product or supplier can change the final bill noticeably.",
-        "The accessible part of the report gives no product-level prices, percentages or comparison with earlier months, so the size and direction of the gaps cannot be stated here. The full article is behind a paywall. The monthly series nonetheless gives Bonaire buyers a regular reference point in a market where price information is otherwise hard to compare."
-      ]
-    },
-    "nl": {
-      "title": "Consumentenstichting Bonaire: grote prijsverschillen bij bouwmaterialen houden aan",
-      "standfirst": "De Bonairiaanse consumentenstichting FTpKB heeft haar maandelijkse prijsvergelijking voor bouwmaterialen over oktober 2026 gepubliceerd. Volgens de stichting blijven er grote prijsverschillen zichtbaar.",
-      "keypoints": [
-        "FTpKB publiceerde de maandelijkse prijsvergelijking voor bouwmaterialen over oktober 2026",
-        "Volgens de stichting zijn er nog steeds grote prijsverschillen zichtbaar",
-        "De vergelijking helpt consumenten en bouwers kosten te beoordelen",
-        "Prijzen per product waren in het toegankelijke deel van het bericht niet beschikbaar"
-      ],
-      "body": [
-        "De Fundashon Tienda Pa Konsumidó Boneiru (FTpKB), die prijzen voor Bonairiaanse consumenten volgt, heeft haar maandelijkse vergelijking van prijzen van bouwmaterialen over oktober 2026 uitgebracht. De belangrijkste conclusie is dat er bij de onderzochte materialen nog altijd grote prijsverschillen te zien zijn.",
-        "Dat is relevant voor huiseigenaren, kleine aannemers en iedereen die op het eiland wil verbouwen of bouwen. Bouwkosten vormen een groot deel van projectbegrotingen. Grote verschillen betekenen dat de keuze voor een product of leverancier de eindrekening merkbaar kan beïnvloeden.",
-        "In het toegankelijke deel van het bericht staan geen prijzen per product, percentages of vergelijkingen met eerdere maanden. De omvang en richting van de verschillen kunnen daarom hier niet worden genoemd. Het volledige artikel zit achter een betaalmuur. De maandelijkse reeks geeft kopers op Bonaire wel een vast referentiepunt in een markt waar prijzen anders lastig te vergelijken zijn."
-      ]
-    },
-    "es": {
-      "title": "Asociación de consumidores de Bonaire: persisten grandes diferencias de precios en materiales de construcción",
-      "standfirst": "La fundación de consumidores de Bonaire, FTpKB, publicó su comparación mensual de precios de materiales de construcción de octubre de 2026. Según la entidad, siguen siendo visibles grandes diferencias de precio.",
-      "keypoints": [
-        "FTpKB publicó la comparación mensual de precios de materiales de construcción de octubre de 2026",
-        "La fundación afirma que siguen visibles grandes diferencias de precio",
-        "La comparación ayuda a consumidores y constructores a evaluar costos",
-        "En la parte accesible del informe no figuraban precios por producto"
-      ],
-      "body": [
-        "La Fundashon Tienda Pa Konsumidó Boneiru (FTpKB), que vigila los precios para los consumidores de Bonaire, difundió su comparación mensual de precios de materiales de construcción correspondiente a octubre de 2026. Su principal hallazgo es que siguen apareciendo grandes diferencias de precio entre los materiales analizados.",
-        "Esto importa a propietarios de vivienda, pequeños contratistas y a quienes planean remodelar o construir en la isla. Los costos de construcción son una parte importante del presupuesto de cualquier proyecto, y las brechas amplias implican que elegir un producto o un proveedor puede cambiar de forma notable la factura final.",
-        "La parte accesible de la nota no incluye precios por producto, porcentajes ni comparaciones con meses anteriores, por lo que aquí no se puede indicar el tamaño ni la dirección de las diferencias. El artículo completo está tras un muro de pago. Aun así, la serie mensual ofrece a los compradores de Bonaire una referencia regular en un mercado donde, de otro modo, resulta difícil comparar precios."
-      ]
-    }
-  },
-  {
     "id": "b7373d15bb69",
     "slug": "curacao-government-owes-each-family-doctor-xcg-380-000-doctors-group-says-b7373d",
     "island": "curacao",
@@ -8140,6 +8199,62 @@
         "El reclamo sugiere que los atrasos en el sistema de atención primaria se están acumulando. Los médicos de cabecera son el primer punto de contacto del sistema de salud de la isla. Las deudas elevadas pueden presionar el flujo de caja de consultorios pequeños, que dependen de cobrar a tiempo.",
         "El artículo de origen solo está disponible en parte, por lo que no se conocen la base exacta del cálculo ni la respuesta del Gobierno. Tampoco queda claro qué pagos abarca la deuda. La cifra es de la propia CHV y no ha sido confirmada de forma independiente.",
         "El asunto incide en el costo y la continuidad de la atención primaria. También se suma a las dudas más amplias sobre la puntualidad con que el Gobierno cumple sus obligaciones con los proveedores de salud."
+      ]
+    }
+  },
+  {
+    "id": "52a220736515",
+    "slug": "bonaire-consumer-group-big-price-gaps-persist-in-construction-materials-52a220",
+    "island": "bonaire",
+    "topic": "economy",
+    "published_at": "2026-11-24T08:00:00.000Z",
+    "source_id": "extra",
+    "source_name": "Extra",
+    "source_url": "https://extra.cw/diferensia-di-preis-grandi-ta-sigui-visibel-entre-material-di-konstrukshon",
+    "also_covered": [],
+    "en": {
+      "title": "Bonaire consumer group: big price gaps persist in construction materials",
+      "standfirst": "Bonaire's consumer foundation FTpKB has published its monthly price comparison for construction materials for October 2026. It says large price differences remain visible.",
+      "keypoints": [
+        "FTpKB published its monthly construction-materials price comparison for October 2026",
+        "The foundation says large price differences remain visible",
+        "The comparison is aimed at helping consumers and builders judge costs",
+        "Product-level prices were not available in the accessible part of the report"
+      ],
+      "body": [
+        "The Fundashon Tienda Pa Konsumidó Boneiru (FTpKB), which monitors prices for Bonaire consumers, has released its monthly comparison of construction-material prices for October 2026. Its main finding is that large price differences continue to show up across the materials surveyed.",
+        "The finding matters for homeowners, small contractors and anyone planning renovation or building work on the island. Construction costs are a major part of project budgets, and wide gaps between prices mean the choice of product or supplier can change the final bill noticeably.",
+        "The accessible part of the report gives no product-level prices, percentages or comparison with earlier months, so the size and direction of the gaps cannot be stated here. The full article is behind a paywall. The monthly series nonetheless gives Bonaire buyers a regular reference point in a market where price information is otherwise hard to compare."
+      ]
+    },
+    "nl": {
+      "title": "Consumentenstichting Bonaire: grote prijsverschillen bij bouwmaterialen houden aan",
+      "standfirst": "De Bonairiaanse consumentenstichting FTpKB heeft haar maandelijkse prijsvergelijking voor bouwmaterialen over oktober 2026 gepubliceerd. Volgens de stichting blijven er grote prijsverschillen zichtbaar.",
+      "keypoints": [
+        "FTpKB publiceerde de maandelijkse prijsvergelijking voor bouwmaterialen over oktober 2026",
+        "Volgens de stichting zijn er nog steeds grote prijsverschillen zichtbaar",
+        "De vergelijking helpt consumenten en bouwers kosten te beoordelen",
+        "Prijzen per product waren in het toegankelijke deel van het bericht niet beschikbaar"
+      ],
+      "body": [
+        "De Fundashon Tienda Pa Konsumidó Boneiru (FTpKB), die prijzen voor Bonairiaanse consumenten volgt, heeft haar maandelijkse vergelijking van prijzen van bouwmaterialen over oktober 2026 uitgebracht. De belangrijkste conclusie is dat er bij de onderzochte materialen nog altijd grote prijsverschillen te zien zijn.",
+        "Dat is relevant voor huiseigenaren, kleine aannemers en iedereen die op het eiland wil verbouwen of bouwen. Bouwkosten vormen een groot deel van projectbegrotingen. Grote verschillen betekenen dat de keuze voor een product of leverancier de eindrekening merkbaar kan beïnvloeden.",
+        "In het toegankelijke deel van het bericht staan geen prijzen per product, percentages of vergelijkingen met eerdere maanden. De omvang en richting van de verschillen kunnen daarom hier niet worden genoemd. Het volledige artikel zit achter een betaalmuur. De maandelijkse reeks geeft kopers op Bonaire wel een vast referentiepunt in een markt waar prijzen anders lastig te vergelijken zijn."
+      ]
+    },
+    "es": {
+      "title": "Asociación de consumidores de Bonaire: persisten grandes diferencias de precios en materiales de construcción",
+      "standfirst": "La fundación de consumidores de Bonaire, FTpKB, publicó su comparación mensual de precios de materiales de construcción de octubre de 2026. Según la entidad, siguen siendo visibles grandes diferencias de precio.",
+      "keypoints": [
+        "FTpKB publicó la comparación mensual de precios de materiales de construcción de octubre de 2026",
+        "La fundación afirma que siguen visibles grandes diferencias de precio",
+        "La comparación ayuda a consumidores y constructores a evaluar costos",
+        "En la parte accesible del informe no figuraban precios por producto"
+      ],
+      "body": [
+        "La Fundashon Tienda Pa Konsumidó Boneiru (FTpKB), que vigila los precios para los consumidores de Bonaire, difundió su comparación mensual de precios de materiales de construcción correspondiente a octubre de 2026. Su principal hallazgo es que siguen apareciendo grandes diferencias de precio entre los materiales analizados.",
+        "Esto importa a propietarios de vivienda, pequeños contratistas y a quienes planean remodelar o construir en la isla. Los costos de construcción son una parte importante del presupuesto de cualquier proyecto, y las brechas amplias implican que elegir un producto o un proveedor puede cambiar de forma notable la factura final.",
+        "La parte accesible de la nota no incluye precios por producto, porcentajes ni comparaciones con meses anteriores, por lo que aquí no se puede indicar el tamaño ni la dirección de las diferencias. El artículo completo está tras un muro de pago. Aun así, la serie mensual ofrece a los compradores de Bonaire una referencia regular en un mercado donde, de otro modo, resulta difícil comparar precios."
       ]
     }
   },
@@ -10295,58 +10410,61 @@
     }
   },
   {
-    "id": "d56b1ba0bfb4",
-    "slug": "aruba-finance-minister-says-q2-2026-budget-report-reached-the-caft-on-time-d56b1b",
-    "island": "aruba",
-    "topic": "economy",
+    "id": "e688f56d0d2c",
+    "slug": "curacao-minister-middelhof-pushes-visa-removal-trade-and-investment-in-diplomati-e688f5",
+    "island": "curacao",
+    "topic": "politics",
     "published_at": "2026-11-23T08:00:00.000Z",
     "source_id": "extra",
     "source_name": "Extra",
-    "source_url": "https://extra.cw/minister-geoffrey-wever-uitvoeringsrapportage-kwartaal-2-2026-entrega-na-tempo-na-caft",
-    "also_covered": [],
+    "source_url": "https://extra.cw/minister-middelhof-ta-fortalese-relashonnan-internashonal-di-korsou",
+    "also_covered": [
+      "https://www.curacaochronicle.com/post/unknown/curacao-takes-visa-free-travel-proposal-to-dutch-foreign-minister-and-dominican-president",
+      "https://www.curacaochronicle.com/post/unknown/curacao-and-dominican-republic-explore-trade-agreements-to-boost-investment-and-reduce-import-costs"
+    ],
     "en": {
-      "title": "Aruba finance minister says Q2 2026 budget report reached the CAft on time",
-      "standfirst": "Finance Minister Geoffrey Wever told a press conference that Aruba delivered its second-quarter 2026 implementation report to the Kingdom's financial supervisor on schedule. He also discussed the results the report contains.",
+      "title": "Curaçao minister Middelhof pushes visa removal, trade and investment in diplomatic missions",
+      "standfirst": "Minister Middelhof is working to strengthen Curaçao's international relations. The focus is on dropping visa requirements, boosting trade and investment, and cooperating on security.",
       "keypoints": [
-        "Aruba's second-quarter 2026 implementation report was submitted to the CAft within the deadline.",
-        "Minister Geoffrey Wever, who handles Finance, Economic Affairs and the Primary Sector, presented the matter at a press conference in Oranjestad.",
-        "The report is part of the regular supervision of Aruba's public finances by the CAft.",
-        "The full details of the results are not available in the accessible part of the source."
+        "Priorities are visa elimination, trade, investment and security cooperation.",
+        "The diplomatic missions cover the Netherlands and the Dominican Republic.",
+        "The aim is closer ties with partners that matter for Curaçao's economy.",
+        "Full details of any agreements were not available in the published excerpt."
       ],
       "body": [
-        "Aruba's government has handed its implementation report for the second quarter of 2026 to the CAft, the board that supervises the island's public finances, and did so on time. Finance, Economic Affairs and Primary Sector Minister Geoffrey Wever announced this at a press conference in Oranjestad.",
-        "Wever also went through the results contained in the report. The accessible part of the source does not give the figures, so they cannot be reported here.",
-        "Quarterly reports of this kind are a routine part of the budget supervision Aruba is subject to. Delivering them on time matters for the government's credibility with the CAft and with The Hague, and it affects how much room the island has to manage its own finances."
+        "Curaçao minister Middelhof is carrying out diplomatic missions to the Netherlands and the Dominican Republic. According to the report, the goal is to strengthen the island's international relations.",
+        "Four themes stand out: removing visa requirements, expanding commerce, attracting investment, and working together on security. Easier travel rules could matter for business travel, tourism and trade links, while investment ties may open opportunities for local companies.",
+        "The available text does not say which agreements, if any, were reached or what timetable applies. The outcome of the talks, particularly on visa arrangements, will show how far the island's trade and investment agenda moves forward."
       ]
     },
     "nl": {
-      "title": "Aruba: minister Wever levert uitvoeringsrapportage tweede kwartaal 2026 op tijd in bij CAft",
-      "standfirst": "Minister van Financiën Geoffrey Wever zei tijdens een persconferentie dat Aruba de uitvoeringsrapportage over het tweede kwartaal van 2026 op tijd heeft aangeleverd bij het Koninkrijkstoezicht. Ook lichtte hij de resultaten toe.",
+      "title": "Curaçaose minister Middelhof zet in op visumvrij reizen, handel en investeringen tijdens diplomatieke missies",
+      "standfirst": "Minister Middelhof werkt aan versterking van de internationale betrekkingen van Curaçao. De nadruk ligt op afschaffing van visumeisen, handel, investeringen en samenwerking op het gebied van veiligheid.",
       "keypoints": [
-        "De uitvoeringsrapportage over het tweede kwartaal van 2026 is binnen de termijn bij de CAft ingediend.",
-        "Minister Geoffrey Wever (Financiën, Economische Zaken en Primaire Sector) lichtte dit toe op een persconferentie in Oranjestad.",
-        "De rapportage maakt deel uit van het reguliere toezicht van de CAft op de Arubaanse overheidsfinanciën.",
-        "De details van de resultaten zijn in het toegankelijke deel van de bron niet beschikbaar."
+        "Prioriteiten zijn afschaffing van visa, handel, investeringen en veiligheidssamenwerking.",
+        "De diplomatieke missies gaan naar Nederland en de Dominicaanse Republiek.",
+        "Het doel is nauwere banden met partners die voor de Curaçaose economie belangrijk zijn.",
+        "Details over eventuele afspraken waren in het beschikbare fragment niet te vinden."
       ],
       "body": [
-        "De Arubaanse regering heeft de uitvoeringsrapportage over het tweede kwartaal van 2026 op tijd ingediend bij de CAft, het college dat toezicht houdt op de overheidsfinanciën van het eiland. Minister Geoffrey Wever van Financiën, Economische Zaken en Primaire Sector maakte dit bekend tijdens een persconferentie in Oranjestad.",
-        "Wever ging ook in op de resultaten in de rapportage. Het toegankelijke deel van de bron noemt geen cijfers, dus die worden hier niet vermeld.",
-        "Dergelijke kwartaalrapportages horen bij het begrotingstoezicht waaronder Aruba valt. Tijdige aanlevering is van belang voor het vertrouwen van de CAft en Den Haag, en voor de ruimte die het eiland krijgt om zijn eigen financiën te beheren."
+        "De Curaçaose minister Middelhof voert diplomatieke missies uit naar Nederland en de Dominicaanse Republiek. Volgens het bericht wil hij daarmee de internationale betrekkingen van het eiland versterken.",
+        "Vier thema's staan centraal: het afschaffen van visumeisen, uitbreiding van handel, het aantrekken van investeringen en samenwerking op veiligheidsgebied. Soepelere reisregels kunnen van belang zijn voor zakelijk verkeer, toerisme en handelsrelaties, en investeringscontacten kunnen kansen bieden voor lokale bedrijven.",
+        "Uit de beschikbare tekst blijkt niet welke afspraken er eventueel zijn gemaakt of welke planning geldt. De uitkomst van de gesprekken, vooral over visumregelingen, moet uitwijzen hoe ver de handels- en investeringsagenda van het eiland komt."
       ]
     },
     "es": {
-      "title": "Aruba: el ministro Wever entregó a tiempo al CAft el informe de ejecución del segundo trimestre de 2026",
-      "standfirst": "El ministro de Finanzas, Geoffrey Wever, dijo en una conferencia de prensa que Aruba presentó puntualmente al supervisor financiero del Reino el informe de ejecución del segundo trimestre de 2026. También comentó los resultados.",
+      "title": "El ministro Middelhof de Curazao impulsa la eliminación de visas, el comercio y la inversión en misiones diplomáticas",
+      "standfirst": "El ministro Middelhof trabaja para fortalecer las relaciones internacionales de Curazao. El enfoque está en eliminar requisitos de visa, comercio, inversión y cooperación en seguridad.",
       "keypoints": [
-        "El informe de ejecución del segundo trimestre de 2026 se entregó al CAft dentro del plazo.",
-        "El ministro Geoffrey Wever, a cargo de Finanzas, Asuntos Económicos y Sector Primario, lo explicó en una conferencia de prensa en Oranjestad.",
-        "El informe forma parte de la supervisión habitual del CAft sobre las finanzas públicas de Aruba.",
-        "Los detalles de los resultados no están disponibles en la parte accesible de la fuente."
+        "Las prioridades son eliminar visas, comercio, inversión y cooperación en seguridad.",
+        "Las misiones diplomáticas abarcan los Países Bajos y la República Dominicana.",
+        "El objetivo es estrechar lazos con socios relevantes para la economía de Curazao.",
+        "El fragmento disponible no detalla acuerdos concretos."
       ],
       "body": [
-        "El Gobierno de Aruba entregó a tiempo al CAft, el órgano que supervisa las finanzas públicas de la isla, el informe de ejecución del segundo trimestre de 2026. El ministro de Finanzas, Asuntos Económicos y Sector Primario, Geoffrey Wever, lo anunció en una conferencia de prensa en Oranjestad.",
-        "Wever también repasó los resultados que recoge el informe. La parte accesible de la fuente no da cifras, por lo que aquí no se incluyen.",
-        "Los informes trimestrales de este tipo son parte rutinaria de la supervisión presupuestaria a la que está sujeta Aruba. Entregarlos a tiempo es importante para la credibilidad ante el CAft y La Haya, y para el margen que la isla tenga para gestionar sus propias finanzas."
+        "El ministro curazoleño Middelhof realiza misiones diplomáticas en los Países Bajos y la República Dominicana. Según el reporte, el propósito es fortalecer las relaciones internacionales de la isla.",
+        "Se destacan cuatro temas: eliminar los requisitos de visa, ampliar el comercio, atraer inversión y cooperar en seguridad. Unas reglas de viaje más flexibles podrían ser importantes para los viajes de negocios, el turismo y los vínculos comerciales, mientras que los contactos de inversión pueden abrir oportunidades a empresas locales.",
+        "El texto disponible no indica qué acuerdos se alcanzaron, si los hubo, ni cuál es el calendario. El resultado de las conversaciones, en especial sobre las visas, mostrará cuánto avanza la agenda comercial y de inversión de la isla."
       ]
     }
   },
@@ -10409,61 +10527,58 @@
     }
   },
   {
-    "id": "e688f56d0d2c",
-    "slug": "curacao-minister-middelhof-pushes-visa-removal-trade-and-investment-in-diplomati-e688f5",
-    "island": "curacao",
-    "topic": "politics",
+    "id": "d56b1ba0bfb4",
+    "slug": "aruba-finance-minister-says-q2-2026-budget-report-reached-the-caft-on-time-d56b1b",
+    "island": "aruba",
+    "topic": "economy",
     "published_at": "2026-11-23T08:00:00.000Z",
     "source_id": "extra",
     "source_name": "Extra",
-    "source_url": "https://extra.cw/minister-middelhof-ta-fortalese-relashonnan-internashonal-di-korsou",
-    "also_covered": [
-      "https://www.curacaochronicle.com/post/unknown/curacao-takes-visa-free-travel-proposal-to-dutch-foreign-minister-and-dominican-president",
-      "https://www.curacaochronicle.com/post/unknown/curacao-and-dominican-republic-explore-trade-agreements-to-boost-investment-and-reduce-import-costs"
-    ],
+    "source_url": "https://extra.cw/minister-geoffrey-wever-uitvoeringsrapportage-kwartaal-2-2026-entrega-na-tempo-na-caft",
+    "also_covered": [],
     "en": {
-      "title": "Curaçao minister Middelhof pushes visa removal, trade and investment in diplomatic missions",
-      "standfirst": "Minister Middelhof is working to strengthen Curaçao's international relations. The focus is on dropping visa requirements, boosting trade and investment, and cooperating on security.",
+      "title": "Aruba finance minister says Q2 2026 budget report reached the CAft on time",
+      "standfirst": "Finance Minister Geoffrey Wever told a press conference that Aruba delivered its second-quarter 2026 implementation report to the Kingdom's financial supervisor on schedule. He also discussed the results the report contains.",
       "keypoints": [
-        "Priorities are visa elimination, trade, investment and security cooperation.",
-        "The diplomatic missions cover the Netherlands and the Dominican Republic.",
-        "The aim is closer ties with partners that matter for Curaçao's economy.",
-        "Full details of any agreements were not available in the published excerpt."
+        "Aruba's second-quarter 2026 implementation report was submitted to the CAft within the deadline.",
+        "Minister Geoffrey Wever, who handles Finance, Economic Affairs and the Primary Sector, presented the matter at a press conference in Oranjestad.",
+        "The report is part of the regular supervision of Aruba's public finances by the CAft.",
+        "The full details of the results are not available in the accessible part of the source."
       ],
       "body": [
-        "Curaçao minister Middelhof is carrying out diplomatic missions to the Netherlands and the Dominican Republic. According to the report, the goal is to strengthen the island's international relations.",
-        "Four themes stand out: removing visa requirements, expanding commerce, attracting investment, and working together on security. Easier travel rules could matter for business travel, tourism and trade links, while investment ties may open opportunities for local companies.",
-        "The available text does not say which agreements, if any, were reached or what timetable applies. The outcome of the talks, particularly on visa arrangements, will show how far the island's trade and investment agenda moves forward."
+        "Aruba's government has handed its implementation report for the second quarter of 2026 to the CAft, the board that supervises the island's public finances, and did so on time. Finance, Economic Affairs and Primary Sector Minister Geoffrey Wever announced this at a press conference in Oranjestad.",
+        "Wever also went through the results contained in the report. The accessible part of the source does not give the figures, so they cannot be reported here.",
+        "Quarterly reports of this kind are a routine part of the budget supervision Aruba is subject to. Delivering them on time matters for the government's credibility with the CAft and with The Hague, and it affects how much room the island has to manage its own finances."
       ]
     },
     "nl": {
-      "title": "Curaçaose minister Middelhof zet in op visumvrij reizen, handel en investeringen tijdens diplomatieke missies",
-      "standfirst": "Minister Middelhof werkt aan versterking van de internationale betrekkingen van Curaçao. De nadruk ligt op afschaffing van visumeisen, handel, investeringen en samenwerking op het gebied van veiligheid.",
+      "title": "Aruba: minister Wever levert uitvoeringsrapportage tweede kwartaal 2026 op tijd in bij CAft",
+      "standfirst": "Minister van Financiën Geoffrey Wever zei tijdens een persconferentie dat Aruba de uitvoeringsrapportage over het tweede kwartaal van 2026 op tijd heeft aangeleverd bij het Koninkrijkstoezicht. Ook lichtte hij de resultaten toe.",
       "keypoints": [
-        "Prioriteiten zijn afschaffing van visa, handel, investeringen en veiligheidssamenwerking.",
-        "De diplomatieke missies gaan naar Nederland en de Dominicaanse Republiek.",
-        "Het doel is nauwere banden met partners die voor de Curaçaose economie belangrijk zijn.",
-        "Details over eventuele afspraken waren in het beschikbare fragment niet te vinden."
+        "De uitvoeringsrapportage over het tweede kwartaal van 2026 is binnen de termijn bij de CAft ingediend.",
+        "Minister Geoffrey Wever (Financiën, Economische Zaken en Primaire Sector) lichtte dit toe op een persconferentie in Oranjestad.",
+        "De rapportage maakt deel uit van het reguliere toezicht van de CAft op de Arubaanse overheidsfinanciën.",
+        "De details van de resultaten zijn in het toegankelijke deel van de bron niet beschikbaar."
       ],
       "body": [
-        "De Curaçaose minister Middelhof voert diplomatieke missies uit naar Nederland en de Dominicaanse Republiek. Volgens het bericht wil hij daarmee de internationale betrekkingen van het eiland versterken.",
-        "Vier thema's staan centraal: het afschaffen van visumeisen, uitbreiding van handel, het aantrekken van investeringen en samenwerking op veiligheidsgebied. Soepelere reisregels kunnen van belang zijn voor zakelijk verkeer, toerisme en handelsrelaties, en investeringscontacten kunnen kansen bieden voor lokale bedrijven.",
-        "Uit de beschikbare tekst blijkt niet welke afspraken er eventueel zijn gemaakt of welke planning geldt. De uitkomst van de gesprekken, vooral over visumregelingen, moet uitwijzen hoe ver de handels- en investeringsagenda van het eiland komt."
+        "De Arubaanse regering heeft de uitvoeringsrapportage over het tweede kwartaal van 2026 op tijd ingediend bij de CAft, het college dat toezicht houdt op de overheidsfinanciën van het eiland. Minister Geoffrey Wever van Financiën, Economische Zaken en Primaire Sector maakte dit bekend tijdens een persconferentie in Oranjestad.",
+        "Wever ging ook in op de resultaten in de rapportage. Het toegankelijke deel van de bron noemt geen cijfers, dus die worden hier niet vermeld.",
+        "Dergelijke kwartaalrapportages horen bij het begrotingstoezicht waaronder Aruba valt. Tijdige aanlevering is van belang voor het vertrouwen van de CAft en Den Haag, en voor de ruimte die het eiland krijgt om zijn eigen financiën te beheren."
       ]
     },
     "es": {
-      "title": "El ministro Middelhof de Curazao impulsa la eliminación de visas, el comercio y la inversión en misiones diplomáticas",
-      "standfirst": "El ministro Middelhof trabaja para fortalecer las relaciones internacionales de Curazao. El enfoque está en eliminar requisitos de visa, comercio, inversión y cooperación en seguridad.",
+      "title": "Aruba: el ministro Wever entregó a tiempo al CAft el informe de ejecución del segundo trimestre de 2026",
+      "standfirst": "El ministro de Finanzas, Geoffrey Wever, dijo en una conferencia de prensa que Aruba presentó puntualmente al supervisor financiero del Reino el informe de ejecución del segundo trimestre de 2026. También comentó los resultados.",
       "keypoints": [
-        "Las prioridades son eliminar visas, comercio, inversión y cooperación en seguridad.",
-        "Las misiones diplomáticas abarcan los Países Bajos y la República Dominicana.",
-        "El objetivo es estrechar lazos con socios relevantes para la economía de Curazao.",
-        "El fragmento disponible no detalla acuerdos concretos."
+        "El informe de ejecución del segundo trimestre de 2026 se entregó al CAft dentro del plazo.",
+        "El ministro Geoffrey Wever, a cargo de Finanzas, Asuntos Económicos y Sector Primario, lo explicó en una conferencia de prensa en Oranjestad.",
+        "El informe forma parte de la supervisión habitual del CAft sobre las finanzas públicas de Aruba.",
+        "Los detalles de los resultados no están disponibles en la parte accesible de la fuente."
       ],
       "body": [
-        "El ministro curazoleño Middelhof realiza misiones diplomáticas en los Países Bajos y la República Dominicana. Según el reporte, el propósito es fortalecer las relaciones internacionales de la isla.",
-        "Se destacan cuatro temas: eliminar los requisitos de visa, ampliar el comercio, atraer inversión y cooperar en seguridad. Unas reglas de viaje más flexibles podrían ser importantes para los viajes de negocios, el turismo y los vínculos comerciales, mientras que los contactos de inversión pueden abrir oportunidades a empresas locales.",
-        "El texto disponible no indica qué acuerdos se alcanzaron, si los hubo, ni cuál es el calendario. El resultado de las conversaciones, en especial sobre las visas, mostrará cuánto avanza la agenda comercial y de inversión de la isla."
+        "El Gobierno de Aruba entregó a tiempo al CAft, el órgano que supervisa las finanzas públicas de la isla, el informe de ejecución del segundo trimestre de 2026. El ministro de Finanzas, Asuntos Económicos y Sector Primario, Geoffrey Wever, lo anunció en una conferencia de prensa en Oranjestad.",
+        "Wever también repasó los resultados que recoge el informe. La parte accesible de la fuente no da cifras, por lo que aquí no se incluyen.",
+        "Los informes trimestrales de este tipo son parte rutinaria de la supervisión presupuestaria a la que está sujeta Aruba. Entregarlos a tiempo es importante para la credibilidad ante el CAft y La Haya, y para el margen que la isla tenga para gestionar sus propias finanzas."
       ]
     }
   },
@@ -15994,62 +16109,6 @@
     }
   },
   {
-    "id": "c7c36ee8d2bd",
-    "slug": "telbo-claims-152-000-from-tws-in-bonaire-telecom-tower-dispute-c7c36e",
-    "island": "bonaire",
-    "topic": "business",
-    "published_at": "2026-11-18T08:00:00.000Z",
-    "source_id": "extra",
-    "source_name": "Extra",
-    "source_url": "https://extra.cw/telbo-ta-eksigi-152-mil-doler-di-tws",
-    "also_covered": [],
-    "en": {
-      "title": "Telbo claims $152,000 from TWS in Bonaire telecom tower dispute",
-      "standfirst": "Telbo is demanding $152,000 from TWS in an unresolved dispute over a 30-year agreement on a telecommunications tower on Bonaire.",
-      "keypoints": [
-        "Telbo claims $152,000 from TWS.",
-        "The dispute concerns a 30-year agreement on installing and using a telecom tower.",
-        "The disagreement has not yet been settled.",
-        "The case shows the commercial risk in long-term telecom infrastructure contracts."
-      ],
-      "body": [
-        "A dispute between Telbo and TWS over a telecommunications tower on Bonaire remains open. Telbo is now demanding $152,000 from TWS.",
-        "The disagreement centres on a 30-year agreement covering the installation and use of the tower. Long contracts of this kind set out who pays for infrastructure and how it is shared, so disputes over them can carry significant financial consequences.",
-        "The full article is behind a paywall, so details of the claim are not available. These include how the amount was calculated, what each side argues and whether the matter is heading to court. Further developments will show whether the parties reach a settlement or take the case to a legal process."
-      ]
-    },
-    "nl": {
-      "title": "Telbo eist 152.000 dollar van TWS in geschil over telecommast op Bonaire",
-      "standfirst": "Telbo eist 152.000 dollar van TWS in een nog onopgelost geschil over een 30-jarige overeenkomst voor een telecommunicatietoren op Bonaire.",
-      "keypoints": [
-        "Telbo eist 152.000 dollar van TWS.",
-        "Het geschil gaat over een overeenkomst van 30 jaar voor de installatie en het gebruik van een telecomtoren.",
-        "Het meningsverschil is nog niet opgelost.",
-        "De zaak laat de commerciële risico's van langlopende telecominfrastructuurcontracten zien."
-      ],
-      "body": [
-        "Een geschil tussen Telbo en TWS over een telecommunicatietoren op Bonaire is nog niet beslecht. Telbo eist inmiddels 152.000 dollar van TWS.",
-        "Het meningsverschil draait om een overeenkomst van 30 jaar voor de installatie en het gebruik van de toren. Zulke langlopende contracten leggen vast wie voor de infrastructuur betaalt en hoe die wordt gedeeld. Geschillen daarover kunnen dan ook flinke financiële gevolgen hebben.",
-        "Het volledige artikel zit achter een betaalmuur, dus details over de vordering ontbreken. Het gaat onder meer om de berekening van het bedrag, de standpunten van beide partijen en de vraag of de zaak naar de rechter gaat. Vervolgontwikkelingen moeten uitwijzen of de partijen tot een schikking komen of een juridische procedure starten."
-      ]
-    },
-    "es": {
-      "title": "Telbo reclama 152.000 dólares a TWS en disputa por una torre de telecomunicaciones en Bonaire",
-      "standfirst": "Telbo exige 152.000 dólares a TWS en una disputa aún sin resolver sobre un acuerdo de 30 años para una torre de telecomunicaciones en Bonaire.",
-      "keypoints": [
-        "Telbo reclama 152.000 dólares a TWS.",
-        "La disputa gira en torno a un acuerdo de 30 años para instalar y usar una torre de telecomunicaciones.",
-        "El desacuerdo todavía no se ha resuelto.",
-        "El caso muestra el riesgo comercial de los contratos de infraestructura de telecomunicaciones a largo plazo."
-      ],
-      "body": [
-        "Sigue abierta una disputa entre Telbo y TWS por una torre de telecomunicaciones en Bonaire. Telbo exige ahora 152.000 dólares a TWS.",
-        "El desacuerdo se centra en un acuerdo de 30 años para la instalación y el uso de la torre. Los contratos de esta duración establecen quién paga la infraestructura y cómo se comparte, por lo que las disputas pueden tener consecuencias financieras importantes.",
-        "El artículo completo está tras un muro de pago, así que no se conocen los detalles del reclamo. Entre ellos, cómo se calculó el monto, qué sostiene cada parte y si el caso llegará a los tribunales. Los próximos pasos mostrarán si las partes llegan a un acuerdo o inician un proceso legal."
-      ]
-    }
-  },
-  {
     "id": "800c838cc0de",
     "slug": "tourism-corporation-bonaire-launches-winter-campaign-urging-visitors-to-stay-lon-800c83",
     "island": "bonaire",
@@ -16102,6 +16161,62 @@
         "Tourism Corporation Bonaire, el organismo que promueve la isla como destino, inició su campaña de invierno bajo el título 'Reconnect with yourself'. La campaña pide a los viajeros replantear cómo pasan el invierno y elegir Bonaire para hacerlo.",
         "El lema, 'Keda mas largu, eksperensiá mas' en papiamento, pone el énfasis en la duración de la estadía y no solo en el número de llegadas. Las estadías más largas suelen traducirse en más gasto en hoteles, restaurantes, operadores de buceo y otros negocios locales.",
         "Solo se dispuso de un fragmento breve de la noticia. No indica cuánto cuesta la campaña, a qué mercados apunta TCB ni qué cifras de visitantes espera alcanzar. La campaña interesa sobre todo al sector turístico de Bonaire, que depende de la temporada alta de invierno."
+      ]
+    }
+  },
+  {
+    "id": "c7c36ee8d2bd",
+    "slug": "telbo-claims-152-000-from-tws-in-bonaire-telecom-tower-dispute-c7c36e",
+    "island": "bonaire",
+    "topic": "business",
+    "published_at": "2026-11-18T08:00:00.000Z",
+    "source_id": "extra",
+    "source_name": "Extra",
+    "source_url": "https://extra.cw/telbo-ta-eksigi-152-mil-doler-di-tws",
+    "also_covered": [],
+    "en": {
+      "title": "Telbo claims $152,000 from TWS in Bonaire telecom tower dispute",
+      "standfirst": "Telbo is demanding $152,000 from TWS in an unresolved dispute over a 30-year agreement on a telecommunications tower on Bonaire.",
+      "keypoints": [
+        "Telbo claims $152,000 from TWS.",
+        "The dispute concerns a 30-year agreement on installing and using a telecom tower.",
+        "The disagreement has not yet been settled.",
+        "The case shows the commercial risk in long-term telecom infrastructure contracts."
+      ],
+      "body": [
+        "A dispute between Telbo and TWS over a telecommunications tower on Bonaire remains open. Telbo is now demanding $152,000 from TWS.",
+        "The disagreement centres on a 30-year agreement covering the installation and use of the tower. Long contracts of this kind set out who pays for infrastructure and how it is shared, so disputes over them can carry significant financial consequences.",
+        "The full article is behind a paywall, so details of the claim are not available. These include how the amount was calculated, what each side argues and whether the matter is heading to court. Further developments will show whether the parties reach a settlement or take the case to a legal process."
+      ]
+    },
+    "nl": {
+      "title": "Telbo eist 152.000 dollar van TWS in geschil over telecommast op Bonaire",
+      "standfirst": "Telbo eist 152.000 dollar van TWS in een nog onopgelost geschil over een 30-jarige overeenkomst voor een telecommunicatietoren op Bonaire.",
+      "keypoints": [
+        "Telbo eist 152.000 dollar van TWS.",
+        "Het geschil gaat over een overeenkomst van 30 jaar voor de installatie en het gebruik van een telecomtoren.",
+        "Het meningsverschil is nog niet opgelost.",
+        "De zaak laat de commerciële risico's van langlopende telecominfrastructuurcontracten zien."
+      ],
+      "body": [
+        "Een geschil tussen Telbo en TWS over een telecommunicatietoren op Bonaire is nog niet beslecht. Telbo eist inmiddels 152.000 dollar van TWS.",
+        "Het meningsverschil draait om een overeenkomst van 30 jaar voor de installatie en het gebruik van de toren. Zulke langlopende contracten leggen vast wie voor de infrastructuur betaalt en hoe die wordt gedeeld. Geschillen daarover kunnen dan ook flinke financiële gevolgen hebben.",
+        "Het volledige artikel zit achter een betaalmuur, dus details over de vordering ontbreken. Het gaat onder meer om de berekening van het bedrag, de standpunten van beide partijen en de vraag of de zaak naar de rechter gaat. Vervolgontwikkelingen moeten uitwijzen of de partijen tot een schikking komen of een juridische procedure starten."
+      ]
+    },
+    "es": {
+      "title": "Telbo reclama 152.000 dólares a TWS en disputa por una torre de telecomunicaciones en Bonaire",
+      "standfirst": "Telbo exige 152.000 dólares a TWS en una disputa aún sin resolver sobre un acuerdo de 30 años para una torre de telecomunicaciones en Bonaire.",
+      "keypoints": [
+        "Telbo reclama 152.000 dólares a TWS.",
+        "La disputa gira en torno a un acuerdo de 30 años para instalar y usar una torre de telecomunicaciones.",
+        "El desacuerdo todavía no se ha resuelto.",
+        "El caso muestra el riesgo comercial de los contratos de infraestructura de telecomunicaciones a largo plazo."
+      ],
+      "body": [
+        "Sigue abierta una disputa entre Telbo y TWS por una torre de telecomunicaciones en Bonaire. Telbo exige ahora 152.000 dólares a TWS.",
+        "El desacuerdo se centra en un acuerdo de 30 años para la instalación y el uso de la torre. Los contratos de esta duración establecen quién paga la infraestructura y cómo se comparte, por lo que las disputas pueden tener consecuencias financieras importantes.",
+        "El artículo completo está tras un muro de pago, así que no se conocen los detalles del reclamo. Entre ellos, cómo se calculó el monto, qué sostiene cada parte y si el caso llegará a los tribunales. Los próximos pasos mostrarán si las partes llegan a un acuerdo o inician un proceso legal."
       ]
     }
   },
@@ -19677,6 +19792,64 @@
     }
   },
   {
+    "id": "9297aaa7b9ff",
+    "slug": "ground-broken-on-alternative-road-link-to-bullenbaai-9297aa",
+    "island": "curacao",
+    "topic": "economy",
+    "published_at": "2026-11-14T08:00:00.000Z",
+    "source_id": "extra",
+    "source_name": "Extra",
+    "source_url": "https://extra.cw/groundbreaking-di-kot-bai-bullenbaai",
+    "also_covered": [
+      "https://www.curacaochronicle.com/post/unknown/construction-begins-on-xcg-117-million-bullenbaaibanda-bou-road-but-questions-remain-about-traffic-benefits"
+    ],
+    "en": {
+      "title": "Ground broken on alternative road link to Bullenbaai",
+      "standfirst": "A groundbreaking ceremony was held in Curaçao for a new alternative route between the Banda Abou district and Bullenbaai. The road is meant to give traffic another way to reach the bay.",
+      "keypoints": [
+        "Groundbreaking for the 'Kòt bai Bullenbaai' road took place the day before the report.",
+        "The route is an alternative connection from Banda Abou to Bullenbaai.",
+        "The available text gives no cost, contractor or completion date.",
+        "The full article is behind a paywall."
+      ],
+      "body": [
+        "Curaçao marked the start of work on a new road project known as 'Kòt bai Bullenbaai' with a groundbreaking ceremony. The local outlet Extra describes it as an alternative route linking the Banda Abou side of the island with Bullenbaai.",
+        "Bullenbaai is an important site on the island, so a second approach could matter for local traffic and access in the area. Residents of Banda Abou and road users heading to the bay are the most obvious groups affected.",
+        "The part of the report that was accessible does not say what the project will cost, who is building it, who is paying or when it should be finished. Those details, and the exact start and end points of the road, are in the subscriber-only part of the article and could not be confirmed here."
+      ]
+    },
+    "nl": {
+      "title": "Eerste spade in de grond voor alternatieve weg naar Bullenbaai",
+      "standfirst": "Op Curaçao is met een officiële ceremonie gestart met de aanleg van een alternatieve route tussen Banda Abou en Bullenbaai. De weg moet het verkeer een extra route naar de baai geven.",
+      "keypoints": [
+        "De symbolische eerste handeling voor de weg 'Kòt bai Bullenbaai' vond plaats op de dag voor de publicatie.",
+        "De route is een alternatieve verbinding van Banda Abou naar Bullenbaai.",
+        "De beschikbare tekst noemt geen kosten, aannemer of opleverdatum.",
+        "Het volledige artikel zit achter een betaalmuur."
+      ],
+      "body": [
+        "Curaçao is begonnen met een nieuw wegenproject onder de naam 'Kòt bai Bullenbaai'. De start werd gemarkeerd met een groundbreaking-ceremonie. Volgens het lokale medium Extra gaat het om een alternatieve route tussen Banda Abou en Bullenbaai.",
+        "Bullenbaai is een belangrijke locatie op het eiland, dus een tweede toegangsroute kan van belang zijn voor het lokale verkeer en de bereikbaarheid van het gebied. Inwoners van Banda Abou en weggebruikers op weg naar de baai worden het meest direct geraakt.",
+        "In het toegankelijke deel van het bericht staat niet wat het project kost, wie het uitvoert, wie het betaalt of wanneer het klaar moet zijn. Die gegevens, en de precieze begin- en eindpunten van de weg, staan in het deel voor abonnees en konden hier niet worden bevestigd."
+      ]
+    },
+    "es": {
+      "title": "Arrancan las obras de una vía alternativa hacia Bullenbaai",
+      "standfirst": "En Curaçao se realizó una ceremonia de inicio de obras de una nueva ruta alternativa entre el distrito de Banda Abou y Bullenbaai. La vía busca ofrecer al tráfico otra forma de llegar a la bahía.",
+      "keypoints": [
+        "El inicio de obras de la vía «Kòt bai Bullenbaai» tuvo lugar el día antes de la publicación de la nota.",
+        "La ruta es una conexión alternativa desde Banda Abou hasta Bullenbaai.",
+        "El texto disponible no indica el costo, el contratista ni la fecha de finalización.",
+        "El artículo completo está detrás de un muro de pago."
+      ],
+      "body": [
+        "Curaçao marcó el comienzo de un nuevo proyecto vial conocido como «Kòt bai Bullenbaai» con una ceremonia de inicio de obras. El medio local Extra lo describe como una ruta alternativa que une el lado de Banda Abou de la isla con Bullenbaai.",
+        "Bullenbaai es un sitio importante de la isla, por lo que un segundo acceso podría ser relevante para el tráfico local y el acceso a la zona. Los residentes de Banda Abou y los usuarios de la vía que se dirigen a la bahía son los grupos más claramente afectados.",
+        "La parte accesible de la nota no dice cuánto costará el proyecto, quién lo construye, quién lo financia ni cuándo debería terminar. Esos datos, así como los puntos exactos de inicio y fin de la vía, están en la parte del artículo reservada a suscriptores y no pudieron confirmarse aquí."
+      ]
+    }
+  },
+  {
     "id": "be0522ef2b4f",
     "slug": "curacao-government-orders-quick-scan-of-soab-and-svb-meets-nine-care-institution-be0522",
     "island": "curacao",
@@ -19732,64 +19905,6 @@
         "El primer ministro de Curazao, Gilmar Pisas, ha conversado sobre el sector con un grupo de nueve instituciones de salud. Estuvo acompañado por el ministro de Finanzas, Cooper, y otro ministro. La presencia del ministro de Finanzas sugiere que el financiamiento y las finanzas públicas formaron parte de la discusión.",
         "En paralelo, el gobierno está haciendo realizar un «Quick Scan» a SOAB y SVB. Un quick scan es normalmente una revisión rápida y de alto nivel de cómo se gestiona y financia una organización. La fuente no indica qué abarcará la revisión, quién la realizará ni cuándo se esperan los resultados.",
         "El único texto disponible es un breve adelanto, ya que el reportaje completo es para suscriptores. No se conocen los acuerdos alcanzados con las instituciones ni cifras alguna. Se necesitan más detalles para evaluar qué significa esto para los prestadores de salud y las personas que dependen de ellos."
-      ]
-    }
-  },
-  {
-    "id": "9297aaa7b9ff",
-    "slug": "ground-broken-on-alternative-road-link-to-bullenbaai-9297aa",
-    "island": "curacao",
-    "topic": "economy",
-    "published_at": "2026-11-14T08:00:00.000Z",
-    "source_id": "extra",
-    "source_name": "Extra",
-    "source_url": "https://extra.cw/groundbreaking-di-kot-bai-bullenbaai",
-    "also_covered": [
-      "https://www.curacaochronicle.com/post/unknown/construction-begins-on-xcg-117-million-bullenbaaibanda-bou-road-but-questions-remain-about-traffic-benefits"
-    ],
-    "en": {
-      "title": "Ground broken on alternative road link to Bullenbaai",
-      "standfirst": "A groundbreaking ceremony was held in Curaçao for a new alternative route between the Banda Abou district and Bullenbaai. The road is meant to give traffic another way to reach the bay.",
-      "keypoints": [
-        "Groundbreaking for the 'Kòt bai Bullenbaai' road took place the day before the report.",
-        "The route is an alternative connection from Banda Abou to Bullenbaai.",
-        "The available text gives no cost, contractor or completion date.",
-        "The full article is behind a paywall."
-      ],
-      "body": [
-        "Curaçao marked the start of work on a new road project known as 'Kòt bai Bullenbaai' with a groundbreaking ceremony. The local outlet Extra describes it as an alternative route linking the Banda Abou side of the island with Bullenbaai.",
-        "Bullenbaai is an important site on the island, so a second approach could matter for local traffic and access in the area. Residents of Banda Abou and road users heading to the bay are the most obvious groups affected.",
-        "The part of the report that was accessible does not say what the project will cost, who is building it, who is paying or when it should be finished. Those details, and the exact start and end points of the road, are in the subscriber-only part of the article and could not be confirmed here."
-      ]
-    },
-    "nl": {
-      "title": "Eerste spade in de grond voor alternatieve weg naar Bullenbaai",
-      "standfirst": "Op Curaçao is met een officiële ceremonie gestart met de aanleg van een alternatieve route tussen Banda Abou en Bullenbaai. De weg moet het verkeer een extra route naar de baai geven.",
-      "keypoints": [
-        "De symbolische eerste handeling voor de weg 'Kòt bai Bullenbaai' vond plaats op de dag voor de publicatie.",
-        "De route is een alternatieve verbinding van Banda Abou naar Bullenbaai.",
-        "De beschikbare tekst noemt geen kosten, aannemer of opleverdatum.",
-        "Het volledige artikel zit achter een betaalmuur."
-      ],
-      "body": [
-        "Curaçao is begonnen met een nieuw wegenproject onder de naam 'Kòt bai Bullenbaai'. De start werd gemarkeerd met een groundbreaking-ceremonie. Volgens het lokale medium Extra gaat het om een alternatieve route tussen Banda Abou en Bullenbaai.",
-        "Bullenbaai is een belangrijke locatie op het eiland, dus een tweede toegangsroute kan van belang zijn voor het lokale verkeer en de bereikbaarheid van het gebied. Inwoners van Banda Abou en weggebruikers op weg naar de baai worden het meest direct geraakt.",
-        "In het toegankelijke deel van het bericht staat niet wat het project kost, wie het uitvoert, wie het betaalt of wanneer het klaar moet zijn. Die gegevens, en de precieze begin- en eindpunten van de weg, staan in het deel voor abonnees en konden hier niet worden bevestigd."
-      ]
-    },
-    "es": {
-      "title": "Arrancan las obras de una vía alternativa hacia Bullenbaai",
-      "standfirst": "En Curaçao se realizó una ceremonia de inicio de obras de una nueva ruta alternativa entre el distrito de Banda Abou y Bullenbaai. La vía busca ofrecer al tráfico otra forma de llegar a la bahía.",
-      "keypoints": [
-        "El inicio de obras de la vía «Kòt bai Bullenbaai» tuvo lugar el día antes de la publicación de la nota.",
-        "La ruta es una conexión alternativa desde Banda Abou hasta Bullenbaai.",
-        "El texto disponible no indica el costo, el contratista ni la fecha de finalización.",
-        "El artículo completo está detrás de un muro de pago."
-      ],
-      "body": [
-        "Curaçao marcó el comienzo de un nuevo proyecto vial conocido como «Kòt bai Bullenbaai» con una ceremonia de inicio de obras. El medio local Extra lo describe como una ruta alternativa que une el lado de Banda Abou de la isla con Bullenbaai.",
-        "Bullenbaai es un sitio importante de la isla, por lo que un segundo acceso podría ser relevante para el tráfico local y el acceso a la zona. Los residentes de Banda Abou y los usuarios de la vía que se dirigen a la bahía son los grupos más claramente afectados.",
-        "La parte accesible de la nota no dice cuánto costará el proyecto, quién lo construye, quién lo financia ni cuándo debería terminar. Esos datos, así como los puntos exactos de inicio y fin de la vía, están en la parte del artículo reservada a suscriptores y no pudieron confirmarse aquí."
       ]
     }
   },
@@ -21349,61 +21464,114 @@
     }
   },
   {
-    "id": "a760f3100a4e",
-    "slug": "aruba-s-health-minister-no-blank-cheque-for-the-hospital-without-an-investigatio-a760f3",
-    "island": "aruba",
-    "topic": "politics",
+    "id": "bed8c7f81b4d",
+    "slug": "bonaire-teachers-unions-threaten-tougher-action-over-labour-benefits-bed8c7",
+    "island": "bonaire",
+    "topic": "economy",
     "published_at": "2026-11-13T08:00:00.000Z",
     "source_id": "extra",
     "source_name": "Extra",
-    "source_url": "https://extra.cw/wyatt-ras-gobierno-no-por-duna-hospital-un-cheque-blanco-sin-investigacion",
-    "also_covered": [
-      "https://noticiacla.com/news/42365",
-      "https://masnoticia.com/evelyn-wever-croes-gobierno-no-por-laga-pueblo-paga-e-prijs-di-crisis-di-hospital/"
-    ],
+    "source_url": "https://extra.cw/menasa-di-akshon-den-ensenansa",
+    "also_covered": [],
     "en": {
-      "title": "Aruba's health minister: no blank cheque for the hospital without an investigation",
-      "standfirst": "Health Minister Mervin Wyatt-Ras has spoken publicly for the first time on the financial crisis at Hospital Dr. Horacio E. Oduber (HOH). She says the government cannot hand the hospital open-ended funding before the causes are examined.",
+      "title": "Bonaire teachers' unions threaten tougher action over labour benefits",
+      "standfirst": "Education unions ABVO and SIMABO say they are prepared to step up their action on Bonaire. They want education staff to receive the labour benefits they are seeking.",
       "keypoints": [
-        "Wyatt-Ras made her first public comments on the HOH financial crisis.",
-        "Her message is that the government will not give the hospital a blank cheque.",
-        "She ties any further support to an investigation into the hospital's finances.",
-        "The statement adds to the dispute over hospital funding, which has already involved management, unions and the opposition."
+        "ABVO and SIMABO, two unions in Bonaire's education sector, are ready to intensify their action.",
+        "The goal is for education workers to receive labour benefits.",
+        "The report does not say what form the action could take.",
+        "A tougher stance could disrupt schools if talks stall."
       ],
       "body": [
-        "Health Minister Mervin Wyatt-Ras has broken her silence on the financial problems at Aruba's main hospital, HOH. Her stance is that the government cannot simply cover the hospital's gap without first establishing what went wrong.",
-        "The comments come as pressure on the funding arrangement has grown. Hospital management, staff unions and the opposition have all weighed in on the dispute in recent days. The minister's position signals that the government wants scrutiny of the hospital's finances before committing more public money.",
-        "Only the opening of the article was available, so the amount at stake, the form the investigation would take and any timeline are not yet known. Patients, hospital staff and the public purse all stand to be affected by how the dispute is resolved."
+        "Two unions representing Bonaire's education workers, ABVO and SIMABO, have signalled that they will escalate their action. Their aim is to secure labour benefits for staff in the sector, according to a report from Kralendijk.",
+        "The available text of the report is brief. It does not list which benefits are in dispute, name the employer or authority involved, or say what measures the unions are considering. Those details are not confirmed here.",
+        "The warning matters because education is one of the largest public-service employers on the island, and any escalation could affect schools, pupils and parents. It also adds to pressure on the island government over public-sector working conditions. Further developments will show whether the dispute is resolved through talks or turns into formal industrial action."
       ]
     },
     "nl": {
-      "title": "Minister van Volksgezondheid Aruba: geen blanco cheque voor ziekenhuis zonder onderzoek",
-      "standfirst": "Minister van Volksgezondheid Mervin Wyatt-Ras heeft voor het eerst publiekelijk gereageerd op de financiële crisis bij Hospital Dr. Horacio E. Oduber (HOH). Volgens haar kan de regering het ziekenhuis geen onbeperkte financiering geven voordat de oorzaken zijn onderzocht.",
+      "title": "Onderwijsbonden Bonaire dreigen met scherpere acties om arbeidsvoorwaarden",
+      "standfirst": "De onderwijsbonden ABVO en SIMABO zijn bereid hun acties op Bonaire op te voeren. Zij willen dat onderwijspersoneel de gevraagde arbeidsvoorwaarden krijgt.",
       "keypoints": [
-        "Wyatt-Ras deed haar eerste openbare uitspraken over de financiële crisis bij HOH.",
-        "Haar boodschap: de regering geeft het ziekenhuis geen blanco cheque.",
-        "Verdere steun koppelt zij aan een onderzoek naar de financiën van het ziekenhuis.",
-        "De uitspraak komt bovenop het geschil over de ziekenhuisfinanciering, waarin directie, vakbonden en oppositie zich al hebben gemengd."
+        "ABVO en SIMABO, twee bonden in het Bonairiaanse onderwijs, willen hun acties intensiveren.",
+        "Het doel is dat onderwijspersoneel arbeidsvoorwaardelijke voordelen ontvangt.",
+        "Het bericht meldt niet welke vorm de acties kunnen krijgen.",
+        "Een hardere opstelling kan scholen raken als het overleg stokt."
       ],
       "body": [
-        "Minister van Volksgezondheid Mervin Wyatt-Ras heeft haar stilte doorbroken over de financiële problemen bij het grootste ziekenhuis van Aruba, HOH. Zij vindt dat de regering het tekort niet zomaar kan dekken zonder eerst vast te stellen wat er is misgegaan.",
-        "De opmerkingen komen op een moment dat de druk op de financieringsregeling groeit. Ziekenhuisdirectie, vakbonden en oppositie hebben zich de afgelopen dagen in het geschil gemengd. Het standpunt van de minister laat zien dat de regering het ziekenhuis eerst wil doorlichten voordat er meer publiek geld wordt toegezegd.",
-        "Van het artikel was alleen de aanhef beschikbaar. Het bedrag dat op het spel staat, de vorm van het onderzoek en de planning zijn daarom nog niet bekend. Patiënten, ziekenhuispersoneel en de overheidskas worden geraakt door de manier waarop het geschil wordt opgelost."
+        "Twee bonden die het Bonairiaanse onderwijspersoneel vertegenwoordigen, ABVO en SIMABO, geven aan hun acties te willen opvoeren. Ze willen dat medewerkers in de sector arbeidsvoorwaardelijke voordelen krijgen, meldt een bericht uit Kralendijk.",
+        "De beschikbare tekst van het bericht is kort. Er staat niet in om welke voordelen het precies gaat, welke werkgever of overheidsinstantie betrokken is of welke maatregelen de bonden overwegen. Die details zijn hier niet bevestigd.",
+        "De waarschuwing is relevant omdat onderwijs een van de grootste publieke werkgevers op het eiland is. Opvoering van de acties kan gevolgen hebben voor scholen, leerlingen en ouders. Ook zet het de eilandelijke overheid onder druk als het gaat om arbeidsvoorwaarden in de publieke sector. Vervolgontwikkelingen zullen uitwijzen of het geschil via overleg wordt opgelost of uitmondt in formele acties."
       ]
     },
     "es": {
-      "title": "Ministra de Salud de Aruba: no habrá cheque en blanco para el hospital sin una investigación",
-      "standfirst": "La ministra de Salud, Mervin Wyatt-Ras, habló públicamente por primera vez sobre la crisis financiera del Hospital Dr. Horacio E. Oduber (HOH). Afirma que el gobierno no puede entregar al hospital financiamiento ilimitado antes de examinar las causas.",
+      "title": "Los sindicatos docentes de Bonaire amenazan con endurecer sus acciones por beneficios laborales",
+      "standfirst": "Los sindicatos de educación ABVO y SIMABO dicen estar dispuestos a intensificar sus acciones en Bonaire. Quieren que el personal educativo reciba los beneficios laborales que reclaman.",
       "keypoints": [
-        "Wyatt-Ras hizo sus primeras declaraciones públicas sobre la crisis financiera del HOH.",
-        "Su mensaje es que el gobierno no dará un cheque en blanco al hospital.",
-        "Condiciona cualquier apoyo adicional a una investigación de las finanzas del hospital.",
-        "La declaración se suma a la disputa por el financiamiento del hospital, en la que ya han intervenido la dirección, los sindicatos y la oposición."
+        "ABVO y SIMABO, dos sindicatos del sector educativo de Bonaire, están listos para intensificar sus acciones.",
+        "El objetivo es que los trabajadores de la educación reciban beneficios laborales.",
+        "El reporte no indica qué forma podrían tomar las acciones.",
+        "Una postura más dura podría afectar el funcionamiento de las escuelas si las conversaciones se estancan."
       ],
       "body": [
-        "La ministra de Salud, Mervin Wyatt-Ras, rompió su silencio sobre los problemas financieros del principal hospital de Aruba, el HOH. Su postura es que el gobierno no puede simplemente cubrir el déficit del hospital sin establecer primero qué salió mal.",
-        "Los comentarios surgen en un momento en que ha aumentado la presión sobre el esquema de financiamiento. La dirección del hospital, los sindicatos del personal y la oposición han opinado sobre la disputa en los últimos días. La posición de la ministra indica que el gobierno quiere escrutinio de las finanzas del hospital antes de comprometer más dinero público.",
-        "Solo estaba disponible el inicio del artículo, por lo que aún se desconocen el monto en juego, la forma que tendría la investigación y cualquier calendario. Los pacientes, el personal del hospital y las arcas públicas se verán afectados por la manera en que se resuelva la disputa."
+        "Dos sindicatos que representan a los trabajadores de la educación de Bonaire, ABVO y SIMABO, han señalado que escalarán sus acciones. Su objetivo es obtener beneficios laborales para el personal del sector, según un reporte desde Kralendijk.",
+        "El texto disponible del reporte es breve. No enumera qué beneficios están en disputa, no nombra al empleador ni a la autoridad involucrada, ni indica qué medidas consideran los sindicatos. Esos detalles no están confirmados aquí.",
+        "La advertencia es relevante porque la educación es uno de los mayores empleadores del servicio público en la isla, y cualquier escalada podría afectar a escuelas, alumnos y padres. También se suma a la presión sobre el gobierno de la isla en torno a las condiciones laborales en el sector público. Los próximos acontecimientos mostrarán si la disputa se resuelve mediante el diálogo o se convierte en una acción laboral formal."
+      ]
+    }
+  },
+  {
+    "id": "5b0bfdd2bf76",
+    "slug": "bonaire-s-playa-pabou-fishing-harbour-restoration-is-finished-and-handed-to-the--5b0bfd",
+    "island": "bonaire",
+    "topic": "economy",
+    "published_at": "2026-11-13T08:00:00.000Z",
+    "source_id": "extra",
+    "source_name": "Extra",
+    "source_url": "https://extra.cw/waf-di-piskado-entrega-na-entidat-publiko",
+    "also_covered": [],
+    "en": {
+      "title": "Bonaire's Playa Pabou fishing harbour restoration is finished and handed to the island government",
+      "standfirst": "After eight months of work, the restoration of the fishing harbour at Playa Pabou has been completed and handed over to the Public Entity of Bonaire.",
+      "keypoints": [
+        "The Playa Pabou fishing harbour restoration took eight months.",
+        "The finished project was handed over to the Public Entity of Bonaire.",
+        "The island government now takes over the facility.",
+        "The available text gives no cost, contractor or scope details."
+      ],
+      "body": [
+        "The restoration of the fishing harbour at Playa Pabou, on Bonaire, is complete. According to Extra, the work took eight months, and the project has now been formally delivered to the Public Entity, the island's government.",
+        "The handover means the Public Entity now takes responsibility for the facility. A working harbour is basic infrastructure for Bonaire's fishers, who depend on safe landing and mooring places for their livelihoods.",
+        "The report is behind a paywall, and the available text does not say what the project cost, who carried it out or what exactly was repaired or rebuilt. It also does not say when the harbour will be fully back in use. Those details will determine how much the project helps local fishers and the wider coastal economy."
+      ]
+    },
+    "nl": {
+      "title": "Herstel van de vissershaven bij Playa Pabou op Bonaire klaar en overgedragen aan het eilandbestuur",
+      "standfirst": "Na acht maanden werk is de restauratie van de vissershaven bij Playa Pabou afgerond en overgedragen aan het Openbaar Lichaam Bonaire.",
+      "keypoints": [
+        "De restauratie van de vissershaven bij Playa Pabou duurde acht maanden.",
+        "Het opgeleverde project is overgedragen aan het Openbaar Lichaam Bonaire.",
+        "Het eilandbestuur neemt de voorziening nu over.",
+        "De beschikbare tekst noemt geen kosten, aannemer of omvang van de werkzaamheden."
+      ],
+      "body": [
+        "De restauratie van de vissershaven bij Playa Pabou op Bonaire is voltooid. Volgens Extra duurde het werk acht maanden en is het project inmiddels formeel opgeleverd aan het Openbaar Lichaam, het eilandbestuur.",
+        "Met de overdracht neemt het Openbaar Lichaam de verantwoordelijkheid voor de voorziening over. Een werkende haven is basisinfrastructuur voor de vissers van Bonaire, die afhankelijk zijn van veilige aanlegplaatsen voor hun inkomen.",
+        "Het artikel zit achter een betaalmuur en de beschikbare tekst vermeldt niet wat het project kostte, wie het uitvoerde of wat precies is hersteld of vernieuwd. Ook is niet bekend wanneer de haven weer volledig in gebruik is. Die details bepalen hoeveel het project de lokale vissers en de bredere kusteconomie oplevert."
+      ]
+    },
+    "es": {
+      "title": "Concluye la restauración del puerto pesquero de Playa Pabou, en Bonaire, y se entrega al gobierno de la isla",
+      "standfirst": "Tras ocho meses de trabajos, se completó la restauración del puerto pesquero de Playa Pabou y fue entregada a la Entidad Pública de Bonaire.",
+      "keypoints": [
+        "La restauración del puerto pesquero de Playa Pabou tomó ocho meses.",
+        "El proyecto terminado fue entregado a la Entidad Pública de Bonaire.",
+        "El gobierno de la isla asume ahora la instalación.",
+        "El texto disponible no ofrece detalles de costo, contratista ni alcance."
+      ],
+      "body": [
+        "La restauración del puerto pesquero de Playa Pabou, en Bonaire, está completa. Según Extra, los trabajos duraron ocho meses y el proyecto fue entregado formalmente a la Entidad Pública, el gobierno de la isla.",
+        "La entrega significa que la Entidad Pública asume ahora la responsabilidad de la instalación. Un puerto en funcionamiento es infraestructura básica para los pescadores de Bonaire, que dependen de lugares seguros de desembarque y amarre para su sustento.",
+        "El reporte está tras un muro de pago y el texto disponible no indica cuánto costó el proyecto, quién lo ejecutó ni qué se reparó o reconstruyó exactamente. Tampoco señala cuándo volverá a estar plenamente en uso el puerto. Esos detalles determinarán cuánto beneficia el proyecto a los pescadores locales y a la economía costera en general."
       ]
     }
   },
@@ -21468,114 +21636,61 @@
     }
   },
   {
-    "id": "5b0bfdd2bf76",
-    "slug": "bonaire-s-playa-pabou-fishing-harbour-restoration-is-finished-and-handed-to-the--5b0bfd",
-    "island": "bonaire",
-    "topic": "economy",
+    "id": "a760f3100a4e",
+    "slug": "aruba-s-health-minister-no-blank-cheque-for-the-hospital-without-an-investigatio-a760f3",
+    "island": "aruba",
+    "topic": "politics",
     "published_at": "2026-11-13T08:00:00.000Z",
     "source_id": "extra",
     "source_name": "Extra",
-    "source_url": "https://extra.cw/waf-di-piskado-entrega-na-entidat-publiko",
-    "also_covered": [],
+    "source_url": "https://extra.cw/wyatt-ras-gobierno-no-por-duna-hospital-un-cheque-blanco-sin-investigacion",
+    "also_covered": [
+      "https://noticiacla.com/news/42365",
+      "https://masnoticia.com/evelyn-wever-croes-gobierno-no-por-laga-pueblo-paga-e-prijs-di-crisis-di-hospital/"
+    ],
     "en": {
-      "title": "Bonaire's Playa Pabou fishing harbour restoration is finished and handed to the island government",
-      "standfirst": "After eight months of work, the restoration of the fishing harbour at Playa Pabou has been completed and handed over to the Public Entity of Bonaire.",
+      "title": "Aruba's health minister: no blank cheque for the hospital without an investigation",
+      "standfirst": "Health Minister Mervin Wyatt-Ras has spoken publicly for the first time on the financial crisis at Hospital Dr. Horacio E. Oduber (HOH). She says the government cannot hand the hospital open-ended funding before the causes are examined.",
       "keypoints": [
-        "The Playa Pabou fishing harbour restoration took eight months.",
-        "The finished project was handed over to the Public Entity of Bonaire.",
-        "The island government now takes over the facility.",
-        "The available text gives no cost, contractor or scope details."
+        "Wyatt-Ras made her first public comments on the HOH financial crisis.",
+        "Her message is that the government will not give the hospital a blank cheque.",
+        "She ties any further support to an investigation into the hospital's finances.",
+        "The statement adds to the dispute over hospital funding, which has already involved management, unions and the opposition."
       ],
       "body": [
-        "The restoration of the fishing harbour at Playa Pabou, on Bonaire, is complete. According to Extra, the work took eight months, and the project has now been formally delivered to the Public Entity, the island's government.",
-        "The handover means the Public Entity now takes responsibility for the facility. A working harbour is basic infrastructure for Bonaire's fishers, who depend on safe landing and mooring places for their livelihoods.",
-        "The report is behind a paywall, and the available text does not say what the project cost, who carried it out or what exactly was repaired or rebuilt. It also does not say when the harbour will be fully back in use. Those details will determine how much the project helps local fishers and the wider coastal economy."
+        "Health Minister Mervin Wyatt-Ras has broken her silence on the financial problems at Aruba's main hospital, HOH. Her stance is that the government cannot simply cover the hospital's gap without first establishing what went wrong.",
+        "The comments come as pressure on the funding arrangement has grown. Hospital management, staff unions and the opposition have all weighed in on the dispute in recent days. The minister's position signals that the government wants scrutiny of the hospital's finances before committing more public money.",
+        "Only the opening of the article was available, so the amount at stake, the form the investigation would take and any timeline are not yet known. Patients, hospital staff and the public purse all stand to be affected by how the dispute is resolved."
       ]
     },
     "nl": {
-      "title": "Herstel van de vissershaven bij Playa Pabou op Bonaire klaar en overgedragen aan het eilandbestuur",
-      "standfirst": "Na acht maanden werk is de restauratie van de vissershaven bij Playa Pabou afgerond en overgedragen aan het Openbaar Lichaam Bonaire.",
+      "title": "Minister van Volksgezondheid Aruba: geen blanco cheque voor ziekenhuis zonder onderzoek",
+      "standfirst": "Minister van Volksgezondheid Mervin Wyatt-Ras heeft voor het eerst publiekelijk gereageerd op de financiële crisis bij Hospital Dr. Horacio E. Oduber (HOH). Volgens haar kan de regering het ziekenhuis geen onbeperkte financiering geven voordat de oorzaken zijn onderzocht.",
       "keypoints": [
-        "De restauratie van de vissershaven bij Playa Pabou duurde acht maanden.",
-        "Het opgeleverde project is overgedragen aan het Openbaar Lichaam Bonaire.",
-        "Het eilandbestuur neemt de voorziening nu over.",
-        "De beschikbare tekst noemt geen kosten, aannemer of omvang van de werkzaamheden."
+        "Wyatt-Ras deed haar eerste openbare uitspraken over de financiële crisis bij HOH.",
+        "Haar boodschap: de regering geeft het ziekenhuis geen blanco cheque.",
+        "Verdere steun koppelt zij aan een onderzoek naar de financiën van het ziekenhuis.",
+        "De uitspraak komt bovenop het geschil over de ziekenhuisfinanciering, waarin directie, vakbonden en oppositie zich al hebben gemengd."
       ],
       "body": [
-        "De restauratie van de vissershaven bij Playa Pabou op Bonaire is voltooid. Volgens Extra duurde het werk acht maanden en is het project inmiddels formeel opgeleverd aan het Openbaar Lichaam, het eilandbestuur.",
-        "Met de overdracht neemt het Openbaar Lichaam de verantwoordelijkheid voor de voorziening over. Een werkende haven is basisinfrastructuur voor de vissers van Bonaire, die afhankelijk zijn van veilige aanlegplaatsen voor hun inkomen.",
-        "Het artikel zit achter een betaalmuur en de beschikbare tekst vermeldt niet wat het project kostte, wie het uitvoerde of wat precies is hersteld of vernieuwd. Ook is niet bekend wanneer de haven weer volledig in gebruik is. Die details bepalen hoeveel het project de lokale vissers en de bredere kusteconomie oplevert."
+        "Minister van Volksgezondheid Mervin Wyatt-Ras heeft haar stilte doorbroken over de financiële problemen bij het grootste ziekenhuis van Aruba, HOH. Zij vindt dat de regering het tekort niet zomaar kan dekken zonder eerst vast te stellen wat er is misgegaan.",
+        "De opmerkingen komen op een moment dat de druk op de financieringsregeling groeit. Ziekenhuisdirectie, vakbonden en oppositie hebben zich de afgelopen dagen in het geschil gemengd. Het standpunt van de minister laat zien dat de regering het ziekenhuis eerst wil doorlichten voordat er meer publiek geld wordt toegezegd.",
+        "Van het artikel was alleen de aanhef beschikbaar. Het bedrag dat op het spel staat, de vorm van het onderzoek en de planning zijn daarom nog niet bekend. Patiënten, ziekenhuispersoneel en de overheidskas worden geraakt door de manier waarop het geschil wordt opgelost."
       ]
     },
     "es": {
-      "title": "Concluye la restauración del puerto pesquero de Playa Pabou, en Bonaire, y se entrega al gobierno de la isla",
-      "standfirst": "Tras ocho meses de trabajos, se completó la restauración del puerto pesquero de Playa Pabou y fue entregada a la Entidad Pública de Bonaire.",
+      "title": "Ministra de Salud de Aruba: no habrá cheque en blanco para el hospital sin una investigación",
+      "standfirst": "La ministra de Salud, Mervin Wyatt-Ras, habló públicamente por primera vez sobre la crisis financiera del Hospital Dr. Horacio E. Oduber (HOH). Afirma que el gobierno no puede entregar al hospital financiamiento ilimitado antes de examinar las causas.",
       "keypoints": [
-        "La restauración del puerto pesquero de Playa Pabou tomó ocho meses.",
-        "El proyecto terminado fue entregado a la Entidad Pública de Bonaire.",
-        "El gobierno de la isla asume ahora la instalación.",
-        "El texto disponible no ofrece detalles de costo, contratista ni alcance."
+        "Wyatt-Ras hizo sus primeras declaraciones públicas sobre la crisis financiera del HOH.",
+        "Su mensaje es que el gobierno no dará un cheque en blanco al hospital.",
+        "Condiciona cualquier apoyo adicional a una investigación de las finanzas del hospital.",
+        "La declaración se suma a la disputa por el financiamiento del hospital, en la que ya han intervenido la dirección, los sindicatos y la oposición."
       ],
       "body": [
-        "La restauración del puerto pesquero de Playa Pabou, en Bonaire, está completa. Según Extra, los trabajos duraron ocho meses y el proyecto fue entregado formalmente a la Entidad Pública, el gobierno de la isla.",
-        "La entrega significa que la Entidad Pública asume ahora la responsabilidad de la instalación. Un puerto en funcionamiento es infraestructura básica para los pescadores de Bonaire, que dependen de lugares seguros de desembarque y amarre para su sustento.",
-        "El reporte está tras un muro de pago y el texto disponible no indica cuánto costó el proyecto, quién lo ejecutó ni qué se reparó o reconstruyó exactamente. Tampoco señala cuándo volverá a estar plenamente en uso el puerto. Esos detalles determinarán cuánto beneficia el proyecto a los pescadores locales y a la economía costera en general."
-      ]
-    }
-  },
-  {
-    "id": "bed8c7f81b4d",
-    "slug": "bonaire-teachers-unions-threaten-tougher-action-over-labour-benefits-bed8c7",
-    "island": "bonaire",
-    "topic": "economy",
-    "published_at": "2026-11-13T08:00:00.000Z",
-    "source_id": "extra",
-    "source_name": "Extra",
-    "source_url": "https://extra.cw/menasa-di-akshon-den-ensenansa",
-    "also_covered": [],
-    "en": {
-      "title": "Bonaire teachers' unions threaten tougher action over labour benefits",
-      "standfirst": "Education unions ABVO and SIMABO say they are prepared to step up their action on Bonaire. They want education staff to receive the labour benefits they are seeking.",
-      "keypoints": [
-        "ABVO and SIMABO, two unions in Bonaire's education sector, are ready to intensify their action.",
-        "The goal is for education workers to receive labour benefits.",
-        "The report does not say what form the action could take.",
-        "A tougher stance could disrupt schools if talks stall."
-      ],
-      "body": [
-        "Two unions representing Bonaire's education workers, ABVO and SIMABO, have signalled that they will escalate their action. Their aim is to secure labour benefits for staff in the sector, according to a report from Kralendijk.",
-        "The available text of the report is brief. It does not list which benefits are in dispute, name the employer or authority involved, or say what measures the unions are considering. Those details are not confirmed here.",
-        "The warning matters because education is one of the largest public-service employers on the island, and any escalation could affect schools, pupils and parents. It also adds to pressure on the island government over public-sector working conditions. Further developments will show whether the dispute is resolved through talks or turns into formal industrial action."
-      ]
-    },
-    "nl": {
-      "title": "Onderwijsbonden Bonaire dreigen met scherpere acties om arbeidsvoorwaarden",
-      "standfirst": "De onderwijsbonden ABVO en SIMABO zijn bereid hun acties op Bonaire op te voeren. Zij willen dat onderwijspersoneel de gevraagde arbeidsvoorwaarden krijgt.",
-      "keypoints": [
-        "ABVO en SIMABO, twee bonden in het Bonairiaanse onderwijs, willen hun acties intensiveren.",
-        "Het doel is dat onderwijspersoneel arbeidsvoorwaardelijke voordelen ontvangt.",
-        "Het bericht meldt niet welke vorm de acties kunnen krijgen.",
-        "Een hardere opstelling kan scholen raken als het overleg stokt."
-      ],
-      "body": [
-        "Twee bonden die het Bonairiaanse onderwijspersoneel vertegenwoordigen, ABVO en SIMABO, geven aan hun acties te willen opvoeren. Ze willen dat medewerkers in de sector arbeidsvoorwaardelijke voordelen krijgen, meldt een bericht uit Kralendijk.",
-        "De beschikbare tekst van het bericht is kort. Er staat niet in om welke voordelen het precies gaat, welke werkgever of overheidsinstantie betrokken is of welke maatregelen de bonden overwegen. Die details zijn hier niet bevestigd.",
-        "De waarschuwing is relevant omdat onderwijs een van de grootste publieke werkgevers op het eiland is. Opvoering van de acties kan gevolgen hebben voor scholen, leerlingen en ouders. Ook zet het de eilandelijke overheid onder druk als het gaat om arbeidsvoorwaarden in de publieke sector. Vervolgontwikkelingen zullen uitwijzen of het geschil via overleg wordt opgelost of uitmondt in formele acties."
-      ]
-    },
-    "es": {
-      "title": "Los sindicatos docentes de Bonaire amenazan con endurecer sus acciones por beneficios laborales",
-      "standfirst": "Los sindicatos de educación ABVO y SIMABO dicen estar dispuestos a intensificar sus acciones en Bonaire. Quieren que el personal educativo reciba los beneficios laborales que reclaman.",
-      "keypoints": [
-        "ABVO y SIMABO, dos sindicatos del sector educativo de Bonaire, están listos para intensificar sus acciones.",
-        "El objetivo es que los trabajadores de la educación reciban beneficios laborales.",
-        "El reporte no indica qué forma podrían tomar las acciones.",
-        "Una postura más dura podría afectar el funcionamiento de las escuelas si las conversaciones se estancan."
-      ],
-      "body": [
-        "Dos sindicatos que representan a los trabajadores de la educación de Bonaire, ABVO y SIMABO, han señalado que escalarán sus acciones. Su objetivo es obtener beneficios laborales para el personal del sector, según un reporte desde Kralendijk.",
-        "El texto disponible del reporte es breve. No enumera qué beneficios están en disputa, no nombra al empleador ni a la autoridad involucrada, ni indica qué medidas consideran los sindicatos. Esos detalles no están confirmados aquí.",
-        "La advertencia es relevante porque la educación es uno de los mayores empleadores del servicio público en la isla, y cualquier escalada podría afectar a escuelas, alumnos y padres. También se suma a la presión sobre el gobierno de la isla en torno a las condiciones laborales en el sector público. Los próximos acontecimientos mostrarán si la disputa se resuelve mediante el diálogo o se convierte en una acción laboral formal."
+        "La ministra de Salud, Mervin Wyatt-Ras, rompió su silencio sobre los problemas financieros del principal hospital de Aruba, el HOH. Su postura es que el gobierno no puede simplemente cubrir el déficit del hospital sin establecer primero qué salió mal.",
+        "Los comentarios surgen en un momento en que ha aumentado la presión sobre el esquema de financiamiento. La dirección del hospital, los sindicatos del personal y la oposición han opinado sobre la disputa en los últimos días. La posición de la ministra indica que el gobierno quiere escrutinio de las finanzas del hospital antes de comprometer más dinero público.",
+        "Solo estaba disponible el inicio del artículo, por lo que aún se desconocen el monto en juego, la forma que tendría la investigación y cualquier calendario. Los pacientes, el personal del hospital y las arcas públicas se verán afectados por la manera en que se resuelva la disputa."
       ]
     }
   },
@@ -22958,121 +23073,6 @@
         "Pieters, diputado del partido opositor PPA, cuestiona al ministro Geoffrey Wever sobre la supervisión de Free Zone Aruba. En su opinión, un resultado positivo en 2025 no elimina el deber del ministro de rendir cuentas por los años anteriores. Dice que sus preguntas abarcan de 2021 a 2024.",
         "Señala una evaluación de PwC de 2022 que, según él, identificó problemas en la administración y las operaciones de la empresa. Afirma que también encontró resultados financieros negativos y primas de pensión que presuntamente no se pagaron. Califica el tema de las pensiones como especialmente grave porque afecta los derechos y la seguridad financiera de los empleados. También menciona el caso del exdirector Greg Peterson, quien perdió un juicio, y pregunta dónde recae la responsabilidad ministerial.",
         "Pieters dice que el PPA solicitó una hora de preguntas el 29 de julio de 2025 con más de 15 preguntas y ha enviado recordatorios, pero la sesión no se ha realizado. Sostiene que el Parlamento debe poder fiscalizar al Gobierno. Pide una explicación por escrito de lo que encontró PwC, la situación financiera de la empresa y las medidas adoptadas."
-      ]
-    }
-  },
-  {
-    "id": "40796a7da0fb",
-    "slug": "bonaire-parties-push-back-on-dutch-criticism-citing-progress-on-waste-housing-an-40796a",
-    "island": "bonaire",
-    "topic": "politics",
-    "published_at": "2026-11-12T12:14:21.000Z",
-    "source_id": "bonaire-nu",
-    "source_name": "Bonaire.nu",
-    "source_url": "https://www.bonaire.nu/nieuws/politiek-bestuur/98449/politieke-partijen-verdedigen-voortgang-bestuur-bonaire-na-kritiek-van-der-burg",
-    "also_covered": [],
-    "en": {
-      "title": "Bonaire parties push back on Dutch criticism, citing progress on waste, housing and transport",
-      "standfirst": "Three of four Island Council groups that responded reject State Secretary Van der Burg's view that Bonaire is moving too slowly. They point to concrete steps and say The Hague must also do more.",
-      "keypoints": [
-        "MPB, UPB and the Serberie group answered Bonaire.nu; PDB did not respond.",
-        "MPB says the island government has reserved or invested over $10 million in waste, and that work on the Dawari district, planned to have 200 affordable homes, starts next week.",
-        "MPB asks the Netherlands for structural waste funding and lower fuel excise to ease living costs.",
-        "UPB wants agreements, funding and cooperation rather than public criticism."
-      ],
-      "body": [
-        "Political parties on Bonaire have largely rejected the criticism voiced last Friday by Dutch State Secretary Eric van der Burg, who said progress on key problems is insufficient and that the coming election should not delay decisions. The parties acknowledge that much work remains.",
-        "MPB leader Hennyson Thielman cited the first public-transport bus arriving, new refuse trucks and more than $10 million reserved or invested by the island government in tackling waste. He also noted that residents waiting for land since 2010 and 2011 were offered a leasehold plot on 4 November, and that infrastructure work for Dawari begins next week. He asked the Netherlands for lasting waste funding and lower fuel excise.",
-        "UPB spokesperson Jolinda Craane welcomed Dutch attention but wants it turned into agreements and resources. She argued The Hague must meet its own obligations to the BES islands. Council member Salma Serberie said movement has resumed after three years of stagnation, and that complex issues cannot be solved within six months."
-      ]
-    },
-    "nl": {
-      "title": "Bonairiaanse partijen weerspreken Haagse kritiek en wijzen op voortgang bij afval, wonen en vervoer",
-      "standfirst": "Drie van de vier Eilandsraadfracties die reageerden, delen het beeld van staatssecretaris Van der Burg niet dat Bonaire te traag vordert. Zij wijzen op concrete stappen en vinden dat ook Den Haag meer moet doen.",
-      "keypoints": [
-        "MPB, UPB en fractie Serberie reageerden op Bonaire.nu; de PDB reageerde niet.",
-        "MPB zegt dat het eilandsbestuur ruim 10 miljoen dollar voor afval heeft gereserveerd of geïnvesteerd, en dat volgende week de werkzaamheden starten voor wijk Dawari met 200 betaalbare woningen.",
-        "MPB vraagt Nederland om structurele afvalfinanciering en lagere brandstofaccijns tegen de hoge kosten van levensonderhoud.",
-        "UPB wil afspraken, middelen en samenwerking in plaats van verwijten via de media."
-      ],
-      "body": [
-        "Politieke partijen op Bonaire wijzen de kritiek van staatssecretaris Eric van der Burg grotendeels af. Hij zei afgelopen vrijdag dat de voortgang bij belangrijke problemen onvoldoende is en dat de komende verkiezingen geen reden zijn om besluiten uit te stellen. De partijen erkennen wel dat er nog veel werk ligt.",
-        "MPB-fractievoorzitter Hennyson Thielman noemde de eerste bus voor het openbaar vervoer, nieuwe vuilniswagens en ruim 10 miljoen dollar die het bestuur voor afval heeft gereserveerd of geïnvesteerd. Op 4 november kregen mensen die sinds 2010 en 2011 wachtten een optie op een erfpachtkavel, en volgende week begint de infrastructuur voor Dawari. Hij vroeg Nederland om structurele afvalfinanciering en lagere brandstofaccijns.",
-        "UPB-woordvoerder Jolinda Craane verwelkomt de Haagse aandacht, maar wil dat die concreet wordt in afspraken en middelen. Volgens haar moet Den Haag ook zijn verplichtingen aan de BES-eilanden nakomen. Eilandsraadslid Salma Serberie zei dat er na drie jaar stilstand weer beweging is en dat complexe kwesties niet in zes maanden zijn op te lossen."
-      ]
-    },
-    "es": {
-      "title": "Partidos de Bonaire rechazan las críticas neerlandesas y citan avances en residuos, vivienda y transporte",
-      "standfirst": "Tres de los cuatro grupos del Consejo Insular que respondieron rechazan la opinión del secretario de Estado Van der Burg de que Bonaire avanza con demasiada lentitud. Señalan medidas concretas y dicen que La Haya también debe hacer más.",
-      "keypoints": [
-        "MPB, UPB y el grupo Serberie respondieron a Bonaire.nu; PDB no respondió.",
-        "MPB dice que el gobierno insular ha reservado o invertido más de $10 millones en residuos y que el trabajo en el barrio Dawari, que contará con 200 viviendas asequibles, comienza la próxima semana.",
-        "MPB pide a los Países Bajos financiamiento estructural para los residuos y menores impuestos especiales sobre los combustibles para aliviar el costo de vida.",
-        "UPB quiere acuerdos, financiamiento y cooperación en lugar de críticas públicas."
-      ],
-      "body": [
-        "Los partidos políticos de Bonaire han rechazado en gran medida las críticas expresadas el viernes pasado por el secretario de Estado neerlandés Eric van der Burg, quien dijo que el avance en los problemas clave es insuficiente y que las próximas elecciones no deben retrasar las decisiones. Los partidos reconocen que queda mucho por hacer.",
-        "El líder de MPB, Hennyson Thielman, citó la llegada del primer autobús de transporte público, los nuevos camiones recolectores de basura y más de $10 millones reservados o invertidos por el gobierno insular para enfrentar el problema de los residuos. También señaló que a los residentes que esperaban terrenos desde 2010 y 2011 se les ofreció una parcela en arrendamiento el 4 de noviembre, y que las obras de infraestructura de Dawari comienzan la próxima semana. Pidió a los Países Bajos financiamiento duradero para los residuos y menores impuestos especiales sobre los combustibles.",
-        "La portavoz de UPB, Jolinda Craane, valoró la atención neerlandesa, pero quiere que se traduzca en acuerdos y recursos. Argumentó que La Haya debe cumplir sus propias obligaciones con las islas BES. La concejal Salma Serberie dijo que se ha reanudado el movimiento tras tres años de estancamiento y que los asuntos complejos no pueden resolverse en seis meses."
-      ]
-    }
-  },
-  {
-    "id": "b0acaef7895f",
-    "slug": "aruba-s-parliament-gets-a-2027-budget-of-almost-afl-16-5-million-with-investment-b0acae",
-    "island": "aruba",
-    "topic": "economy",
-    "published_at": "2026-11-12T10:52:52.000Z",
-    "source_id": "aruba-nu",
-    "source_name": "Aruba.nu",
-    "source_url": "https://www.aruba.nu/nieuws/overheid/98439/aruba-trekt-50-procent-meer-uit-voor-investeringen-in-parlement",
-    "also_covered": [
-      "https://noticiacla.com/news/42409",
-      "https://extra.cw/parlamento-di-aruba-ta-aumenta-inversion-cu-50-pa-2027"
-    ],
-    "en": {
-      "title": "Aruba's Parliament gets a 2027 budget of almost Afl. 16.5 million, with investment up 50%",
-      "standfirst": "Aruba's Parliament will have a 2027 budget of Afl. 16,460,400, about 1.9% more than in 2026. The whole increase comes from capital spending, while running costs stay exactly the same.",
-      "keypoints": [
-        "Capital investment rises from Afl. 600,000 in 2026 to Afl. 900,000 in 2027, an increase of 50%.",
-        "Running costs stay at Afl. 15,560,400, the same as in 2026; Afl. 15,319,800 comes from the national treasury and Afl. 240,600 from pension contributions.",
-        "The budget was set by national ordinance on 4 November and published in the Official Gazette on 10 November.",
-        "The ordinance does not say what the extra investment money will pay for."
-      ],
-      "body": [
-        "Aruba's Parliament will operate on a 2027 budget of Afl. 16,460,400, roughly Afl. 300,000 more than this year. The rise, about 1.9%, is entirely due to capital spending, which goes up by half to Afl. 900,000.",
-        "Regular costs are unchanged for the second year running at Afl. 15,560,400. Of that, Afl. 15,319,800 is funded from the national treasury and the remaining Afl. 240,600 consists of pension contributions.",
-        "The published ordinance gives no breakdown of the additional investment money. It does not show whether it is meant for accommodation, IT, equipment or other facilities. An unchanged total does not necessarily mean every line item is flat, since money can shift between staffing, allowances and other costs within the budget."
-      ]
-    },
-    "nl": {
-      "title": "Staten van Aruba krijgen begroting 2027 van bijna Afl. 16,5 miljoen, investeringen 50% hoger",
-      "standfirst": "De Staten van Aruba krijgen voor 2027 een begroting van Afl. 16.460.400, zo'n 1,9% meer dan in 2026. De volledige stijging komt uit kapitaaluitgaven; de exploitatiekosten blijven precies gelijk.",
-      "keypoints": [
-        "De investeringen stijgen van Afl. 600.000 in 2026 naar Afl. 900.000 in 2027, een toename van 50%.",
-        "De exploitatiekosten blijven Afl. 15.560.400, gelijk aan 2026; Afl. 15.319.800 komt uit de landskas en Afl. 240.600 uit pensioenbijdragen.",
-        "De begroting is op 4 november bij landsverordening vastgesteld en op 10 november in het Afkondigingsblad gepubliceerd.",
-        "De verordening vermeldt niet waaraan de extra investeringsmiddelen worden besteed."
-      ],
-      "body": [
-        "Het Arubaanse parlement werkt in 2027 met een begroting van Afl. 16.460.400, ongeveer Afl. 300.000 meer dan dit jaar. De stijging van circa 1,9% komt volledig door de kapitaaluitgaven, die met de helft toenemen tot Afl. 900.000.",
-        "De reguliere kosten blijven voor het tweede jaar op rij ongewijzigd op Afl. 15.560.400. Daarvan wordt Afl. 15.319.800 uit de landskas gefinancierd en bestaat de resterende Afl. 240.600 uit pensioenbijdragen.",
-        "De gepubliceerde verordening bevat geen uitsplitsing van de extra investeringen. Het blijft dus onduidelijk of het geld bedoeld is voor huisvesting, ICT, inventaris of andere voorzieningen. Een gelijk totaal betekent bovendien niet dat elke afzonderlijke post gelijk blijft, want binnen de begroting kan geschoven worden tussen personeelskosten, vergoedingen en overige uitgaven."
-      ]
-    },
-    "es": {
-      "title": "El Parlamento de Aruba tendrá un presupuesto de casi Afl. 16,5 millones para 2027, con la inversión al alza un 50 %",
-      "standfirst": "El Parlamento de Aruba contará en 2027 con un presupuesto de Afl. 16,460,400, alrededor de 1,9 % más que en 2026. Todo el aumento proviene del gasto de capital, mientras que los costos operativos se mantienen exactamente iguales.",
-      "keypoints": [
-        "La inversión de capital sube de Afl. 600,000 en 2026 a Afl. 900,000 en 2027, un aumento del 50 %.",
-        "Los costos operativos se mantienen en Afl. 15,560,400, igual que en 2026; Afl. 15,319,800 provienen de la tesorería nacional y Afl. 240,600 de aportes de pensión.",
-        "El presupuesto se fijó mediante ordenanza nacional el 4 de noviembre y se publicó en la Gaceta Oficial el 10 de noviembre.",
-        "La ordenanza no indica en qué se gastará el dinero adicional de inversión."
-      ],
-      "body": [
-        "El Parlamento de Aruba funcionará en 2027 con un presupuesto de Afl. 16,460,400, aproximadamente Afl. 300,000 más que este año. El aumento, de cerca de 1,9 %, se debe por completo al gasto de capital, que sube en la mitad hasta Afl. 900,000.",
-        "Los costos regulares no cambian por segundo año consecutivo y se mantienen en Afl. 15,560,400. De esa suma, Afl. 15,319,800 se financian con la tesorería nacional y los Afl. 240,600 restantes corresponden a aportes de pensión.",
-        "La ordenanza publicada no ofrece un desglose del dinero adicional para inversión. No muestra si está destinado a instalaciones, informática, equipos u otros servicios. Un total sin cambios no significa necesariamente que cada partida se mantenga igual, ya que el dinero puede trasladarse dentro del presupuesto entre personal, prestaciones y otros costos."
       ]
     }
   }
