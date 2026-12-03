@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T08:16:06.522Z",
+  "updated_at": "2026-12-03T12:53:11.541Z",
   "items": [
     {
       "id": "usd-eur",
@@ -11,10 +11,10 @@
       "url": "https://www.ecb.europa.eu",
       "note_en": null,
       "note_nl": null,
-      "value": "0.917",
-      "period": "2026-12-01",
+      "value": "0.921",
+      "period": "2026-12-02",
       "change": null,
-      "updated_at": "2026-12-02T08:16:06.522Z"
+      "updated_at": "2026-12-03T12:53:11.541Z"
     },
     {
       "id": "eur-awg",
@@ -26,10 +26,10 @@
       "url": "https://www.cbaruba.org",
       "note_en": null,
       "note_nl": null,
-      "value": "1.952",
-      "period": "2026-12-01",
+      "value": "1.943",
+      "period": "2026-12-02",
       "change": null,
-      "updated_at": "2026-12-02T08:16:06.522Z"
+      "updated_at": "2026-12-03T12:53:11.541Z"
     },
     {
       "id": "usd-cop",
@@ -41,10 +41,10 @@
       "url": "https://www.exchangerate-api.com",
       "note_en": null,
       "note_nl": null,
-      "value": "3,512",
-      "period": "2026-12-02",
+      "value": "3,440",
+      "period": "2026-12-03",
       "change": null,
-      "updated_at": "2026-12-02T08:16:06.522Z"
+      "updated_at": "2026-12-03T12:53:11.541Z"
     },
     {
       "id": "brent",
@@ -56,10 +56,10 @@
       "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
       "note_en": null,
       "note_nl": null,
-      "value": "91.80",
-      "period": "2026-11-24",
+      "value": "98.28",
+      "period": "2026-12-01",
       "change": null,
-      "updated_at": "2026-12-02T08:16:06.522Z"
+      "updated_at": "2026-12-03T12:53:11.541Z"
     },
     {
       "id": "cpi-aw",
@@ -88,7 +88,7 @@
       "value": "1.5",
       "period": "Sep 2026",
       "change": null,
-      "updated_at": "2026-11-30T23:41:47.194Z"
+      "updated_at": "2026-12-03T12:53:11.541Z"
     },
     {
       "id": "arrivals-aw",
@@ -100,10 +100,10 @@
       "url": "https://www.ata.aw",
       "note_en": null,
       "note_nl": null,
-      "value": "+17.1",
-      "period": "Sep 2026",
+      "value": "+16.2",
+      "period": "Oct 2026",
       "change": null,
-      "updated_at": "2026-11-30T23:41:47.194Z"
+      "updated_at": "2026-12-03T12:53:11.541Z"
     },
     {
       "id": "arrivals-cw",
@@ -118,7 +118,7 @@
       "value": "+11.7",
       "period": "Oct 2026",
       "change": null,
-      "updated_at": "2026-11-30T23:41:47.194Z"
+      "updated_at": "2026-12-03T12:53:11.541Z"
     },
     {
       "id": "fuel-aw",
