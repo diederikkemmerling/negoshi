@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T02:20:06.643Z",
+  "updated_at": "2026-12-14T02:11:43.475Z",
   "items": [
     {
       "id": "usd-eur",
@@ -14,7 +14,7 @@
       "value": "0.924",
       "period": "2026-12-11",
       "change": null,
-      "updated_at": "2026-12-13T02:20:06.643Z"
+      "updated_at": "2026-12-14T02:11:43.475Z"
     },
     {
       "id": "eur-awg",
@@ -29,7 +29,7 @@
       "value": "1.937",
       "period": "2026-12-11",
       "change": null,
-      "updated_at": "2026-12-13T02:20:06.643Z"
+      "updated_at": "2026-12-14T02:11:43.475Z"
     },
     {
       "id": "usd-cop",
@@ -41,10 +41,10 @@
       "url": "https://www.exchangerate-api.com",
       "note_en": null,
       "note_nl": null,
-      "value": "3,506",
-      "period": "2026-12-13",
+      "value": "3,520",
+      "period": "2026-12-14",
       "change": null,
-      "updated_at": "2026-12-13T02:20:06.643Z"
+      "updated_at": "2026-12-14T02:11:43.475Z"
     },
     {
       "id": "brent",
@@ -59,7 +59,7 @@
       "value": "101.36",
       "period": "2026-12-08",
       "change": null,
-      "updated_at": "2026-12-13T02:20:06.643Z"
+      "updated_at": "2026-12-14T02:11:43.475Z"
     },
     {
       "id": "cpi-aw",
@@ -88,7 +88,7 @@
       "value": "1.7",
       "period": "Oct 2026",
       "change": null,
-      "updated_at": "2026-12-13T02:20:06.643Z"
+      "updated_at": "2026-12-14T02:11:43.475Z"
     },
     {
       "id": "arrivals-aw",
@@ -103,7 +103,7 @@
       "value": "+16.2",
       "period": "Oct 2026",
       "change": null,
-      "updated_at": "2026-12-13T02:20:06.643Z"
+      "updated_at": "2026-12-14T02:11:43.475Z"
     },
     {
       "id": "arrivals-cw",
@@ -118,7 +118,7 @@
       "value": "+11.7",
       "period": "Oct 2026",
       "change": null,
-      "updated_at": "2026-12-13T02:20:06.643Z"
+      "updated_at": "2026-12-14T02:11:43.475Z"
     },
     {
       "id": "fuel-aw",
