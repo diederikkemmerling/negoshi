@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T04:52:03.310Z",
+  "updated_at": "2026-12-16T20:02:16.936Z",
   "items": [
     {
       "id": "usd-eur",
@@ -11,10 +11,10 @@
       "url": "https://www.ecb.europa.eu",
       "note_en": null,
       "note_nl": null,
-      "value": "0.932",
-      "period": "2026-12-15",
+      "value": "0.934",
+      "period": "2026-12-16",
       "change": null,
-      "updated_at": "2026-12-16T04:52:03.310Z"
+      "updated_at": "2026-12-16T20:02:16.936Z"
     },
     {
       "id": "eur-awg",
@@ -26,10 +26,10 @@
       "url": "https://www.cbaruba.org",
       "note_en": null,
       "note_nl": null,
-      "value": "1.921",
-      "period": "2026-12-15",
+      "value": "1.916",
+      "period": "2026-12-16",
       "change": null,
-      "updated_at": "2026-12-16T04:52:03.310Z"
+      "updated_at": "2026-12-16T20:02:16.936Z"
     },
     {
       "id": "usd-cop",
@@ -44,7 +44,7 @@
       "value": "3,521",
       "period": "2026-12-16",
       "change": null,
-      "updated_at": "2026-12-16T04:52:03.310Z"
+      "updated_at": "2026-12-16T20:02:16.936Z"
     },
     {
       "id": "brent",
@@ -59,7 +59,7 @@
       "value": "101.36",
       "period": "2026-12-08",
       "change": null,
-      "updated_at": "2026-12-16T04:52:03.310Z"
+      "updated_at": "2026-12-16T20:02:16.936Z"
     },
     {
       "id": "cpi-aw",
@@ -88,7 +88,7 @@
       "value": "1.7",
       "period": "Oct 2026",
       "change": null,
-      "updated_at": "2026-12-16T04:52:03.310Z"
+      "updated_at": "2026-12-16T20:02:16.936Z"
     },
     {
       "id": "arrivals-aw",
