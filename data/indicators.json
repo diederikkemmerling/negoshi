@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:29:53.877Z",
+  "updated_at": "2026-12-19T15:37:38.479Z",
   "items": [
     {
       "id": "usd-eur",
@@ -12,9 +12,9 @@
       "note_en": null,
       "note_nl": null,
       "value": "0.934",
-      "period": "2026-12-17",
+      "period": "2026-12-18",
       "change": null,
-      "updated_at": "2026-12-18T16:29:53.877Z"
+      "updated_at": "2026-12-19T15:37:38.479Z"
     },
     {
       "id": "eur-awg",
@@ -26,10 +26,10 @@
       "url": "https://www.cbaruba.org",
       "note_en": null,
       "note_nl": null,
-      "value": "1.917",
-      "period": "2026-12-17",
+      "value": "1.916",
+      "period": "2026-12-18",
       "change": null,
-      "updated_at": "2026-12-18T16:29:53.877Z"
+      "updated_at": "2026-12-19T15:37:38.479Z"
     },
     {
       "id": "usd-cop",
@@ -41,10 +41,10 @@
       "url": "https://www.exchangerate-api.com",
       "note_en": null,
       "note_nl": null,
-      "value": "3,457",
-      "period": "2026-12-18",
+      "value": "3,471",
+      "period": "2026-12-19",
       "change": null,
-      "updated_at": "2026-12-18T16:29:53.877Z"
+      "updated_at": "2026-12-19T15:37:38.479Z"
     },
     {
       "id": "brent",
