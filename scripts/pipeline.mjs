@@ -5,8 +5,8 @@
  *    source's listing pages (HTML) filtered by a URL pattern.
  * 2. Skip URLs already published (data/items.json) or already judged (data/seen.json).
  * 3. Fetch the article page, extract title / date / text.
- * 4. Ask Claude to (a) decide if the item is business / economy / politics for the ABC islands,
- *    (b) tag island + topic, (c) write an ORIGINAL brief in English, Dutch and Spanish.
+ * 4. A cheap model screens each article (relevant? island, topic, duplicate?). Only relevant ones go
+ *    to the writing model for an ORIGINAL brief in English and Dutch; the cheap model adds Spanish.
  * 5. Append accepted items to data/items.json (newest first, capped at MAX_ITEMS).
  *
  * Run: ANTHROPIC_API_KEY=... node scripts/pipeline.mjs [--dry]
@@ -31,7 +31,9 @@ const MAX_ITEMS = Number(process.env.MAX_ITEMS || 400);
 const MAX_NEW_PER_RUN = Number(process.env.MAX_NEW_PER_RUN || 20);
 const MAX_JUDGED_PER_RUN = Number(process.env.MAX_JUDGED_PER_RUN || 45);
 const MAX_PER_SOURCE = Number(process.env.MAX_PER_SOURCE || 12);
-const MODEL = process.env.NEGOSHI_MODEL || "claude-sonnet-5-5";
+const MODEL = process.env.NEGOSHI_MODEL || "claude-sonnet-5-5"; // writes the briefs
+// Cheap model for everything that is not writing: relevance triage, duplicate checks, Spanish translation.
+const SMALL = process.env.NEGOSHI_MODEL_SMALL || "claude-haiku-5-5";
 const DRY = process.argv.includes("--dry");
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36 NegoshiBot/1.0 (+https://negoshi.news)";
 
@@ -147,12 +149,16 @@ async function hydrate(c) {
   return { ...c, title: c.title || a.title, published_at: c.published_at || a.published_at, text: a.text || c.text };
 }
 
-const SYSTEM = `You are the editor of Negoshi, a business, economy and politics news service for Aruba, Curaçao and Bonaire.
+const TRIAGE = `You screen articles for Negoshi, a business, economy and politics news service for Aruba, Curaçao and Bonaire.
 You receive one article from a local source (often in Papiamento, Dutch or English).
-Decide if it is relevant: business, economy, public finance, real estate, tourism economics, labour market, energy, infrastructure, trade, regulation, or island/kingdom politics with economic consequences. Reject crime, sport, lifestyle, entertainment, weather, accidents, obituaries, advertorials, vacancies, pure party politics with no policy content. Reject anything that is not about Aruba, Curaçao, Bonaire or the Kingdom's relation to them.
+Relevant: business, economy, public finance, real estate, tourism economics, labour market, energy, infrastructure, trade, regulation, or island/kingdom politics with economic consequences. Not relevant: crime, sport, lifestyle, entertainment, weather, accidents, obituaries, advertorials, vacancies, pure party politics with no policy content, and anything not about Aruba, Curaçao, Bonaire or the Kingdom's relation to them.
 Island: the island the story is mainly about (a Kingdom-wide or Caribbean Netherlands story about Bonaire is "bonaire"; a CBCS or Cft story mainly about Curaçao is "curacao").
-If relevant, write an ORIGINAL brief in plain business English, in Dutch and in neutral Latin American Spanish. Never copy or closely paraphrase sentences from the source. State what happened, what changed and who it affects. Use figures only if they appear in the source; never estimate. Standfirst: 1-2 sentences. Key points: 3-4 bullets. Body: 2-3 short paragraphs (120-220 words total per language).
-Return ONLY JSON matching: {"keep": boolean, "island": "aruba"|"curacao"|"bonaire", "topic": "business"|"economy"|"politics", "en": {"title","standfirst","keypoints":[...],"body":[...]}, "nl": {"title","standfirst","keypoints":[...],"body":[...]}, "es": {"title","standfirst","keypoints":[...],"body":[...]}}`;
+Return ONLY JSON: {"keep": boolean, "island": "aruba"|"curacao"|"bonaire", "topic": "business"|"economy"|"politics"}`;
+
+const SYSTEM = `You are the editor of Negoshi, a business, economy and politics news service for Aruba, Curaçao and Bonaire.
+You receive one relevant article from a local source (often in Papiamento, Dutch or English).
+Write an ORIGINAL brief in plain business English and in Dutch. Never copy or closely paraphrase sentences from the source. State what happened, what changed and who it affects. Use figures only if they appear in the source; never estimate. Standfirst: 1-2 sentences. Key points: 3-4 bullets. Body: 2-3 short paragraphs (120-220 words total per language).
+Return ONLY JSON: {"en": {"title","standfirst","keypoints":[...],"body":[...]}, "nl": {"title","standfirst","keypoints":[...],"body":[...]}}`;
 
 
 // Duplicate guard: the same story often appears twice (two outlets, or one site publishing a
@@ -196,7 +202,7 @@ function recentList() {
   const since = Date.now() - 72 * 36e5;
   const recent = items.filter((i) => !i.sample && Date.parse(i.published_at) > since).slice(0, 80);
   if (!recent.length) return "";
-  return `\n\nALREADY PUBLISHED (last 72 hours):\n${recent.map((i) => `${i.id} | ${i.island} | ${i.en.title}`).join("\n")}\n\nIf this article reports the same news event as one of these (same decision, announcement, figure or incident, even if worded differently or with a different angle), check which version is better. If the listed brief is as good or better, do not write a brief: reply only with {"keep": false, "duplicate_of": "<id>"}. If this article is clearly better (confirmed facts instead of expectations, exact figures, more complete or more recent information), write the full brief as usual and add "replaces": "<id>" to your JSON. A genuinely new development on the same topic is not a duplicate.`;
+  return `\n\nALREADY PUBLISHED (last 72 hours):\n${recent.map((i) => `${i.id} | ${i.island} | ${i.en.title}`).join("\n")}\n\nIf this article reports the same news event as one of these (same decision, announcement, figure or incident, even if worded differently or with a different angle), check which version is better. If the listed brief is as good or better, reply only with {"keep": false, "duplicate_of": "<id>"}. If this article is clearly better (confirmed facts instead of expectations, exact figures, more complete or more recent information), keep it and add "replaces": "<id>" to your JSON. A genuinely new development on the same topic is not a duplicate.`;
 }
 
 /** Semantic clean-up: asks Claude which recent briefs cover the same news event and keeps only the first. */
@@ -208,7 +214,7 @@ async function semanticDedupe() {
   let groups;
   try {
     groups = await askJson(client, {
-      model: MODEL,
+      model: SMALL,
       max_tokens: 4000,
       system: "You find duplicate news briefs. Two briefs are duplicates when they report the same news event (same decision, announcement, figure or incident), even if worded differently or from a different outlet. Follow-ups with genuinely new facts are not duplicates. Reply with JSON only.",
       user: `Briefs (id | island | published | title):\n${recent.map((i) => `${i.id} | ${i.island} | ${i.published_at.slice(0, 16)} | ${i.en.title}`).join("\n")}\n\nReturn {"groups": [{"best": "id", "ids": ["id1","id2", ...]}, ...]} listing only groups of 2 or more duplicates. "best" is the strongest brief in the group: confirmed facts over expectations, exact figures, the most complete and most recent information. Return {"groups": []} if there are none. Output the JSON only, no explanation.`,
@@ -236,17 +242,24 @@ async function semanticDedupe() {
   return drop.size;
 }
 
-async function brief(c) {
-  if (DRY) return { keep: true, island: c.src.island, topic: "business", en: { title: c.title, standfirst: "", keypoints: [], body: [] }, nl: { title: c.title, standfirst: "", keypoints: [], body: [] } };
-  const msg = await client.messages.create({
-    model: MODEL,
-    max_tokens: 2800,
-    system: SYSTEM,
-    messages: [{ role: "user", content: `Source: ${c.src.name} (${c.src.island}, language ${c.src.lang})\nURL: ${c.url}\nTitle: ${c.title}\n\nText:\n${c.text || "(no text; judge from the title)"}${recentList()}` }],
-  });
+async function ask(model, system, content, max_tokens) {
+  const msg = await client.messages.create({ model, max_tokens, system, messages: [{ role: "user", content }] });
   const raw = msg.content.map((b) => (b.type === "text" ? b.text : "")).join("");
-  const json = raw.slice(raw.indexOf("{"), raw.lastIndexOf("}") + 1);
-  return JSON.parse(json);
+  return JSON.parse(raw.slice(raw.indexOf("{"), raw.lastIndexOf("}") + 1));
+}
+
+/** Stage 1 (cheap model, short text): relevant? island, topic, duplicate. Most articles stop here. */
+async function triage(c) {
+  if (DRY) return { keep: true, island: c.src.island, topic: "business" };
+  const text = (c.text || "(no text; judge from the title)").slice(0, 1800);
+  return ask(SMALL, TRIAGE, `Source: ${c.src.name} (${c.src.island}, language ${c.src.lang})\nTitle: ${c.title}\n\nText:\n${text}${recentList()}`, 300);
+}
+
+/** Stage 2 (writing model): the brief in English and Dutch. Spanish follows via the cheap model below. */
+async function brief(c, t) {
+  if (DRY) return { ...t, en: { title: c.title, standfirst: "", keypoints: [], body: [] }, nl: { title: c.title, standfirst: "", keypoints: [], body: [] } };
+  const w = await ask(MODEL, SYSTEM, `Source: ${c.src.name} (${c.src.island}, language ${c.src.lang})\nIsland: ${t.island}. Topic: ${t.topic}.\nTitle: ${c.title}\n\nText:\n${c.text || "(no text; write from the title only if it is clear)"}`, 2000);
+  return { ...t, en: w.en, nl: w.nl };
 }
 
 const candidates = await fetchCandidates();
@@ -259,16 +272,17 @@ for (const c0 of candidates) {
     if (c.published_at && Date.parse(c.published_at) < cutoff) { seen[c.url] = "old"; console.log(`old      ${c.src.id}: ${c.title.slice(0, 60)}`); continue; }
     if (!c.title && !c.text) { seen[c.url] = "empty"; console.log(`empty    ${c.src.id}: ${c.url}`); continue; }
     judged++;
-    const r = await brief(c);
-    if (r.duplicate_of) {
+    const t = await triage(c);
+    if (t.duplicate_of) {
       seen[c.url] = "dup";
-      const orig = items.find((i) => i.id === r.duplicate_of);
+      const orig = items.find((i) => i.id === t.duplicate_of);
       if (orig) (orig.also_covered ||= []).includes(c.url) || orig.also_covered.push(c.url);
-      console.log(`dup      ${c.src.id}: ${c.title.slice(0, 60)} = ${orig?.en.title || r.duplicate_of}`);
+      console.log(`dup      ${c.src.id}: ${c.title.slice(0, 60)} = ${orig?.en.title || t.duplicate_of}`);
       continue;
     }
-    seen[c.url] = r.keep ? "kept" : "skip";
-    if (!r.keep) { console.log(`skip     ${c.src.id}: ${c.title.slice(0, 60)}`); continue; }
+    if (!t.keep) { seen[c.url] = "skip"; console.log(`skip     ${c.src.id}: ${c.title.slice(0, 60)}`); continue; }
+    const r = await brief(c, t);
+    seen[c.url] = "kept";
     const dup = findDuplicate(r.en?.title, r.island || c.src.island, c.published_at);
     if (dup) {
       seen[c.url] = "dup";
@@ -311,7 +325,7 @@ async function backfillSpanish(limit = 48) {
     const batch = todo.slice(k, k + 6);
     try {
       const out = await askJson(client, {
-        model: MODEL,
+        model: SMALL,
         max_tokens: 8000,
         system: "You translate business news briefs for Negoshi (Aruba, Curaçao, Bonaire) from English into neutral Latin American Spanish. Translate faithfully: same facts, figures, names and structure, natural newsroom Spanish, no additions. Keep institution names and currencies as written. Reply with JSON only.",
         user: `Translate each brief. Return {"items": [{"id": "...", "es": {"title": "...", "standfirst": "...", "keypoints": ["..."], "body": ["..."]}}]} with the same ids, the same number of key points and the same number of body paragraphs.\n\n${JSON.stringify(batch.map((i) => ({ id: i.id, en: i.en })))}`,
@@ -330,7 +344,8 @@ async function backfillSpanish(limit = 48) {
   return done;
 }
 
-const pruned = pruneDuplicates() + (billingError ? 0 : await semanticDedupe());
+// The AI duplicate sweep only runs when this run added briefs; nothing new means nothing to compare.
+const pruned = pruneDuplicates() + (billingError || !added ? 0 : await semanticDedupe());
 if (pruned) console.log(`removed ${pruned} duplicate briefs`);
 if (!billingError) await backfillSpanish();
 
