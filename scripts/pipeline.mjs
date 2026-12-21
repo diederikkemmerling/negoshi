@@ -242,10 +242,16 @@ async function semanticDedupe() {
   return drop.size;
 }
 
-async function ask(model, system, content, max_tokens) {
+async function ask(model, system, content, max_tokens, tries = 2) {
   const msg = await client.messages.create({ model, max_tokens, system, messages: [{ role: "user", content }] });
   const raw = msg.content.map((b) => (b.type === "text" ? b.text : "")).join("");
-  return JSON.parse(raw.slice(raw.indexOf("{"), raw.lastIndexOf("}") + 1));
+  try {
+    return JSON.parse(raw.slice(raw.indexOf("{"), raw.lastIndexOf("}") + 1));
+  } catch (err) {
+    // A rare malformed or cut-off reply: try once more with a little more room before giving up.
+    if (tries > 1) return ask(model, system, content, Math.round(max_tokens * 1.5), tries - 1);
+    throw err;
+  }
 }
 
 /** Stage 1 (cheap model, short text): relevant? island, topic, duplicate. Most articles stop here. */
@@ -258,7 +264,7 @@ async function triage(c) {
 /** Stage 2 (writing model): the brief in English and Dutch. Spanish follows via the cheap model below. */
 async function brief(c, t) {
   if (DRY) return { ...t, en: { title: c.title, standfirst: "", keypoints: [], body: [] }, nl: { title: c.title, standfirst: "", keypoints: [], body: [] } };
-  const w = await ask(MODEL, SYSTEM, `Source: ${c.src.name} (${c.src.island}, language ${c.src.lang})\nIsland: ${t.island}. Topic: ${t.topic}.\nTitle: ${c.title}\n\nText:\n${c.text || "(no text; write from the title only if it is clear)"}`, 2000);
+  const w = await ask(MODEL, SYSTEM, `Source: ${c.src.name} (${c.src.island}, language ${c.src.lang})\nIsland: ${t.island}. Topic: ${t.topic}.\nTitle: ${c.title}\n\nText:\n${c.text || "(no text; write from the title only if it is clear)"}`, 2400);
   return { ...t, en: w.en, nl: w.nl };
 }
 
