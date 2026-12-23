@@ -1,5 +1,130 @@
 [
   {
+    "id": "b46ab5e59e10",
+    "slug": "aruba-s-growth-outlook-raised-by-both-deaci-and-the-imf-for-2026-and-2027-b46ab5",
+    "island": "aruba",
+    "topic": "economy",
+    "published_at": "2026-12-23T00:05:15.000Z",
+    "source_id": "bondia",
+    "source_name": "Bon Dia Aruba",
+    "source_url": "https://www.bondia.com/comunicado-di-minister-geoffrey-wever-tanto-deaci-como-imf-ta-premira-pa-2027-un-desaroyo-economico-mas-faborabel-pa-aruba",
+    "also_covered": [
+      "https://noticiacla.com/news/43258"
+    ],
+    "en": {
+      "title": "Aruba's growth outlook raised by both DEACI and the IMF for 2026 and 2027",
+      "standfirst": "Aruba's economic affairs department and the IMF have both revised their growth forecasts upward, according to Finance Minister Geoffrey Wever. Stronger tourism and higher household spending power drive the change.",
+      "keypoints": [
+        "DEACI now sees nominal growth of 3.9% in 2026 (previously 3.3%) and 7.3% in 2027 (previously 4.1%).",
+        "The IMF raised its 2026 forecast from 3.3% to 5.9% and its 2027 forecast from 3.9% to 4.7%.",
+        "Pension and healthcare-premium measures are expected to add about Afl. 70 million in disposable income; over 3,000 new jobs are expected by end-2026.",
+        "Stay-over tourism is forecast to grow by more than 12% in 2026 and 6.3% in 2027."
+      ],
+      "body": [
+        "The Department of Economic Affairs, Commerce and Industry (DEACI) published its December Economic Outlook, lifting its nominal growth forecasts for Aruba. The 2026 figure rises to 3.9% and the 2027 figure to 7.3%. The IMF, in its October World Economic Outlook, also moved higher: to 5.9% for 2026 and 4.7% for 2027.",
+        "DEACI expects private consumption to grow 6.2% in 2026 and 5.5% in 2027, up from earlier estimates. It points to government measures for retirees: a higher repair supplement of Afl. 600 per month, an average AOV increase of Afl. 100, and AZV premiums cut from 5% to 0% for pensioners earning up to Afl. 30,000. Private investment is now seen rising 4.2% in 2026 rather than falling.",
+        "Tourism is the other pillar. DEACI forecasts more than 12% growth in stay-over visitors in 2026, about one million cruise passengers, and inflation of 2.1% in 2027 on lower oil prices. Wever stressed the projections remain subject to local and international uncertainty."
+      ]
+    },
+    "nl": {
+      "title": "Groeiverwachting Aruba voor 2026 en 2027 door DEACI en IMF omhoog bijgesteld",
+      "standfirst": "Het departement Economische Zaken van Aruba en het IMF hebben hun groeiramingen allebei verhoogd, meldt minister van Financiën Geoffrey Wever. Sterker toerisme en meer koopkracht van huishoudens liggen eraan ten grondslag.",
+      "keypoints": [
+        "DEACI verwacht nu een nominale groei van 3,9% in 2026 (eerder 3,3%) en 7,3% in 2027 (eerder 4,1%).",
+        "Het IMF verhoogde de raming voor 2026 van 3,3% naar 5,9% en voor 2027 van 3,9% naar 4,7%.",
+        "Maatregelen voor gepensioneerden leveren naar schatting circa Afl. 70 miljoen extra besteedbaar inkomen op; eind 2026 worden meer dan 3.000 nieuwe banen verwacht.",
+        "De groei van stay-overtoeristen wordt geraamd op ruim 12% in 2026 en 6,3% in 2027."
+      ],
+      "body": [
+        "Het departement Economische Zaken, Handel en Industrie (DEACI) heeft zijn Economic Outlook van december gepubliceerd en de nominale groeiramingen voor Aruba verhoogd: naar 3,9% voor 2026 en 7,3% voor 2027. Het IMF ging in zijn World Economic Outlook van oktober eveneens omhoog, naar 5,9% voor 2026 en 4,7% voor 2027.",
+        "DEACI verwacht dat de particuliere consumptie groeit met 6,2% in 2026 en 5,5% in 2027, meer dan eerder geraamd. Het wijst op overheidsmaatregelen voor gepensioneerden: een hogere reparatietoeslag van Afl. 600 per maand, een gemiddelde AOV-verhoging van Afl. 100 en een AZV-premie die voor pensioenen tot Afl. 30.000 van 5% naar 0% gaat. De particuliere investeringen groeien volgens de nieuwe raming in 2026 met 4,2% in plaats van te krimpen.",
+        "Toerisme is de andere pijler. DEACI voorziet voor 2026 een groei van ruim 12% in stay-overbezoekers, circa een miljoen cruisepassagiers en voor 2027 een inflatie van 2,1% door lagere olieprijzen. Wever benadrukte dat de ramingen onzeker blijven door lokale en internationale ontwikkelingen."
+      ]
+    }
+  },
+  {
+    "id": "20959b02d72a",
+    "slug": "opinion-aruba-s-budgets-should-be-judged-on-results-not-promises-20959b",
+    "island": "aruba",
+    "topic": "economy",
+    "published_at": "2026-12-23T00:02:32.000Z",
+    "source_id": "bondia",
+    "source_name": "Bon Dia Aruba",
+    "source_url": "https://www.bondia.com/un-presupuesto-no-ta-un-logro-responsabilidad-di-gobernacion-mester-ta-basa-riba-resultado-y-no-riba-intencion",
+    "also_covered": [],
+    "en": {
+      "title": "Opinion: Aruba's budgets should be judged on results, not promises",
+      "standfirst": "A commentary in Bon Dia Aruba argues that a budget is only a plan and that public debate should focus on what governments actually spent and achieved. It calls for tougher scrutiny of past results before Parliament takes up a new budget.",
+      "keypoints": [
+        "The author says a budget rests on assumptions and authorises spending; it is neither real income nor an achievement.",
+        "A projected surplus, such as the 50 million florin example cited, means only that the government hopes to reach it. Optimistic revenue, understated costs or delayed investment can all change the outcome.",
+        "Before debating a new budget, Parliament and the public should see a comparison with the approved budget, explanations of deviations, outstanding obligations and an independently audited annual account.",
+        "The author proposes quarterly reports and four tests for each ministry: legality, economy, efficiency and effectiveness."
+      ],
+      "body": [
+        "The commentary says political speeches often treat budget figures as if they were financial reality. A budget, it argues, is a plan built on expectations, so announcing millions for housing, education or healthcare does not show that anything has been delivered. Spending the full amount also proves little unless the original goals were met.",
+        "The author warns that a surplus can have very different causes: more efficient management, higher taxes, one-off revenue or simply projects that were never carried out. In the last case, the financial result would look good while the social result is poor. The government should therefore explain how any surplus arose.",
+        "The piece calls for budget debates to be paired with a review of earlier years, including audited accounts, ministry-level results and quarterly progress reports. Parliament and the press, it says, should ask what was achieved with money already allocated before approving new spending. Its conclusion: a budget states intent, an annual account records what was spent, and a performance report shows what was achieved."
+      ]
+    },
+    "nl": {
+      "title": "Opinie: Arubaanse begrotingen moeten op resultaten worden beoordeeld, niet op beloften",
+      "standfirst": "Een commentaar in Bon Dia Aruba stelt dat een begroting slechts een plan is en dat het publieke debat moet gaan over wat de overheid werkelijk heeft uitgegeven en bereikt. Het pleit voor strengere toetsing van eerdere resultaten voordat het Parlement een nieuwe begroting behandelt.",
+      "keypoints": [
+        "Volgens de auteur berust een begroting op aannames en geeft zij toestemming om uit te geven; het is geen werkelijke inkomsten- of uitgavenstroom en ook geen prestatie.",
+        "Een geraamd overschot, zoals het genoemde voorbeeld van 50 miljoen florin, betekent alleen dat de regering hoopt dat te halen. Te optimistische inkomsten, te lage kosten of uitgestelde investeringen kunnen de uitkomst veranderen.",
+        "Voor de behandeling van een nieuwe begroting moeten Parlement en publiek een vergelijking met de goedgekeurde begroting, uitleg over afwijkingen, openstaande verplichtingen en een onafhankelijk gecontroleerde jaarrekening kunnen inzien.",
+        "De auteur bepleit kwartaalrapportages en vier toetsen per ministerie: rechtmatigheid, zuinigheid, doelmatigheid en doeltreffendheid."
+      ],
+      "body": [
+        "Het commentaar stelt dat politieke toespraken begrotingscijfers vaak presenteren alsof het de financiële werkelijkheid is. Een begroting is volgens de auteur een plan op basis van verwachtingen. Miljoenen aankondigen voor wonen, onderwijs of zorg bewijst dus niet dat er iets is geleverd. Ook als het hele bedrag wordt uitgegeven, zegt dat weinig als de oorspronkelijke doelen niet zijn gehaald.",
+        "De auteur waarschuwt dat een overschot zeer uiteenlopende oorzaken kan hebben: efficiënter beheer, hogere belastingen, eenmalige inkomsten of simpelweg projecten die niet zijn uitgevoerd. In het laatste geval ziet het financiële resultaat er goed uit, terwijl het maatschappelijke resultaat tegenvalt. De regering moet daarom uitleggen hoe een overschot is ontstaan.",
+        "Het stuk wil dat begrotingsdebatten samengaan met een terugblik op eerdere jaren, met gecontroleerde jaarrekeningen, resultaten per ministerie en kwartaalrapportages. Parlement en pers moeten volgens de auteur eerst vragen wat er is bereikt met geld dat al is toegewezen. De conclusie: een begroting geeft intentie weer, een jaarrekening legt vast wat is uitgegeven en een prestatieverslag laat zien wat is bereikt."
+      ]
+    }
+  },
+  {
+    "id": "6e2992e3aa26",
+    "slug": "aruba-s-public-sector-reform-advances-but-hr-overhaul-is-running-late-6e2992",
+    "island": "aruba",
+    "topic": "politics",
+    "published_at": "2026-12-23T00:02:28.000Z",
+    "source_id": "bondia",
+    "source_name": "Bon Dia Aruba",
+    "source_url": "https://www.bondia.com/landspakket-aruba-modernisacion-di-aparato-gubernamental-ta-avansa-mientras-reforma-den-maneho-di-personal-ta-enfrenta-atraso",
+    "also_covered": [],
+    "en": {
+      "title": "Aruba's public sector reform advances, but HR overhaul is running late",
+      "standfirst": "Aruba's latest Landspakket progress report shows the government's modernisation drive moving ahead, while a delayed contracting process has pushed back the new job structure and a staff development policy.",
+      "keypoints": [
+        "The contract to design a new government job structure was only awarded in September 2026, against a plan for the last quarter of 2025.",
+        "The new structure is due to be approved and rolled out from the first quarter of 2027.",
+        "A central government IT services organisation is meant to be running by early 2028.",
+        "The report gives no detail on job gradings or possible pay changes for civil servants."
+      ],
+      "body": [
+        "Aruba's government is pressing on with reorganising its administration and modernising personnel management, but the latest Landspakket implementation report admits delays. Contracting through the Dutch Temporary Work Organisation (TWO) took much longer than expected, so the work on a new job structure, covering function classification and pay, started far later than planned. The report also corrects its predecessor, which wrongly described this step as finished.",
+        "The delay spills over into a new training and professional development policy, because the two projects depend on each other. Contracting for that policy had not begun when the report was written. It is expected to wrap up in the last quarter of 2026, with approval projected for the third quarter of 2027. The HR department has added internal capacity, though outside help is still needed.",
+        "Other strands continue: guidelines for an organisation and staffing policy were submitted for approval in September 2026, and the reorganisation plan was due in early 2026. The report does not say how individual jobs will be graded or whether salaries will change."
+      ]
+    },
+    "nl": {
+      "title": "Hervorming Arubaanse overheid vordert, maar personeelsbeleid loopt vertraging op",
+      "standfirst": "Uit de nieuwste voortgangsrapportage van het Landspakket blijkt dat de modernisering van de Arubaanse overheid doorgaat. Een vertraagd aanbestedingsproces zet wel het nieuwe functiegebouw en het opleidingsbeleid onder druk.",
+      "keypoints": [
+        "De opdracht voor het ontwerp van een nieuw functiegebouw is pas in september 2026 gegund, terwijl het laatste kwartaal van 2025 was gepland.",
+        "Het nieuwe functiegebouw moet in het eerste kwartaal van 2027 worden goedgekeurd en in uitvoering gaan.",
+        "Een centrale organisatie voor overheids-ICT moet begin 2028 operationeel zijn.",
+        "De rapportage noemt geen details over functiewaardering of mogelijke salarisaanpassingen voor ambtenaren."
+      ],
+      "body": [
+        "De Arubaanse overheid zet de reorganisatie van het apparaat en de modernisering van het personeelsbeheer voort, maar de laatste voortgangsrapportage van het Landspakket erkent vertraging. De inzet via de Tijdelijke Werkorganisatie (TWO) duurde veel langer dan verwacht, waardoor het werk aan een nieuw functiegebouw, inclusief functieclassificatie en beloning, ruim later begon. Ook corrigeert het rapport de vorige editie, waarin deze stap ten onrechte als afgerond stond.",
+        "De vertraging werkt door in een nieuw beleid voor opleiding en loopbaanontwikkeling, omdat beide trajecten van elkaar afhangen. Bij het opstellen van het rapport was de aanbesteding daarvoor nog niet gestart. Die moet in het vierde kwartaal van 2026 klaar zijn, met goedkeuring van het beleid in het derde kwartaal van 2027. De afdeling HR zet extra eigen capaciteit in, maar externe hulp blijft nodig.",
+        "Andere onderdelen lopen door: richtlijnen voor organisatie- en formatiebeleid zijn in september 2026 ter goedkeuring ingediend en het reorganisatieplan was voor begin 2026 voorzien. Hoe individuele functies worden ingedeeld en of salarissen veranderen, vermeldt het rapport niet."
+      ]
+    }
+  },
+  {
     "id": "49d117f8b54e",
     "slug": "aruba-faces-limited-firecracker-supply-as-delayed-ship-will-arrive-after-christm-49d117",
     "island": "aruba",
@@ -2207,62 +2332,6 @@
     }
   },
   {
-    "id": "2770d65cd0b3",
-    "slug": "aruba-s-money-supply-grows-to-afl-7-731-7-million-in-october-2770d6",
-    "island": "aruba",
-    "topic": "economy",
-    "published_at": "2026-12-22T08:00:00.000Z",
-    "source_id": "extra",
-    "source_name": "Extra",
-    "source_url": "https://extra.cw/cantidad-di-placa-den-circulacion-a-expande",
-    "also_covered": [],
-    "en": {
-      "title": "Aruba's money supply grows to Afl. 7,731.7 million in October",
-      "standfirst": "The amount of money circulating in Aruba's economy rose by Afl. 98.0 million in October 2026 compared with September. The total now stands at Afl. 7,731.7 million.",
-      "keypoints": [
-        "Money in circulation in Aruba increased by Afl. 98.0 million in October 2026.",
-        "The total reached Afl. 7,731.7 million.",
-        "The comparison is with the previous month, September 2026.",
-        "The available text does not say what drove the increase."
-      ],
-      "body": [
-        "Aruba's money supply continued to expand in October 2026. According to figures reported on 22 December, the amount of money in circulation grew by Afl. 98.0 million from the month before and reached Afl. 7,731.7 million.",
-        "The monthly comparison shows the direction of liquidity in the island's economy. A larger money supply generally means more funds are available to households and businesses in the financial system, although a single month's change does not settle the wider trend.",
-        "The part of the report available to us gives only the headline figures. It does not break the increase down by component, such as deposits or cash, and it does not explain the causes. Readers who want more detail will need the full data release or the complete article, which is behind a subscription."
-      ]
-    },
-    "nl": {
-      "title": "Geldhoeveelheid Aruba groeit in oktober naar Afl. 7.731,7 miljoen",
-      "standfirst": "De hoeveelheid geld in omloop in Aruba nam in oktober 2026 toe met Afl. 98,0 miljoen ten opzichte van september. Het totaal komt nu uit op Afl. 7.731,7 miljoen.",
-      "keypoints": [
-        "Het geld in omloop in Aruba steeg in oktober 2026 met Afl. 98,0 miljoen.",
-        "Het totaal kwam uit op Afl. 7.731,7 miljoen.",
-        "De vergelijking is met de voorgaande maand, september 2026.",
-        "De beschikbare tekst vermeldt niet wat de stijging veroorzaakte."
-      ],
-      "body": [
-        "De geldhoeveelheid in Aruba is in oktober 2026 verder gegroeid. Volgens cijfers die op 22 december werden gemeld, nam het geld in omloop met Afl. 98,0 miljoen toe ten opzichte van een maand eerder en kwam het uit op Afl. 7.731,7 miljoen.",
-        "De maandelijkse vergelijking laat zien in welke richting de liquiditeit in de Arubaanse economie beweegt. Een grotere geldhoeveelheid betekent in het algemeen dat er meer middelen beschikbaar zijn voor huishoudens en bedrijven binnen het financiële systeem, al zegt de verandering in één maand weinig over de bredere trend.",
-        "Het beschikbare deel van het bericht noemt alleen de hoofdcijfers. Er is geen uitsplitsing naar onderdelen, zoals deposito's of contant geld, en de oorzaken worden niet toegelicht. Wie meer details wil, moet de volledige datapublicatie of het hele artikel raadplegen, dat achter een abonnement zit."
-      ]
-    },
-    "es": {
-      "title": "La masa monetaria de Aruba crece a Afl. 7.731,7 millones en octubre",
-      "standfirst": "La cantidad de dinero en circulación en la economía de Aruba aumentó en Afl. 98,0 millones en octubre de 2026 frente a septiembre. El total asciende ahora a Afl. 7.731,7 millones.",
-      "keypoints": [
-        "El dinero en circulación en Aruba aumentó en Afl. 98,0 millones en octubre de 2026.",
-        "El total alcanzó Afl. 7.731,7 millones.",
-        "La comparación es con el mes anterior, septiembre de 2026.",
-        "El texto disponible no indica qué impulsó el aumento."
-      ],
-      "body": [
-        "La masa monetaria de Aruba siguió expandiéndose en octubre de 2026. Según las cifras publicadas el 22 de diciembre, el dinero en circulación creció en Afl. 98,0 millones respecto al mes anterior y llegó a Afl. 7.731,7 millones.",
-        "La comparación mensual muestra la dirección de la liquidez en la economía de la isla. Una masa monetaria mayor suele significar que hay más fondos disponibles para hogares y empresas en el sistema financiero, aunque la variación de un solo mes no define por sí sola la tendencia general.",
-        "La parte del informe a la que tenemos acceso ofrece solo las cifras principales. No desglosa el aumento por componentes, como depósitos o efectivo, ni explica sus causas. Los lectores que quieran más detalle necesitarán la publicación completa de datos o el artículo completo, que está detrás de una suscripción."
-      ]
-    }
-  },
-  {
     "id": "f9bff787f837",
     "slug": "bonaire-s-fireworks-imports-hit-fresh-obstacles-f9bff7",
     "island": "bonaire",
@@ -2317,6 +2386,62 @@
         "Extra informa que la importación de fuegos artificiales a Bonaire vuelve a estar bajo presión. El periódico señala los conflictos internacionales y los cambios en las rutas marítimas como razones por las que la cadena de suministro es difícil de gestionar. El artículo menciona otros factores, pero solo sus primeras líneas son visibles públicamente.",
         "El informe está fechado el 22 de diciembre, cuando la demanda de fuegos artificiales alcanza tradicionalmente su punto máximo en la isla. Los importadores y comerciantes son los más directamente afectados, seguidos de los residentes y los organizadores de eventos que dependen de los suministros para las celebraciones de fin de año.",
         "El texto visible no ofrece cifras sobre el tamaño de los envíos, los cambios de precios o los retrasos, y no indica si habrá escasez de existencias. Esos detalles están detrás del muro de pago de Extra. El informe sí muestra que las perturbaciones en el transporte marítimo global siguen afectando a economías insulares pequeñas como la de Bonaire, que dependen en gran medida de bienes importados."
+      ]
+    }
+  },
+  {
+    "id": "2770d65cd0b3",
+    "slug": "aruba-s-money-supply-grows-to-afl-7-731-7-million-in-october-2770d6",
+    "island": "aruba",
+    "topic": "economy",
+    "published_at": "2026-12-22T08:00:00.000Z",
+    "source_id": "extra",
+    "source_name": "Extra",
+    "source_url": "https://extra.cw/cantidad-di-placa-den-circulacion-a-expande",
+    "also_covered": [],
+    "en": {
+      "title": "Aruba's money supply grows to Afl. 7,731.7 million in October",
+      "standfirst": "The amount of money circulating in Aruba's economy rose by Afl. 98.0 million in October 2026 compared with September. The total now stands at Afl. 7,731.7 million.",
+      "keypoints": [
+        "Money in circulation in Aruba increased by Afl. 98.0 million in October 2026.",
+        "The total reached Afl. 7,731.7 million.",
+        "The comparison is with the previous month, September 2026.",
+        "The available text does not say what drove the increase."
+      ],
+      "body": [
+        "Aruba's money supply continued to expand in October 2026. According to figures reported on 22 December, the amount of money in circulation grew by Afl. 98.0 million from the month before and reached Afl. 7,731.7 million.",
+        "The monthly comparison shows the direction of liquidity in the island's economy. A larger money supply generally means more funds are available to households and businesses in the financial system, although a single month's change does not settle the wider trend.",
+        "The part of the report available to us gives only the headline figures. It does not break the increase down by component, such as deposits or cash, and it does not explain the causes. Readers who want more detail will need the full data release or the complete article, which is behind a subscription."
+      ]
+    },
+    "nl": {
+      "title": "Geldhoeveelheid Aruba groeit in oktober naar Afl. 7.731,7 miljoen",
+      "standfirst": "De hoeveelheid geld in omloop in Aruba nam in oktober 2026 toe met Afl. 98,0 miljoen ten opzichte van september. Het totaal komt nu uit op Afl. 7.731,7 miljoen.",
+      "keypoints": [
+        "Het geld in omloop in Aruba steeg in oktober 2026 met Afl. 98,0 miljoen.",
+        "Het totaal kwam uit op Afl. 7.731,7 miljoen.",
+        "De vergelijking is met de voorgaande maand, september 2026.",
+        "De beschikbare tekst vermeldt niet wat de stijging veroorzaakte."
+      ],
+      "body": [
+        "De geldhoeveelheid in Aruba is in oktober 2026 verder gegroeid. Volgens cijfers die op 22 december werden gemeld, nam het geld in omloop met Afl. 98,0 miljoen toe ten opzichte van een maand eerder en kwam het uit op Afl. 7.731,7 miljoen.",
+        "De maandelijkse vergelijking laat zien in welke richting de liquiditeit in de Arubaanse economie beweegt. Een grotere geldhoeveelheid betekent in het algemeen dat er meer middelen beschikbaar zijn voor huishoudens en bedrijven binnen het financiële systeem, al zegt de verandering in één maand weinig over de bredere trend.",
+        "Het beschikbare deel van het bericht noemt alleen de hoofdcijfers. Er is geen uitsplitsing naar onderdelen, zoals deposito's of contant geld, en de oorzaken worden niet toegelicht. Wie meer details wil, moet de volledige datapublicatie of het hele artikel raadplegen, dat achter een abonnement zit."
+      ]
+    },
+    "es": {
+      "title": "La masa monetaria de Aruba crece a Afl. 7.731,7 millones en octubre",
+      "standfirst": "La cantidad de dinero en circulación en la economía de Aruba aumentó en Afl. 98,0 millones en octubre de 2026 frente a septiembre. El total asciende ahora a Afl. 7.731,7 millones.",
+      "keypoints": [
+        "El dinero en circulación en Aruba aumentó en Afl. 98,0 millones en octubre de 2026.",
+        "El total alcanzó Afl. 7.731,7 millones.",
+        "La comparación es con el mes anterior, septiembre de 2026.",
+        "El texto disponible no indica qué impulsó el aumento."
+      ],
+      "body": [
+        "La masa monetaria de Aruba siguió expandiéndose en octubre de 2026. Según las cifras publicadas el 22 de diciembre, el dinero en circulación creció en Afl. 98,0 millones respecto al mes anterior y llegó a Afl. 7.731,7 millones.",
+        "La comparación mensual muestra la dirección de la liquidez en la economía de la isla. Una masa monetaria mayor suele significar que hay más fondos disponibles para hogares y empresas en el sistema financiero, aunque la variación de un solo mes no define por sí sola la tendencia general.",
+        "La parte del informe a la que tenemos acceso ofrece solo las cifras principales. No desglosa el aumento por componentes, como depósitos o efectivo, ni explica sus causas. Los lectores que quieran más detalle necesitarán la publicación completa de datos o el artículo completo, que está detrás de una suscripción."
       ]
     }
   },
@@ -4132,62 +4257,6 @@
     }
   },
   {
-    "id": "a41b2c269bf5",
-    "slug": "curacao-prison-still-has-no-unsupervised-visits-two-years-after-parliament-backe-a41b2c",
-    "island": "curacao",
-    "topic": "politics",
-    "published_at": "2026-12-21T12:30:00.000Z",
-    "source_id": "curacao-nu",
-    "source_name": "Curacao.nu",
-    "source_url": "https://www.curacao.nu/nieuws/overheid/100168/ruim-twee-jaar-na-instemming-staten-nog-altijd-geen-wipkamer-in-curacaose-gevangenis",
-    "also_covered": [],
-    "en": {
-      "title": "Curaçao prison still has no unsupervised visits two years after parliament backed them",
-      "standfirst": "More than two years after Curaçao's parliament unanimously approved changes to prison law, inmates at the SDKK still cannot receive unsupervised visits. No date has been set for when the arrangement will start.",
-      "keypoints": [
-        "The Staten approved the amendment on 3 October 2024 by 14 votes to none, but unsupervised visits are not yet in place at the SDKK.",
-        "The government said the multifunctional rooms planned for the prison are meant for classrooms and kitchens, and expressly not for a conjugal visiting room.",
-        "Under the rules, inmates serving more than three months qualify, while those in high-security units or under disciplinary punishment are excluded.",
-        "The Council of Advice had warned that the initiators did not make clear how the extra costs would be funded."
-      ],
-      "body": [
-        "The initiative began with the late MP Amerigo Thodé. After his death, lawmakers David Seferina and Fergino Brownbill carried the process forward. Even so, the morning paper Vigilante reports that the measure has still not been put into practice at the SDKK.",
-        "During the 2026 budget debate, MPs asked whether the new multifunctional spaces would be used for intimate visits. The government answered that the rooms are intended for classrooms and for kitchens where inmates can cook under supervision. A conjugal room is not part of the plans.",
-        "Under the arrangement, the prison director must decide on a request within two weeks, and a visit can last about two hours. Supporters say such visits strengthen ties between inmates and relatives and could help reduce violence in the prison. When they will actually become possible remains unclear."
-      ]
-    },
-    "nl": {
-      "title": "Gevangenis Curaçao kent ruim twee jaar na steun Staten nog geen bezoek zonder toezicht",
-      "standfirst": "Ruim twee jaar nadat de Staten van Curaçao unaniem instemden met een wijziging van de gevangeniswet, kunnen gedetineerden in de SDKK nog altijd geen onbewaakt bezoek ontvangen. Wanneer de regeling ingaat, is niet bekend.",
-      "keypoints": [
-        "De Staten keurden de wijziging op 3 oktober 2024 goed met 14 stemmen voor en geen tegen, maar bezoek zonder toezicht is er in de SDKK nog niet.",
-        "Volgens de regering zijn de geplande multifunctionele ruimtes bedoeld voor leslokalen en keukens, uitdrukkelijk niet voor een wipkamer.",
-        "Gedetineerden met een straf van meer dan drie maanden komen in aanmerking; wie op een zwaarbeveiligde afdeling zit of een disciplinaire straf ondergaat, niet.",
-        "De Raad van Advies waarschuwde dat onduidelijk was hoe de extra kosten betaald moesten worden."
-      ],
-      "body": [
-        "Het initiatief kwam van het inmiddels overleden Statenlid Amerigo Thodé. Na zijn overlijden namen de Statenleden David Seferina en Fergino Brownbill het traject over. Toch is de maatregel volgens de ochtendkrant Vigilante in de SDKK nog niet in de praktijk gebracht.",
-        "Bij de begrotingsbehandling voor 2026 vroegen Statenleden of de nieuwe multifunctionele ruimtes voor intiem bezoek gebruikt zouden worden. De regering antwoordde dat die ruimtes bedoeld zijn voor leslokalen en voor keukens waar gedetineerden onder begeleiding zelf koken. Een wipkamer maakt geen deel uit van de plannen.",
-        "In de regeling moet de gevangenisdirecteur binnen twee weken op een verzoek beslissen, en een bezoek kan ongeveer twee uur duren. Voorstanders zeggen dat zulk bezoek de band met familie versterkt en geweld in de gevangenis kan helpen terugdringen. Wanneer het echt mogelijk wordt, is nog onduidelijk."
-      ]
-    },
-    "es": {
-      "title": "La cárcel de Curazao aún no tiene visitas sin supervisión dos años después de que el parlamento las respaldara",
-      "standfirst": "Más de dos años después de que el parlamento de Curazao aprobara por unanimidad cambios en la ley penitenciaria, los reclusos del SDKK todavía no pueden recibir visitas sin supervisión. No se ha fijado una fecha para el inicio de este régimen.",
-      "keypoints": [
-        "Las Staten aprobaron la enmienda el 3 de octubre de 2024 por 14 votos a favor y ninguno en contra, pero las visitas sin supervisión todavía no se han implementado en el SDKK.",
-        "El gobierno afirmó que las salas multifuncionales previstas para la cárcel están destinadas a aulas y cocinas, y expresamente no a una sala para visitas íntimas.",
-        "Según las normas, pueden acceder los reclusos que cumplan condenas de más de tres meses, mientras que quedan excluidos quienes estén en unidades de alta seguridad o cumplan sanciones disciplinarias.",
-        "El Consejo de Asesoramiento había advertido que los promotores no explicaron cómo se financiarían los costos adicionales."
-      ],
-      "body": [
-        "La iniciativa comenzó con el fallecido diputado Amerigo Thodé. Tras su muerte, los legisladores David Seferina y Fergino Brownbill llevaron el proceso adelante. Aun así, el periódico matutino Vigilante informa que la medida todavía no se ha puesto en práctica en el SDKK.",
-        "Durante el debate del presupuesto de 2026, los diputados preguntaron si los nuevos espacios multifuncionales se usarían para visitas íntimas. El gobierno respondió que las salas están destinadas a aulas y a cocinas donde los reclusos pueden cocinar bajo supervisión. Una sala para visitas conyugales no forma parte de los planes.",
-        "Con este régimen, el director de la cárcel debe decidir sobre una solicitud en un plazo de dos semanas, y una visita puede durar unas dos horas. Quienes lo apoyan sostienen que estas visitas fortalecen los vínculos entre los reclusos y sus familiares y podrían contribuir a reducir la violencia en la cárcel. No está claro cuándo serán posibles en la práctica."
-      ]
-    }
-  },
-  {
     "id": "43ba6f05b1cc",
     "slug": "aruba-passport-fees-rise-from-1-january-2027-43ba6f",
     "island": "aruba",
@@ -4243,6 +4312,62 @@
         "Quien solicite un nuevo pasaporte para adultos en Aruba después del 1 de enero de 2027 pagará más. El documento estándar costará 217 florines, frente a los 205 florines de este año. El pasaporte de negocios, que tiene páginas adicionales para visados y sellos de viaje, subirá de 251 a 266 florines.",
         "El ministro de Justicia, Arthur Dowers, fijó las nuevas tarifas mediante un reglamento ministerial publicado el viernes en el boletín oficial de Aruba. El cambio es consecuencia de la indexación anual de las tarifas de pasaportes dentro del Reino, acordada el 30 de noviembre.",
         "El costo ha aumentado de forma constante. Un pasaporte estándar costaba 198 florines a comienzos de 2025, y uno de negocios, 235 florines. Por eso, quienes viajan con frecuencia y necesitan la versión de negocios son los más afectados. El reglamento no modifica las tarifas para menores."
+      ]
+    }
+  },
+  {
+    "id": "a41b2c269bf5",
+    "slug": "curacao-prison-still-has-no-unsupervised-visits-two-years-after-parliament-backe-a41b2c",
+    "island": "curacao",
+    "topic": "politics",
+    "published_at": "2026-12-21T12:30:00.000Z",
+    "source_id": "curacao-nu",
+    "source_name": "Curacao.nu",
+    "source_url": "https://www.curacao.nu/nieuws/overheid/100168/ruim-twee-jaar-na-instemming-staten-nog-altijd-geen-wipkamer-in-curacaose-gevangenis",
+    "also_covered": [],
+    "en": {
+      "title": "Curaçao prison still has no unsupervised visits two years after parliament backed them",
+      "standfirst": "More than two years after Curaçao's parliament unanimously approved changes to prison law, inmates at the SDKK still cannot receive unsupervised visits. No date has been set for when the arrangement will start.",
+      "keypoints": [
+        "The Staten approved the amendment on 3 October 2024 by 14 votes to none, but unsupervised visits are not yet in place at the SDKK.",
+        "The government said the multifunctional rooms planned for the prison are meant for classrooms and kitchens, and expressly not for a conjugal visiting room.",
+        "Under the rules, inmates serving more than three months qualify, while those in high-security units or under disciplinary punishment are excluded.",
+        "The Council of Advice had warned that the initiators did not make clear how the extra costs would be funded."
+      ],
+      "body": [
+        "The initiative began with the late MP Amerigo Thodé. After his death, lawmakers David Seferina and Fergino Brownbill carried the process forward. Even so, the morning paper Vigilante reports that the measure has still not been put into practice at the SDKK.",
+        "During the 2026 budget debate, MPs asked whether the new multifunctional spaces would be used for intimate visits. The government answered that the rooms are intended for classrooms and for kitchens where inmates can cook under supervision. A conjugal room is not part of the plans.",
+        "Under the arrangement, the prison director must decide on a request within two weeks, and a visit can last about two hours. Supporters say such visits strengthen ties between inmates and relatives and could help reduce violence in the prison. When they will actually become possible remains unclear."
+      ]
+    },
+    "nl": {
+      "title": "Gevangenis Curaçao kent ruim twee jaar na steun Staten nog geen bezoek zonder toezicht",
+      "standfirst": "Ruim twee jaar nadat de Staten van Curaçao unaniem instemden met een wijziging van de gevangeniswet, kunnen gedetineerden in de SDKK nog altijd geen onbewaakt bezoek ontvangen. Wanneer de regeling ingaat, is niet bekend.",
+      "keypoints": [
+        "De Staten keurden de wijziging op 3 oktober 2024 goed met 14 stemmen voor en geen tegen, maar bezoek zonder toezicht is er in de SDKK nog niet.",
+        "Volgens de regering zijn de geplande multifunctionele ruimtes bedoeld voor leslokalen en keukens, uitdrukkelijk niet voor een wipkamer.",
+        "Gedetineerden met een straf van meer dan drie maanden komen in aanmerking; wie op een zwaarbeveiligde afdeling zit of een disciplinaire straf ondergaat, niet.",
+        "De Raad van Advies waarschuwde dat onduidelijk was hoe de extra kosten betaald moesten worden."
+      ],
+      "body": [
+        "Het initiatief kwam van het inmiddels overleden Statenlid Amerigo Thodé. Na zijn overlijden namen de Statenleden David Seferina en Fergino Brownbill het traject over. Toch is de maatregel volgens de ochtendkrant Vigilante in de SDKK nog niet in de praktijk gebracht.",
+        "Bij de begrotingsbehandling voor 2026 vroegen Statenleden of de nieuwe multifunctionele ruimtes voor intiem bezoek gebruikt zouden worden. De regering antwoordde dat die ruimtes bedoeld zijn voor leslokalen en voor keukens waar gedetineerden onder begeleiding zelf koken. Een wipkamer maakt geen deel uit van de plannen.",
+        "In de regeling moet de gevangenisdirecteur binnen twee weken op een verzoek beslissen, en een bezoek kan ongeveer twee uur duren. Voorstanders zeggen dat zulk bezoek de band met familie versterkt en geweld in de gevangenis kan helpen terugdringen. Wanneer het echt mogelijk wordt, is nog onduidelijk."
+      ]
+    },
+    "es": {
+      "title": "La cárcel de Curazao aún no tiene visitas sin supervisión dos años después de que el parlamento las respaldara",
+      "standfirst": "Más de dos años después de que el parlamento de Curazao aprobara por unanimidad cambios en la ley penitenciaria, los reclusos del SDKK todavía no pueden recibir visitas sin supervisión. No se ha fijado una fecha para el inicio de este régimen.",
+      "keypoints": [
+        "Las Staten aprobaron la enmienda el 3 de octubre de 2024 por 14 votos a favor y ninguno en contra, pero las visitas sin supervisión todavía no se han implementado en el SDKK.",
+        "El gobierno afirmó que las salas multifuncionales previstas para la cárcel están destinadas a aulas y cocinas, y expresamente no a una sala para visitas íntimas.",
+        "Según las normas, pueden acceder los reclusos que cumplan condenas de más de tres meses, mientras que quedan excluidos quienes estén en unidades de alta seguridad o cumplan sanciones disciplinarias.",
+        "El Consejo de Asesoramiento había advertido que los promotores no explicaron cómo se financiarían los costos adicionales."
+      ],
+      "body": [
+        "La iniciativa comenzó con el fallecido diputado Amerigo Thodé. Tras su muerte, los legisladores David Seferina y Fergino Brownbill llevaron el proceso adelante. Aun así, el periódico matutino Vigilante informa que la medida todavía no se ha puesto en práctica en el SDKK.",
+        "Durante el debate del presupuesto de 2026, los diputados preguntaron si los nuevos espacios multifuncionales se usarían para visitas íntimas. El gobierno respondió que las salas están destinadas a aulas y a cocinas donde los reclusos pueden cocinar bajo supervisión. Una sala para visitas conyugales no forma parte de los planes.",
+        "Con este régimen, el director de la cárcel debe decidir sobre una solicitud en un plazo de dos semanas, y una visita puede durar unas dos horas. Quienes lo apoyan sostienen que estas visitas fortalecen los vínculos entre los reclusos y sus familiares y podrían contribuir a reducir la violencia en la cárcel. No está claro cuándo serán posibles en la práctica."
       ]
     }
   },
@@ -4873,66 +4998,6 @@
         "El Tribunal de Apelación aplazó su decisión en la disputa legal entre TWS Caribbean B.V. y Telbo, informó Extra desde Kralendijk. Se había previsto un fallo para el día 15 del mes, pero no se dictará en esa fecha.",
         "El titular del informe indica que las dos empresas todavía están lejos de un acuerdo. Eso sugiere que no hay una conciliación extrajudicial cercana, por lo que la decisión del tribunal sigue siendo la vía probable para resolver el conflicto.",
         "El artículo completo está detrás de un muro de pago. Por ello, se desconocen las razones del aplazamiento, la nueva fecha del fallo y los puntos exactos de controversia. Quien mantenga una relación comercial con cualquiera de las dos empresas en Bonaire debería esperar la decisión del tribunal antes de sacar conclusiones."
-      ]
-    }
-  },
-  {
-    "id": "0aef8024151b",
-    "slug": "aruba-s-economic-growth-forecasts-raised-by-finance-ministry-and-imf-for-2026-an-0aef80",
-    "island": "aruba",
-    "topic": "economy",
-    "published_at": "2026-12-21T00:20:23.000Z",
-    "source_id": "noticiacla",
-    "source_name": "Noticia Cla",
-    "source_url": "https://noticiacla.com/news/43258",
-    "also_covered": [
-      "https://diario.aw/categories/noticia/general/tanto-deaci-como-imf-ta-premira-pa-2027-un-desaroyo-economico-mas-faborabel-pa-aruba",
-      "https://extra.cw/imf-cu-ahustacion-positivo-den-su-proyeccion-di-crecemento-economico-pa-aruba-pa-2026-y-2027",
-      "https://extra.cw/deaci-ta-premira-2027-un-desaroyo-economico-mas-faborabel-pa-aruba"
-    ],
-    "en": {
-      "title": "Aruba's economic growth forecasts raised by finance ministry and IMF for 2026 and 2027",
-      "standfirst": "Aruba's Department of Economic Affairs, Commerce and Industry (DEACI) and the IMF have both revised their growth projections upward. Finance and Economic Affairs Minister Geoffrey Wever announced the new outlook on Friday.",
-      "keypoints": [
-        "DEACI raised its 2026 nominal growth forecast from 3.3% to 3.9% and its 2027 forecast from 4.1% to 7.3%.",
-        "The IMF expects nominal growth of 5.9% in 2026 and 4.7% in 2027.",
-        "DEACI expects more than 3,000 new jobs by the end of 2026.",
-        "Both agencies see 2027 GDP at roughly Afl. 8.7 billion, but the minister warned of uncertainty."
-      ],
-      "body": [
-        "DEACI's latest Economic Outlook lifts Aruba's growth projections for both years. Nominal growth for 2026 is now put at 3.9%, up from 3.3%, while the 2027 estimate rises sharply from 4.1% to 7.3%. The IMF is more optimistic for 2026, at 5.9%, and projects 4.7% for 2027.",
-        "Officials point to tourism, private consumption, investment and employment as the main drivers. For 2027, DEACI projects private consumption growth of 5.5%, a 6.3% rise in stayover tourist numbers and a 2.3% increase in private investment. Inflation is forecast at 2.1%. By the end of 2026 the department expects over 3,000 new jobs.",
-        "DEACI estimates 2027 gross domestic product at Afl. 8,662 million, against the IMF's Afl. 8,767 million. Minister Wever stressed that, despite the positive picture, the projections remain subject to uncertainty and to local and international developments."
-      ]
-    },
-    "nl": {
-      "title": "Ministerie en IMF verhogen groeiverwachting Aruba voor 2026 en 2027",
-      "standfirst": "Het departement voor Economische Zaken, Handel en Industrie (DEACI) en het IMF hebben hun groeiramingen voor Aruba naar boven bijgesteld. Minister van Financiën en Economische Zaken Geoffrey Wever maakte de nieuwe vooruitzichten vrijdag bekend.",
-      "keypoints": [
-        "DEACI verhoogde de nominale groeiraming voor 2026 van 3,3% naar 3,9% en voor 2027 van 4,1% naar 7,3%.",
-        "Het IMF verwacht nominale groei van 5,9% in 2026 en 4,7% in 2027.",
-        "DEACI verwacht eind 2026 meer dan 3.000 nieuwe banen.",
-        "Beide instanties zien het bbp in 2027 op ongeveer Afl. 8,7 miljard, maar de minister waarschuwde voor onzekerheid."
-      ],
-      "body": [
-        "De nieuwste Economic Outlook van DEACI verhoogt de groeiramingen voor Aruba in beide jaren. De nominale groei voor 2026 komt nu uit op 3,9%, tegen eerder 3,3%, terwijl de raming voor 2027 sterk stijgt van 4,1% naar 7,3%. Het IMF is voor 2026 optimistischer met 5,9% en verwacht 4,7% voor 2027.",
-        "Als belangrijkste motoren worden toerisme, particuliere consumptie, investeringen en werkgelegenheid genoemd. Voor 2027 verwacht DEACI 5,5% groei van de particuliere consumptie, 6,3% meer verblijfstoeristen en 2,3% meer particuliere investeringen. De inflatie wordt op 2,1% geraamd. Eind 2026 zouden er meer dan 3.000 nieuwe banen zijn bijgekomen.",
-        "DEACI raamt het bruto binnenlands product in 2027 op Afl. 8.662 miljoen, het IMF op Afl. 8.767 miljoen. Minister Wever benadrukte dat de vooruitzichten ondanks het positieve beeld onzeker blijven en afhangen van lokale en internationale ontwikkelingen."
-      ]
-    },
-    "es": {
-      "title": "Finanzas y el FMI elevan las previsiones de crecimiento de Aruba para 2026 y 2027",
-      "standfirst": "El Departamento de Asuntos Económicos, Comercio e Industria (DEACI) y el FMI revisaron al alza sus proyecciones de crecimiento para Aruba. El ministro de Finanzas y Asuntos Económicos, Geoffrey Wever, presentó las nuevas perspectivas el viernes.",
-      "keypoints": [
-        "El DEACI subió su previsión de crecimiento nominal de 2026 de 3,3% a 3,9% y la de 2027 de 4,1% a 7,3%.",
-        "El FMI espera un crecimiento nominal de 5,9% en 2026 y 4,7% en 2027.",
-        "El DEACI prevé más de 3.000 empleos nuevos a finales de 2026.",
-        "Ambos ven el PIB de 2027 en cerca de Afl. 8.700 millones, pero el ministro advirtió sobre la incertidumbre."
-      ],
-      "body": [
-        "El último Economic Outlook del DEACI eleva las proyecciones de crecimiento de Aruba para ambos años. El crecimiento nominal de 2026 se sitúa ahora en 3,9%, frente al 3,3% anterior, mientras que la estimación para 2027 sube con fuerza de 4,1% a 7,3%. El FMI es más optimista para 2026, con 5,9%, y proyecta 4,7% para 2027.",
-        "Entre los principales impulsores se citan el turismo, el consumo privado, la inversión y el empleo. Para 2027, el DEACI proyecta un crecimiento de 5,5% en el consumo privado, un aumento de 6,3% en los turistas de estadía y de 2,3% en la inversión privada. La inflación se estima en 2,1%. A finales de 2026 se esperan más de 3.000 empleos nuevos.",
-        "El DEACI calcula que el producto interno bruto de 2027 alcanzará Afl. 8.662 millones, frente a Afl. 8.767 millones del FMI. El ministro Wever subrayó que, pese al panorama positivo, las proyecciones siguen sujetas a incertidumbre y a la evolución local e internacional."
       ]
     }
   },
@@ -7921,62 +7986,6 @@
     }
   },
   {
-    "id": "8882f6274dc6",
-    "slug": "pbno-opposes-remote-air-traffic-control-for-bonaire-from-curacao-without-public--8882f6",
-    "island": "bonaire",
-    "topic": "politics",
-    "published_at": "2026-12-16T11:00:00.000Z",
-    "source_id": "bonaire-nu",
-    "source_name": "Bonaire.nu",
-    "source_url": "https://www.bonaire.nu/nieuws/luchtvaart-reizen/99925/pbno-wil-inspraak-bonaire-bij-plannen-voor-verkeerstoren-op-afstand",
-    "also_covered": [],
-    "en": {
-      "title": "PBNO opposes remote air traffic control for Bonaire from Curaçao without public consultation",
-      "standfirst": "The Bonaire party PBNO says air traffic control for Flamingo Airport should not be run from Curaçao until islanders have been consulted and have agreed. It is pressing the island government and island council to state their role.",
-      "keypoints": [
-        "PBNO objects to Bonaire's tower service being run remotely from Curaçao without public consultation and consent.",
-        "The trigger is a 2 December contract between DC-ANSP and technology firm Indra Sistemas, under which cameras and digital systems at Seru Mahuma on Curaçao would handle the tower service.",
-        "The Inspectie Leefomgeving en Transport must approve the system before it can be introduced.",
-        "PBNO wants public safety assessments, independent backup systems and staff guarantees, and a manned tower kept on Bonaire."
-      ],
-      "body": [
-        "Plataforma Boneiru Nobo i mas Outónomo (PBNO) has come out against controlling air traffic at Flamingo Airport from Curaçao. It argues that Bonaire has not been publicly consulted and has not agreed to the plan, and it is asking the island government and island council to clarify their involvement.",
-        "The party points to a report that DC-ANSP signed an agreement with Indra Sistemas on 2 December. Under it, the tower service for Bonaire would run through cameras and digital systems from Seru Mahuma on Curaçao. Introduction would need permission from the Inspectie Leefomgeving en Transport.",
-        "PBNO fears dependence on digital links and possible consequences for safety, local jobs and expertise. It wants published safety assessments, independent backup facilities and guarantees for staff. It says a contract with a technology company cannot replace local input, and wants Bonaire to keep its own manned, operational control tower."
-      ]
-    },
-    "nl": {
-      "title": "PBNO wil geen verkeersleiding op afstand voor Bonaire zonder openbare raadpleging",
-      "standfirst": "PBNO verzet zich tegen luchtverkeersleiding voor Flamingo Airport vanuit Curaçao zolang Bonaire niet is geraadpleegd en niet heeft ingestemd. De partij vraagt bestuurscollege en eilandsraad om duidelijkheid over hun rol.",
-      "keypoints": [
-        "PBNO maakt bezwaar tegen een torendienst voor Bonaire op afstand vanuit Curaçao, zonder openbare raadpleging en instemming.",
-        "Aanleiding is een overeenkomst van 2 december tussen DC-ANSP en Indra Sistemas, waarbij camera's en digitale systemen op Seru Mahuma (Curaçao) de dienst zouden uitvoeren.",
-        "Invoering vereist toestemming van de Inspectie Leefomgeving en Transport.",
-        "PBNO wil openbare veiligheidsbeoordelingen, onafhankelijke back-up en personeelsgaranties, en een bemande toren op Bonaire."
-      ],
-      "body": [
-        "Plataforma Boneiru Nobo i mas Outónomo (PBNO) keert zich tegen het aansturen van het luchtverkeer van Flamingo Airport vanuit Curaçao. Volgens de partij is Bonaire niet openbaar geraadpleegd en heeft het eiland niet ingestemd. Ze vraagt het bestuurscollege en de eilandsraad uit te leggen wat hun betrokkenheid is.",
-        "PBNO verwijst naar een bericht dat DC-ANSP op 2 december een overeenkomst sloot met Indra Sistemas. Daarmee zou de torendienst voor Bonaire via camera's en digitale systemen worden uitgevoerd vanuit Seru Mahuma op Curaçao. Voor invoering is toestemming nodig van de Inspectie Leefomgeving en Transport.",
-        "De partij vreest afhankelijkheid van digitale verbindingen en gevolgen voor veiligheid, lokale werkgelegenheid en kennis. Ze wil openbare veiligheidsbeoordelingen, onafhankelijke reservevoorzieningen en garanties voor het personeel. Een contract met een technologiebedrijf mag volgens PBNO de inspraak van Bonaire niet vervangen; het eiland moet een eigen bemande, operationele verkeerstoren houden."
-      ]
-    },
-    "es": {
-      "title": "PBNO rechaza el control aéreo remoto de Bonaire desde Curazao sin consulta pública",
-      "standfirst": "El partido PBNO se opone a que el control del tráfico aéreo del aeropuerto Flamingo se maneje desde Curazao mientras Bonaire no sea consultada ni dé su consentimiento. Pide al consejo de gobierno y al consejo insular aclarar su papel.",
-      "keypoints": [
-        "PBNO objeta que la torre de Bonaire se opere a distancia desde Curazao sin consulta pública ni consentimiento.",
-        "El detonante es un contrato del 2 de diciembre entre DC-ANSP e Indra Sistemas: cámaras y sistemas digitales en Seru Mahuma (Curazao) prestarían el servicio.",
-        "La introducción requiere autorización de la Inspectie Leefomgeving en Transport.",
-        "PBNO exige evaluaciones de seguridad públicas, respaldo independiente, garantías para el personal y una torre con personal en Bonaire."
-      ],
-      "body": [
-        "Plataforma Boneiru Nobo i mas Outónomo (PBNO) se opone a que el tráfico aéreo del aeropuerto Flamingo se controle desde Curazao. Sostiene que Bonaire no ha sido consultada públicamente ni ha dado su acuerdo, y pide al consejo de gobierno y al consejo insular que expliquen su participación.",
-        "El partido cita un informe según el cual DC-ANSP firmó el 2 de diciembre un acuerdo con Indra Sistemas. Con este, el servicio de torre para Bonaire se prestaría mediante cámaras y sistemas digitales desde Seru Mahuma, en Curazao. Para ponerlo en marcha se necesita permiso de la Inspectie Leefomgeving en Transport.",
-        "PBNO teme la dependencia de conexiones digitales y posibles efectos sobre la seguridad, el empleo local y la experiencia técnica. Reclama evaluaciones de seguridad públicas, sistemas de respaldo independientes y garantías para los trabajadores. Considera que un contrato con una empresa tecnológica no puede sustituir la participación de Bonaire, y quiere que la isla conserve su propia torre de control operativa y con personal."
-      ]
-    }
-  },
-  {
     "id": "b06208edc8e0",
     "slug": "curacao-central-bank-floats-extra-property-taxes-for-foreign-home-buyers-b06208",
     "island": "curacao",
@@ -8029,6 +8038,62 @@
         "El Banco Central de Curazao y Sint Maarten (CBCS) propone estudiar impuestos adicionales para compradores extranjeros de vivienda. La idea figura en un estudio del economista Robert Hieroms, publicado en el Economic Bulletin de diciembre. Según el análisis, la creciente demanda extranjera, sumada a un déficit anterior a la pandemia, podría hacer la vivienda menos accesible para los residentes, sobre todo jóvenes y quienes compran por primera vez.",
         "El banco menciona un impuesto de transferencia mayor para compradores que viven en el exterior y un recargo anual para propietarios no residentes. Lo recaudado podría destinarse a vivienda asequible e infraestructura. También advierte que los extranjeros pueden superar las ofertas locales, encarecer los terrenos, orientar a los promotores hacia proyectos de lujo y desviar viviendas al alquiler vacacional. En 2016-2025, Países Bajos representó en promedio el 38% de la inversión extranjera directa en inmuebles y Estados Unidos el 22%.",
         "El CBCS advierte que restricciones severas podrían dañar el empleo, la construcción y la recaudación. Añade que faltan datos fiables sobre precios de venta, alquileres, ingresos y propiedad de no residentes. Además de posibles impuestos, recomienda construir más vivienda para ingresos bajos y medios, agilizar permisos, fomentar alianzas público-privadas y ajustar los planes de uso del suelo."
+      ]
+    }
+  },
+  {
+    "id": "8882f6274dc6",
+    "slug": "pbno-opposes-remote-air-traffic-control-for-bonaire-from-curacao-without-public--8882f6",
+    "island": "bonaire",
+    "topic": "politics",
+    "published_at": "2026-12-16T11:00:00.000Z",
+    "source_id": "bonaire-nu",
+    "source_name": "Bonaire.nu",
+    "source_url": "https://www.bonaire.nu/nieuws/luchtvaart-reizen/99925/pbno-wil-inspraak-bonaire-bij-plannen-voor-verkeerstoren-op-afstand",
+    "also_covered": [],
+    "en": {
+      "title": "PBNO opposes remote air traffic control for Bonaire from Curaçao without public consultation",
+      "standfirst": "The Bonaire party PBNO says air traffic control for Flamingo Airport should not be run from Curaçao until islanders have been consulted and have agreed. It is pressing the island government and island council to state their role.",
+      "keypoints": [
+        "PBNO objects to Bonaire's tower service being run remotely from Curaçao without public consultation and consent.",
+        "The trigger is a 2 December contract between DC-ANSP and technology firm Indra Sistemas, under which cameras and digital systems at Seru Mahuma on Curaçao would handle the tower service.",
+        "The Inspectie Leefomgeving en Transport must approve the system before it can be introduced.",
+        "PBNO wants public safety assessments, independent backup systems and staff guarantees, and a manned tower kept on Bonaire."
+      ],
+      "body": [
+        "Plataforma Boneiru Nobo i mas Outónomo (PBNO) has come out against controlling air traffic at Flamingo Airport from Curaçao. It argues that Bonaire has not been publicly consulted and has not agreed to the plan, and it is asking the island government and island council to clarify their involvement.",
+        "The party points to a report that DC-ANSP signed an agreement with Indra Sistemas on 2 December. Under it, the tower service for Bonaire would run through cameras and digital systems from Seru Mahuma on Curaçao. Introduction would need permission from the Inspectie Leefomgeving en Transport.",
+        "PBNO fears dependence on digital links and possible consequences for safety, local jobs and expertise. It wants published safety assessments, independent backup facilities and guarantees for staff. It says a contract with a technology company cannot replace local input, and wants Bonaire to keep its own manned, operational control tower."
+      ]
+    },
+    "nl": {
+      "title": "PBNO wil geen verkeersleiding op afstand voor Bonaire zonder openbare raadpleging",
+      "standfirst": "PBNO verzet zich tegen luchtverkeersleiding voor Flamingo Airport vanuit Curaçao zolang Bonaire niet is geraadpleegd en niet heeft ingestemd. De partij vraagt bestuurscollege en eilandsraad om duidelijkheid over hun rol.",
+      "keypoints": [
+        "PBNO maakt bezwaar tegen een torendienst voor Bonaire op afstand vanuit Curaçao, zonder openbare raadpleging en instemming.",
+        "Aanleiding is een overeenkomst van 2 december tussen DC-ANSP en Indra Sistemas, waarbij camera's en digitale systemen op Seru Mahuma (Curaçao) de dienst zouden uitvoeren.",
+        "Invoering vereist toestemming van de Inspectie Leefomgeving en Transport.",
+        "PBNO wil openbare veiligheidsbeoordelingen, onafhankelijke back-up en personeelsgaranties, en een bemande toren op Bonaire."
+      ],
+      "body": [
+        "Plataforma Boneiru Nobo i mas Outónomo (PBNO) keert zich tegen het aansturen van het luchtverkeer van Flamingo Airport vanuit Curaçao. Volgens de partij is Bonaire niet openbaar geraadpleegd en heeft het eiland niet ingestemd. Ze vraagt het bestuurscollege en de eilandsraad uit te leggen wat hun betrokkenheid is.",
+        "PBNO verwijst naar een bericht dat DC-ANSP op 2 december een overeenkomst sloot met Indra Sistemas. Daarmee zou de torendienst voor Bonaire via camera's en digitale systemen worden uitgevoerd vanuit Seru Mahuma op Curaçao. Voor invoering is toestemming nodig van de Inspectie Leefomgeving en Transport.",
+        "De partij vreest afhankelijkheid van digitale verbindingen en gevolgen voor veiligheid, lokale werkgelegenheid en kennis. Ze wil openbare veiligheidsbeoordelingen, onafhankelijke reservevoorzieningen en garanties voor het personeel. Een contract met een technologiebedrijf mag volgens PBNO de inspraak van Bonaire niet vervangen; het eiland moet een eigen bemande, operationele verkeerstoren houden."
+      ]
+    },
+    "es": {
+      "title": "PBNO rechaza el control aéreo remoto de Bonaire desde Curazao sin consulta pública",
+      "standfirst": "El partido PBNO se opone a que el control del tráfico aéreo del aeropuerto Flamingo se maneje desde Curazao mientras Bonaire no sea consultada ni dé su consentimiento. Pide al consejo de gobierno y al consejo insular aclarar su papel.",
+      "keypoints": [
+        "PBNO objeta que la torre de Bonaire se opere a distancia desde Curazao sin consulta pública ni consentimiento.",
+        "El detonante es un contrato del 2 de diciembre entre DC-ANSP e Indra Sistemas: cámaras y sistemas digitales en Seru Mahuma (Curazao) prestarían el servicio.",
+        "La introducción requiere autorización de la Inspectie Leefomgeving en Transport.",
+        "PBNO exige evaluaciones de seguridad públicas, respaldo independiente, garantías para el personal y una torre con personal en Bonaire."
+      ],
+      "body": [
+        "Plataforma Boneiru Nobo i mas Outónomo (PBNO) se opone a que el tráfico aéreo del aeropuerto Flamingo se controle desde Curazao. Sostiene que Bonaire no ha sido consultada públicamente ni ha dado su acuerdo, y pide al consejo de gobierno y al consejo insular que expliquen su participación.",
+        "El partido cita un informe según el cual DC-ANSP firmó el 2 de diciembre un acuerdo con Indra Sistemas. Con este, el servicio de torre para Bonaire se prestaría mediante cámaras y sistemas digitales desde Seru Mahuma, en Curazao. Para ponerlo en marcha se necesita permiso de la Inspectie Leefomgeving en Transport.",
+        "PBNO teme la dependencia de conexiones digitales y posibles efectos sobre la seguridad, el empleo local y la experiencia técnica. Reclama evaluaciones de seguridad públicas, sistemas de respaldo independientes y garantías para los trabajadores. Considera que un contrato con una empresa tecnológica no puede sustituir la participación de Bonaire, y quiere que la isla conserve su propia torre de control operativa y con personal."
       ]
     }
   },
@@ -8206,58 +8271,170 @@
     }
   },
   {
-    "id": "b88226423f6d",
-    "slug": "bonaire-s-daisy-coffie-demands-full-transparency-after-the-hague-withholds-budge-b88226",
+    "id": "1a342c28ee93",
+    "slug": "bonaire-s-first-public-bus-link-between-kralendijk-and-rincon-to-start-soon-1a342c",
     "island": "bonaire",
+    "topic": "economy",
+    "published_at": "2026-12-16T08:00:00.000Z",
+    "source_id": "extra",
+    "source_name": "Extra",
+    "source_url": "https://extra.cw/orario-prome-konekshon-di-bus-playa-rincon",
+    "also_covered": [],
+    "en": {
+      "title": "Bonaire's first public bus link between Kralendijk and Rincon to start soon",
+      "standfirst": "Bonaire is preparing its first public bus connection between Kralendijk (Playa) and Rincon, with a timetable now drawn up.",
+      "keypoints": [
+        "The service links Playa and Rincon, the island's main town and its oldest settlement.",
+        "It is described as the first public transport service on Bonaire.",
+        "The timetable covers weekday runs, starting with Mondays.",
+        "Start date, fares and operator were not available in the open part of the report."
+      ],
+      "body": [
+        "Local daily Extra reports that Bonaire will soon have its first public transport service, a bus line between Kralendijk, known locally as Playa, and Rincon in the north of the island.",
+        "A timetable has been drawn up for the route. The visible part of the report says it includes runs on Monday, but the rest of the article is behind a paywall.",
+        "Details such as the exact launch date, ticket prices, the operator and the funding were not available. Residents without a car, especially in Rincon, are the most likely to be affected, since the island has had no scheduled public bus network until now. Further announcements are expected to clarify how the service will work."
+      ]
+    },
+    "nl": {
+      "title": "Eerste openbare busverbinding tussen Kralendijk en Rincon op Bonaire gaat binnenkort van start",
+      "standfirst": "Bonaire bereidt de eerste openbare busverbinding tussen Kralendijk (Playa) en Rincon voor. Er ligt inmiddels een dienstregeling.",
+      "keypoints": [
+        "De dienst verbindt Playa en Rincon, de hoofdplaats en de oudste nederzetting van het eiland.",
+        "Het wordt omschreven als de eerste openbaar-vervoerdienst op Bonaire.",
+        "De dienstregeling omvat ritten op werkdagen, te beginnen met maandag.",
+        "Startdatum, tarieven en exploitant waren in het openbare deel van het bericht niet te vinden."
+      ],
+      "body": [
+        "Volgens de krant Extra krijgt Bonaire binnenkort zijn eerste openbaarvervoerdienst: een buslijn tussen Kralendijk, lokaal Playa genoemd, en Rincon in het noorden van het eiland.",
+        "Voor de route is een dienstregeling opgesteld. Het zichtbare deel van het bericht meldt dat daarin ritten op maandag zijn opgenomen, maar de rest van het artikel zit achter een betaalmuur.",
+        "Details zoals de exacte startdatum, ritprijzen, de exploitant en de financiering waren niet beschikbaar. Inwoners zonder auto, vooral in Rincon, hebben er waarschijnlijk het meeste baat bij, omdat het eiland tot nu toe geen lijndienst met bussen had. Nadere aankondigingen moeten duidelijk maken hoe de dienst gaat werken."
+      ]
+    },
+    "es": {
+      "title": "Bonaire prepara su primera conexión de autobús público entre Kralendijk y Rincon",
+      "standfirst": "Bonaire se prepara para estrenar su primer servicio de autobús público entre Kralendijk (Playa) y Rincon, y ya existe un horario.",
+      "keypoints": [
+        "El servicio une Playa y Rincon, la capital de la isla y su asentamiento más antiguo.",
+        "Se describe como el primer servicio de transporte público de Bonaire.",
+        "El horario incluye recorridos entre semana, comenzando por los lunes.",
+        "La fecha de inicio, las tarifas y el operador no figuraban en la parte abierta de la nota."
+      ],
+      "body": [
+        "El diario local Extra informa que Bonaire tendrá pronto su primer servicio de transporte público: una línea de autobús entre Kralendijk, conocida localmente como Playa, y Rincon, en el norte de la isla.",
+        "Para la ruta se elaboró un horario. La parte visible de la nota indica que incluye recorridos los lunes, pero el resto del artículo está tras un muro de pago.",
+        "No se conocían detalles como la fecha exacta de lanzamiento, los precios de los boletos, el operador ni el financiamiento. Los residentes sin automóvil, sobre todo en Rincon, serían los más beneficiados, ya que hasta ahora la isla no contaba con una red regular de autobuses. Nuevos anuncios deberían aclarar cómo funcionará el servicio."
+      ]
+    }
+  },
+  {
+    "id": "9803ebad6c18",
+    "slug": "curacao-to-keep-topping-up-abc-busbedrijf-whenever-budget-room-allows-cooper-sig-9803eb",
+    "island": "curacao",
     "topic": "politics",
     "published_at": "2026-12-16T08:00:00.000Z",
     "source_id": "extra",
     "source_name": "Extra",
-    "source_url": "https://extra.cw/daisy-coffie-ta-pidi-kolegio-ehekutivo-pa-transparensia-kompleto",
+    "source_url": "https://extra.cw/kada-biaha-ku-tin-espasio-finansiero-lo-pomp-esaki-den-abc-busbedrijf",
     "also_covered": [],
     "en": {
-      "title": "Bonaire's Daisy Coffie demands full transparency after The Hague withholds budget approval",
-      "standfirst": "Daisy Coffie has asked Bonaire's Executive Council for complete transparency after Kingdom State Secretary Eric van der Burg decided to withhold his approval of the island's budget in full.",
+      "title": "Curaçao to keep topping up ABC Busbedrijf whenever budget room allows, Cooper signals",
+      "standfirst": "Minister Charles Cooper indicates that Curaçao's government will channel further money to bus operator ABC Busbedrijf whenever public finances permit. This follows an extra 300,000 florin granted over a month ago.",
       "keypoints": [
-        "State Secretary Eric van der Burg has fully withheld approval of Bonaire's budget.",
-        "Daisy Coffie is calling on the Executive Council to disclose everything about the matter.",
-        "The decision affects the island government's ability to carry out its spending plans.",
-        "Only a short excerpt of the article was available, so the reasons for the decision are not covered here."
+        "The government gave ABC Busbedrijf an extra 300,000 florin more than a month ago.",
+        "The money was meant to let the company buy what it needs to keep running (the full list is behind a paywall).",
+        "Cooper signals that more funding will follow whenever there is financial room.",
+        "No timeline or total amount for further support is visible in the available text."
       ],
       "body": [
-        "Daisy Coffie has called on Bonaire's Executive Council to be fully transparent. Her appeal follows a decision by Eric van der Burg, the Dutch State Secretary, to withhold his approval of Bonaire's budget entirely.",
-        "Approval from The Hague matters for the island's public finances. Without it, the island government's spending plans are left in doubt, and residents and local organisations that depend on public funding are affected.",
-        "The available text is only a short excerpt, so it does not set out the grounds for the refusal or what the Executive Council has said in response. Further detail on both is expected as the matter develops."
+        "Curaçao's government has indicated that public bus operator ABC Busbedrijf can expect more financial support when the budget allows. Minister Charles Cooper made the point, according to Extra.",
+        "The signal builds on a recent decision. A little over a month ago, the government gave the company an additional 300,000 florin so that it could make purchases. The article's full text is behind a paywall, so details of what is being bought and the exact conditions are not available.",
+        "For now the approach looks like step-by-step funding rather than a fixed rescue package: money is released when fiscal space appears. Commuters and the company's staff depend on how quickly that room materialises, and on how it competes with other spending in a period of tight public finances."
       ]
     },
     "nl": {
-      "title": "Daisy Coffie eist volledige transparantie na weigering goedkeuring begroting Bonaire",
-      "standfirst": "Daisy Coffie vraagt het Bestuurscollege van Bonaire om volledige transparantie, nadat staatssecretaris Eric van der Burg besloot zijn goedkeuring van de begroting van het eiland volledig te onthouden.",
+      "title": "Curaçao blijft ABC Busbedrijf bijspijkeren zodra de begroting ruimte biedt, laat Cooper weten",
+      "standfirst": "Minister Charles Cooper geeft aan dat de Curaçaose regering extra geld naar busbedrijf ABC Busbedrijf laat vloeien zodra de overheidsfinanciën dat toelaten. Dat volgt op een extra bijdrage van 300.000 gulden, ruim een maand geleden.",
       "keypoints": [
-        "Staatssecretaris Eric van der Burg heeft de begroting van Bonaire volledig niet goedgekeurd.",
-        "Daisy Coffie roept het Bestuurscollege op alles over de kwestie openbaar te maken.",
-        "Het besluit raakt het vermogen van het eilandbestuur om uitgavenplannen uit te voeren.",
-        "Van het artikel was slechts een korte inleiding beschikbaar, dus de redenen van het besluit komen hier niet aan bod."
+        "De regering gaf ABC Busbedrijf ruim een maand geleden 300.000 gulden extra.",
+        "Het geld was bedoeld om aankopen te kunnen doen die het bedrijf nodig heeft (de volledige lijst zit achter een betaalmuur).",
+        "Cooper laat weten dat er meer geld komt zodra er financiële ruimte is.",
+        "In de beschikbare tekst staan geen tijdlijn of totaalbedrag voor verdere steun."
       ],
       "body": [
-        "Daisy Coffie heeft het Bestuurscollege van Bonaire opgeroepen volledig transparant te zijn. Aanleiding is het besluit van staatssecretaris Eric van der Burg om zijn goedkeuring van de begroting van Bonaire geheel te onthouden.",
-        "Goedkeuring vanuit Den Haag is van belang voor de openbare financiën van het eiland. Zonder die goedkeuring staan de uitgavenplannen van het eilandbestuur ter discussie. Dat raakt inwoners en lokale organisaties die van publieke middelen afhankelijk zijn.",
-        "De beschikbare tekst is slechts een korte inleiding. Daarin staan de gronden voor de weigering en de reactie van het Bestuurscollege niet. Meer informatie daarover wordt verwacht naarmate de zaak zich ontwikkelt."
+        "De Curaçaose regering laat weten dat het openbare busbedrijf ABC Busbedrijf op meer financiële steun kan rekenen wanneer de begroting dat toelaat. Minister Charles Cooper maakte dit duidelijk, meldt Extra.",
+        "Het signaal sluit aan op een recent besluit. Ruim een maand geleden kreeg het bedrijf 300.000 gulden extra, zodat het aankopen kon doen. De volledige tekst van het artikel zit achter een betaalmuur, dus details over wat er precies wordt gekocht en onder welke voorwaarden zijn niet beschikbaar.",
+        "Voorlopig lijkt het om stapsgewijze financiering te gaan in plaats van een vast reddingspakket: geld komt vrij zodra er ruimte ontstaat. Reizigers en medewerkers van het bedrijf zijn afhankelijk van hoe snel die ruimte er komt en van de concurrentie met andere uitgaven bij krappe overheidsfinanciën."
       ]
     },
     "es": {
-      "title": "Daisy Coffie exige total transparencia tras el rechazo de La Haya a aprobar el presupuesto de Bonaire",
-      "standfirst": "Daisy Coffie pidió al Colegio Ejecutivo de Bonaire total transparencia, luego de que el secretario de Estado Eric van der Burg decidiera retener por completo su aprobación del presupuesto de la isla.",
+      "title": "Curazao seguirá reforzando a ABC Busbedrijf cuando el presupuesto lo permita, señala Cooper",
+      "standfirst": "El ministro Charles Cooper indica que el Gobierno de Curazao destinará más dinero a la empresa de autobuses ABC Busbedrijf cuando las finanzas públicas lo permitan. Esto sigue a un aporte adicional de 300.000 florines hace más de un mes.",
       "keypoints": [
-        "El secretario de Estado Eric van der Burg retuvo por completo la aprobación del presupuesto de Bonaire.",
-        "Daisy Coffie pide al Colegio Ejecutivo que revele todo sobre el asunto.",
-        "La decisión afecta la capacidad del gobierno insular de ejecutar sus planes de gasto.",
-        "Solo se dispuso de un breve extracto del artículo, por lo que no se explican los motivos de la decisión."
+        "El Gobierno entregó a ABC Busbedrijf 300.000 florines adicionales hace más de un mes.",
+        "El dinero era para que la empresa pudiera hacer compras que necesita (el detalle completo está tras un muro de pago).",
+        "Cooper señala que habrá más fondos cuando exista margen financiero.",
+        "El texto disponible no indica plazos ni un monto total para apoyo adicional."
       ],
       "body": [
-        "Daisy Coffie hizo un llamado al Colegio Ejecutivo de Bonaire para que sea totalmente transparente. El pedido sigue a la decisión de Eric van der Burg, secretario de Estado neerlandés, de retener por completo su aprobación del presupuesto de Bonaire.",
-        "La aprobación de La Haya es importante para las finanzas públicas de la isla. Sin ella, los planes de gasto del gobierno insular quedan en duda, lo que afecta a los residentes y a las organizaciones locales que dependen de fondos públicos.",
-        "El texto disponible es solo un breve extracto, por lo que no detalla los fundamentos del rechazo ni la respuesta del Colegio Ejecutivo. Se esperan más detalles a medida que avance el asunto."
+        "El Gobierno de Curazao ha señalado que la empresa pública de autobuses ABC Busbedrijf puede esperar más apoyo financiero cuando el presupuesto lo permita. El ministro Charles Cooper lo expresó, según Extra.",
+        "La señal se apoya en una decisión reciente. Hace algo más de un mes, la empresa recibió 300.000 florines adicionales para poder hacer compras. El texto completo del artículo está tras un muro de pago, por lo que no se conocen los detalles de lo que se adquiere ni las condiciones.",
+        "Por ahora parece tratarse de un financiamiento paso a paso y no de un paquete de rescate fijo: los fondos se liberan cuando surge margen fiscal. Los usuarios y el personal de la empresa dependen de la rapidez con que aparezca ese margen y de la competencia con otros gastos en un contexto de finanzas públicas ajustadas."
+      ]
+    }
+  },
+  {
+    "id": "89c13861c5d6",
+    "slug": "curacao-s-fundashon-marshe-removes-interim-director-ricardo-with-immediate-effec-89c138",
+    "island": "curacao",
+    "topic": "business",
+    "published_at": "2026-12-16T08:00:00.000Z",
+    "source_id": "extra",
+    "source_name": "Extra",
+    "source_url": "https://extra.cw/ricardo-ta-hana-retiro-inmediato-di-fundashon-marshe",
+    "also_covered": [],
+    "en": {
+      "title": "Curaçao's Fundashon Marshe removes interim director Ricardo with immediate effect",
+      "standfirst": "The interim director of Curaçao's market foundation, Remy Ricardo, has been told he is being withdrawn from the post immediately. He was informed by a lawyer's letter sent on behalf of the supervisory board.",
+      "keypoints": [
+        "Remy Ricardo, interim director of Fundashon Marshe, received a letter on Tuesday 15 December.",
+        "The letter came from a lawyer acting for the board of commissioners.",
+        "His withdrawal from the foundation takes effect immediately.",
+        "The reasons and the arrangements for a successor were not available from the accessible part of the report."
+      ],
+      "body": [
+        "Remy Ricardo, the interim director of Fundashon Marshe, was told on Tuesday 15 December that he is being withdrawn from his position with immediate effect. The notice came in a letter from a lawyer representing the foundation's board of commissioners, according to Extra.",
+        "Fundashon Marshe is the Curaçao foundation behind the island's public market operations. A sudden leadership change at the top of such an organisation raises questions about continuity and governance.",
+        "The full article is behind a paywall. The accessible part does not explain why the board acted, whether a replacement has been named, or whether Ricardo will contest the decision. Those points remain open."
+      ]
+    },
+    "nl": {
+      "title": "Curaçaose Fundashon Marshe zet interim-directeur Ricardo per direct aan de kant",
+      "standfirst": "Remy Ricardo, interim-directeur van de Curaçaose marktstichting, is te horen gekregen dat hij per direct uit zijn functie wordt teruggetrokken. Hij werd geïnformeerd via een brief van een advocaat namens de raad van commissarissen.",
+      "keypoints": [
+        "Remy Ricardo, interim-directeur van Fundashon Marshe, ontving op dinsdag 15 december een brief.",
+        "De brief kwam van een advocaat die namens de raad van commissarissen optrad.",
+        "Zijn terugtrekking bij de stichting gaat onmiddellijk in.",
+        "Over de redenen en over een opvolger was in het toegankelijke deel van het bericht niets te vinden."
+      ],
+      "body": [
+        "Remy Ricardo, interim-directeur van Fundashon Marshe, is dinsdag 15 december te horen gekregen dat hij per direct uit zijn functie wordt teruggetrokken. Dat gebeurde in een brief van een advocaat namens de raad van commissarissen, meldt Extra.",
+        "Fundashon Marshe is de Curaçaose stichting achter de openbare markt van het eiland. Een plotselinge wisseling aan de top van zo'n organisatie roept vragen op over continuïteit en bestuur.",
+        "Het volledige artikel zit achter een betaalmuur. Het toegankelijke deel vermeldt niet waarom het bestuur ingreep, of er al een vervanger is aangewezen en of Ricardo de beslissing gaat aanvechten. Die punten blijven vooralsnog onbeantwoord."
+      ]
+    },
+    "es": {
+      "title": "Fundashon Marshe de Curazao aparta de inmediato al director interino Ricardo",
+      "standfirst": "Remy Ricardo, director interino de la fundación del mercado de Curazao, fue notificado de que queda apartado del cargo con efecto inmediato. Se enteró mediante una carta de un abogado en nombre de la junta de comisarios.",
+      "keypoints": [
+        "Remy Ricardo, director interino de Fundashon Marshe, recibió una carta el martes 15 de diciembre.",
+        "La carta provino de un abogado que actuaba en nombre de la junta de comisarios.",
+        "Su retiro de la fundación es inmediato.",
+        "La parte accesible de la noticia no aclara los motivos ni quién lo sustituirá."
+      ],
+      "body": [
+        "Remy Ricardo, director interino de Fundashon Marshe, fue informado el martes 15 de diciembre de que queda apartado de su puesto con efecto inmediato. La notificación llegó en una carta de un abogado que representa a la junta de comisarios de la fundación, según Extra.",
+        "Fundashon Marshe es la fundación curazoleña vinculada al mercado público de la isla. Un cambio repentino en la dirección de una organización así plantea dudas sobre la continuidad y la gobernanza.",
+        "El artículo completo está tras un muro de pago. La parte accesible no explica por qué actuó la junta, si ya se designó un reemplazo ni si Ricardo impugnará la decisión. Esos puntos siguen abiertos."
       ]
     }
   },
@@ -8321,170 +8498,58 @@
     }
   },
   {
-    "id": "89c13861c5d6",
-    "slug": "curacao-s-fundashon-marshe-removes-interim-director-ricardo-with-immediate-effec-89c138",
-    "island": "curacao",
-    "topic": "business",
-    "published_at": "2026-12-16T08:00:00.000Z",
-    "source_id": "extra",
-    "source_name": "Extra",
-    "source_url": "https://extra.cw/ricardo-ta-hana-retiro-inmediato-di-fundashon-marshe",
-    "also_covered": [],
-    "en": {
-      "title": "Curaçao's Fundashon Marshe removes interim director Ricardo with immediate effect",
-      "standfirst": "The interim director of Curaçao's market foundation, Remy Ricardo, has been told he is being withdrawn from the post immediately. He was informed by a lawyer's letter sent on behalf of the supervisory board.",
-      "keypoints": [
-        "Remy Ricardo, interim director of Fundashon Marshe, received a letter on Tuesday 15 December.",
-        "The letter came from a lawyer acting for the board of commissioners.",
-        "His withdrawal from the foundation takes effect immediately.",
-        "The reasons and the arrangements for a successor were not available from the accessible part of the report."
-      ],
-      "body": [
-        "Remy Ricardo, the interim director of Fundashon Marshe, was told on Tuesday 15 December that he is being withdrawn from his position with immediate effect. The notice came in a letter from a lawyer representing the foundation's board of commissioners, according to Extra.",
-        "Fundashon Marshe is the Curaçao foundation behind the island's public market operations. A sudden leadership change at the top of such an organisation raises questions about continuity and governance.",
-        "The full article is behind a paywall. The accessible part does not explain why the board acted, whether a replacement has been named, or whether Ricardo will contest the decision. Those points remain open."
-      ]
-    },
-    "nl": {
-      "title": "Curaçaose Fundashon Marshe zet interim-directeur Ricardo per direct aan de kant",
-      "standfirst": "Remy Ricardo, interim-directeur van de Curaçaose marktstichting, is te horen gekregen dat hij per direct uit zijn functie wordt teruggetrokken. Hij werd geïnformeerd via een brief van een advocaat namens de raad van commissarissen.",
-      "keypoints": [
-        "Remy Ricardo, interim-directeur van Fundashon Marshe, ontving op dinsdag 15 december een brief.",
-        "De brief kwam van een advocaat die namens de raad van commissarissen optrad.",
-        "Zijn terugtrekking bij de stichting gaat onmiddellijk in.",
-        "Over de redenen en over een opvolger was in het toegankelijke deel van het bericht niets te vinden."
-      ],
-      "body": [
-        "Remy Ricardo, interim-directeur van Fundashon Marshe, is dinsdag 15 december te horen gekregen dat hij per direct uit zijn functie wordt teruggetrokken. Dat gebeurde in een brief van een advocaat namens de raad van commissarissen, meldt Extra.",
-        "Fundashon Marshe is de Curaçaose stichting achter de openbare markt van het eiland. Een plotselinge wisseling aan de top van zo'n organisatie roept vragen op over continuïteit en bestuur.",
-        "Het volledige artikel zit achter een betaalmuur. Het toegankelijke deel vermeldt niet waarom het bestuur ingreep, of er al een vervanger is aangewezen en of Ricardo de beslissing gaat aanvechten. Die punten blijven vooralsnog onbeantwoord."
-      ]
-    },
-    "es": {
-      "title": "Fundashon Marshe de Curazao aparta de inmediato al director interino Ricardo",
-      "standfirst": "Remy Ricardo, director interino de la fundación del mercado de Curazao, fue notificado de que queda apartado del cargo con efecto inmediato. Se enteró mediante una carta de un abogado en nombre de la junta de comisarios.",
-      "keypoints": [
-        "Remy Ricardo, director interino de Fundashon Marshe, recibió una carta el martes 15 de diciembre.",
-        "La carta provino de un abogado que actuaba en nombre de la junta de comisarios.",
-        "Su retiro de la fundación es inmediato.",
-        "La parte accesible de la noticia no aclara los motivos ni quién lo sustituirá."
-      ],
-      "body": [
-        "Remy Ricardo, director interino de Fundashon Marshe, fue informado el martes 15 de diciembre de que queda apartado de su puesto con efecto inmediato. La notificación llegó en una carta de un abogado que representa a la junta de comisarios de la fundación, según Extra.",
-        "Fundashon Marshe es la fundación curazoleña vinculada al mercado público de la isla. Un cambio repentino en la dirección de una organización así plantea dudas sobre la continuidad y la gobernanza.",
-        "El artículo completo está tras un muro de pago. La parte accesible no explica por qué actuó la junta, si ya se designó un reemplazo ni si Ricardo impugnará la decisión. Esos puntos siguen abiertos."
-      ]
-    }
-  },
-  {
-    "id": "9803ebad6c18",
-    "slug": "curacao-to-keep-topping-up-abc-busbedrijf-whenever-budget-room-allows-cooper-sig-9803eb",
-    "island": "curacao",
+    "id": "b88226423f6d",
+    "slug": "bonaire-s-daisy-coffie-demands-full-transparency-after-the-hague-withholds-budge-b88226",
+    "island": "bonaire",
     "topic": "politics",
     "published_at": "2026-12-16T08:00:00.000Z",
     "source_id": "extra",
     "source_name": "Extra",
-    "source_url": "https://extra.cw/kada-biaha-ku-tin-espasio-finansiero-lo-pomp-esaki-den-abc-busbedrijf",
+    "source_url": "https://extra.cw/daisy-coffie-ta-pidi-kolegio-ehekutivo-pa-transparensia-kompleto",
     "also_covered": [],
     "en": {
-      "title": "Curaçao to keep topping up ABC Busbedrijf whenever budget room allows, Cooper signals",
-      "standfirst": "Minister Charles Cooper indicates that Curaçao's government will channel further money to bus operator ABC Busbedrijf whenever public finances permit. This follows an extra 300,000 florin granted over a month ago.",
+      "title": "Bonaire's Daisy Coffie demands full transparency after The Hague withholds budget approval",
+      "standfirst": "Daisy Coffie has asked Bonaire's Executive Council for complete transparency after Kingdom State Secretary Eric van der Burg decided to withhold his approval of the island's budget in full.",
       "keypoints": [
-        "The government gave ABC Busbedrijf an extra 300,000 florin more than a month ago.",
-        "The money was meant to let the company buy what it needs to keep running (the full list is behind a paywall).",
-        "Cooper signals that more funding will follow whenever there is financial room.",
-        "No timeline or total amount for further support is visible in the available text."
+        "State Secretary Eric van der Burg has fully withheld approval of Bonaire's budget.",
+        "Daisy Coffie is calling on the Executive Council to disclose everything about the matter.",
+        "The decision affects the island government's ability to carry out its spending plans.",
+        "Only a short excerpt of the article was available, so the reasons for the decision are not covered here."
       ],
       "body": [
-        "Curaçao's government has indicated that public bus operator ABC Busbedrijf can expect more financial support when the budget allows. Minister Charles Cooper made the point, according to Extra.",
-        "The signal builds on a recent decision. A little over a month ago, the government gave the company an additional 300,000 florin so that it could make purchases. The article's full text is behind a paywall, so details of what is being bought and the exact conditions are not available.",
-        "For now the approach looks like step-by-step funding rather than a fixed rescue package: money is released when fiscal space appears. Commuters and the company's staff depend on how quickly that room materialises, and on how it competes with other spending in a period of tight public finances."
+        "Daisy Coffie has called on Bonaire's Executive Council to be fully transparent. Her appeal follows a decision by Eric van der Burg, the Dutch State Secretary, to withhold his approval of Bonaire's budget entirely.",
+        "Approval from The Hague matters for the island's public finances. Without it, the island government's spending plans are left in doubt, and residents and local organisations that depend on public funding are affected.",
+        "The available text is only a short excerpt, so it does not set out the grounds for the refusal or what the Executive Council has said in response. Further detail on both is expected as the matter develops."
       ]
     },
     "nl": {
-      "title": "Curaçao blijft ABC Busbedrijf bijspijkeren zodra de begroting ruimte biedt, laat Cooper weten",
-      "standfirst": "Minister Charles Cooper geeft aan dat de Curaçaose regering extra geld naar busbedrijf ABC Busbedrijf laat vloeien zodra de overheidsfinanciën dat toelaten. Dat volgt op een extra bijdrage van 300.000 gulden, ruim een maand geleden.",
+      "title": "Daisy Coffie eist volledige transparantie na weigering goedkeuring begroting Bonaire",
+      "standfirst": "Daisy Coffie vraagt het Bestuurscollege van Bonaire om volledige transparantie, nadat staatssecretaris Eric van der Burg besloot zijn goedkeuring van de begroting van het eiland volledig te onthouden.",
       "keypoints": [
-        "De regering gaf ABC Busbedrijf ruim een maand geleden 300.000 gulden extra.",
-        "Het geld was bedoeld om aankopen te kunnen doen die het bedrijf nodig heeft (de volledige lijst zit achter een betaalmuur).",
-        "Cooper laat weten dat er meer geld komt zodra er financiële ruimte is.",
-        "In de beschikbare tekst staan geen tijdlijn of totaalbedrag voor verdere steun."
+        "Staatssecretaris Eric van der Burg heeft de begroting van Bonaire volledig niet goedgekeurd.",
+        "Daisy Coffie roept het Bestuurscollege op alles over de kwestie openbaar te maken.",
+        "Het besluit raakt het vermogen van het eilandbestuur om uitgavenplannen uit te voeren.",
+        "Van het artikel was slechts een korte inleiding beschikbaar, dus de redenen van het besluit komen hier niet aan bod."
       ],
       "body": [
-        "De Curaçaose regering laat weten dat het openbare busbedrijf ABC Busbedrijf op meer financiële steun kan rekenen wanneer de begroting dat toelaat. Minister Charles Cooper maakte dit duidelijk, meldt Extra.",
-        "Het signaal sluit aan op een recent besluit. Ruim een maand geleden kreeg het bedrijf 300.000 gulden extra, zodat het aankopen kon doen. De volledige tekst van het artikel zit achter een betaalmuur, dus details over wat er precies wordt gekocht en onder welke voorwaarden zijn niet beschikbaar.",
-        "Voorlopig lijkt het om stapsgewijze financiering te gaan in plaats van een vast reddingspakket: geld komt vrij zodra er ruimte ontstaat. Reizigers en medewerkers van het bedrijf zijn afhankelijk van hoe snel die ruimte er komt en van de concurrentie met andere uitgaven bij krappe overheidsfinanciën."
+        "Daisy Coffie heeft het Bestuurscollege van Bonaire opgeroepen volledig transparant te zijn. Aanleiding is het besluit van staatssecretaris Eric van der Burg om zijn goedkeuring van de begroting van Bonaire geheel te onthouden.",
+        "Goedkeuring vanuit Den Haag is van belang voor de openbare financiën van het eiland. Zonder die goedkeuring staan de uitgavenplannen van het eilandbestuur ter discussie. Dat raakt inwoners en lokale organisaties die van publieke middelen afhankelijk zijn.",
+        "De beschikbare tekst is slechts een korte inleiding. Daarin staan de gronden voor de weigering en de reactie van het Bestuurscollege niet. Meer informatie daarover wordt verwacht naarmate de zaak zich ontwikkelt."
       ]
     },
     "es": {
-      "title": "Curazao seguirá reforzando a ABC Busbedrijf cuando el presupuesto lo permita, señala Cooper",
-      "standfirst": "El ministro Charles Cooper indica que el Gobierno de Curazao destinará más dinero a la empresa de autobuses ABC Busbedrijf cuando las finanzas públicas lo permitan. Esto sigue a un aporte adicional de 300.000 florines hace más de un mes.",
+      "title": "Daisy Coffie exige total transparencia tras el rechazo de La Haya a aprobar el presupuesto de Bonaire",
+      "standfirst": "Daisy Coffie pidió al Colegio Ejecutivo de Bonaire total transparencia, luego de que el secretario de Estado Eric van der Burg decidiera retener por completo su aprobación del presupuesto de la isla.",
       "keypoints": [
-        "El Gobierno entregó a ABC Busbedrijf 300.000 florines adicionales hace más de un mes.",
-        "El dinero era para que la empresa pudiera hacer compras que necesita (el detalle completo está tras un muro de pago).",
-        "Cooper señala que habrá más fondos cuando exista margen financiero.",
-        "El texto disponible no indica plazos ni un monto total para apoyo adicional."
+        "El secretario de Estado Eric van der Burg retuvo por completo la aprobación del presupuesto de Bonaire.",
+        "Daisy Coffie pide al Colegio Ejecutivo que revele todo sobre el asunto.",
+        "La decisión afecta la capacidad del gobierno insular de ejecutar sus planes de gasto.",
+        "Solo se dispuso de un breve extracto del artículo, por lo que no se explican los motivos de la decisión."
       ],
       "body": [
-        "El Gobierno de Curazao ha señalado que la empresa pública de autobuses ABC Busbedrijf puede esperar más apoyo financiero cuando el presupuesto lo permita. El ministro Charles Cooper lo expresó, según Extra.",
-        "La señal se apoya en una decisión reciente. Hace algo más de un mes, la empresa recibió 300.000 florines adicionales para poder hacer compras. El texto completo del artículo está tras un muro de pago, por lo que no se conocen los detalles de lo que se adquiere ni las condiciones.",
-        "Por ahora parece tratarse de un financiamiento paso a paso y no de un paquete de rescate fijo: los fondos se liberan cuando surge margen fiscal. Los usuarios y el personal de la empresa dependen de la rapidez con que aparezca ese margen y de la competencia con otros gastos en un contexto de finanzas públicas ajustadas."
-      ]
-    }
-  },
-  {
-    "id": "1a342c28ee93",
-    "slug": "bonaire-s-first-public-bus-link-between-kralendijk-and-rincon-to-start-soon-1a342c",
-    "island": "bonaire",
-    "topic": "economy",
-    "published_at": "2026-12-16T08:00:00.000Z",
-    "source_id": "extra",
-    "source_name": "Extra",
-    "source_url": "https://extra.cw/orario-prome-konekshon-di-bus-playa-rincon",
-    "also_covered": [],
-    "en": {
-      "title": "Bonaire's first public bus link between Kralendijk and Rincon to start soon",
-      "standfirst": "Bonaire is preparing its first public bus connection between Kralendijk (Playa) and Rincon, with a timetable now drawn up.",
-      "keypoints": [
-        "The service links Playa and Rincon, the island's main town and its oldest settlement.",
-        "It is described as the first public transport service on Bonaire.",
-        "The timetable covers weekday runs, starting with Mondays.",
-        "Start date, fares and operator were not available in the open part of the report."
-      ],
-      "body": [
-        "Local daily Extra reports that Bonaire will soon have its first public transport service, a bus line between Kralendijk, known locally as Playa, and Rincon in the north of the island.",
-        "A timetable has been drawn up for the route. The visible part of the report says it includes runs on Monday, but the rest of the article is behind a paywall.",
-        "Details such as the exact launch date, ticket prices, the operator and the funding were not available. Residents without a car, especially in Rincon, are the most likely to be affected, since the island has had no scheduled public bus network until now. Further announcements are expected to clarify how the service will work."
-      ]
-    },
-    "nl": {
-      "title": "Eerste openbare busverbinding tussen Kralendijk en Rincon op Bonaire gaat binnenkort van start",
-      "standfirst": "Bonaire bereidt de eerste openbare busverbinding tussen Kralendijk (Playa) en Rincon voor. Er ligt inmiddels een dienstregeling.",
-      "keypoints": [
-        "De dienst verbindt Playa en Rincon, de hoofdplaats en de oudste nederzetting van het eiland.",
-        "Het wordt omschreven als de eerste openbaar-vervoerdienst op Bonaire.",
-        "De dienstregeling omvat ritten op werkdagen, te beginnen met maandag.",
-        "Startdatum, tarieven en exploitant waren in het openbare deel van het bericht niet te vinden."
-      ],
-      "body": [
-        "Volgens de krant Extra krijgt Bonaire binnenkort zijn eerste openbaarvervoerdienst: een buslijn tussen Kralendijk, lokaal Playa genoemd, en Rincon in het noorden van het eiland.",
-        "Voor de route is een dienstregeling opgesteld. Het zichtbare deel van het bericht meldt dat daarin ritten op maandag zijn opgenomen, maar de rest van het artikel zit achter een betaalmuur.",
-        "Details zoals de exacte startdatum, ritprijzen, de exploitant en de financiering waren niet beschikbaar. Inwoners zonder auto, vooral in Rincon, hebben er waarschijnlijk het meeste baat bij, omdat het eiland tot nu toe geen lijndienst met bussen had. Nadere aankondigingen moeten duidelijk maken hoe de dienst gaat werken."
-      ]
-    },
-    "es": {
-      "title": "Bonaire prepara su primera conexión de autobús público entre Kralendijk y Rincon",
-      "standfirst": "Bonaire se prepara para estrenar su primer servicio de autobús público entre Kralendijk (Playa) y Rincon, y ya existe un horario.",
-      "keypoints": [
-        "El servicio une Playa y Rincon, la capital de la isla y su asentamiento más antiguo.",
-        "Se describe como el primer servicio de transporte público de Bonaire.",
-        "El horario incluye recorridos entre semana, comenzando por los lunes.",
-        "La fecha de inicio, las tarifas y el operador no figuraban en la parte abierta de la nota."
-      ],
-      "body": [
-        "El diario local Extra informa que Bonaire tendrá pronto su primer servicio de transporte público: una línea de autobús entre Kralendijk, conocida localmente como Playa, y Rincon, en el norte de la isla.",
-        "Para la ruta se elaboró un horario. La parte visible de la nota indica que incluye recorridos los lunes, pero el resto del artículo está tras un muro de pago.",
-        "No se conocían detalles como la fecha exacta de lanzamiento, los precios de los boletos, el operador ni el financiamiento. Los residentes sin automóvil, sobre todo en Rincon, serían los más beneficiados, ya que hasta ahora la isla no contaba con una red regular de autobuses. Nuevos anuncios deberían aclarar cómo funcionará el servicio."
+        "Daisy Coffie hizo un llamado al Colegio Ejecutivo de Bonaire para que sea totalmente transparente. El pedido sigue a la decisión de Eric van der Burg, secretario de Estado neerlandés, de retener por completo su aprobación del presupuesto de Bonaire.",
+        "La aprobación de La Haya es importante para las finanzas públicas de la isla. Sin ella, los planes de gasto del gobierno insular quedan en duda, lo que afecta a los residentes y a las organizaciones locales que dependen de fondos públicos.",
+        "El texto disponible es solo un breve extracto, por lo que no detalla los fundamentos del rechazo ni la respuesta del Colegio Ejecutivo. Se esperan más detalles a medida que avance el asunto."
       ]
     }
   },
@@ -13693,6 +13758,62 @@
     }
   },
   {
+    "id": "96527b27d7c8",
+    "slug": "curacao-to-adjust-income-tax-tables-for-2027-to-ease-the-burden-on-wage-earners-96527b",
+    "island": "curacao",
+    "topic": "economy",
+    "published_at": "2026-12-12T08:00:00.000Z",
+    "source_id": "extra",
+    "source_name": "Extra",
+    "source_url": "https://extra.cw/for-di-yanuari-2027-menos-impuesto-riba-salario-i-entrada",
+    "also_covered": [],
+    "en": {
+      "title": "Curaçao to adjust income tax tables for 2027 to ease the burden on wage earners",
+      "standfirst": "Curaçao's government plans to adjust its income tax tables for 2027, so that employees and other taxpayers pay less tax on wages and income from January 2027. The stated aim is to protect purchasing power and limit the fiscal burden on taxpayers.",
+      "keypoints": [
+        "Income tax tables will be adjusted for 2027.",
+        "Wage and income tax is expected to fall from January 2027.",
+        "The government says the aim is to maintain purchasing power.",
+        "The measure is meant to limit the tax burden on individual taxpayers."
+      ],
+      "body": [
+        "The Curaçao government has announced that it will change the income tax tables for 2027. According to the report, the change will lower the tax that employees and other earners pay on wages and income from January 2027.",
+        "The government presents the step as a way to preserve household purchasing power and keep the fiscal burden on taxpayers in check. The source gives no figures on bracket thresholds, rates or the cost to public finances.",
+        "The measure matters for wage earners across the island and for employers, who run payroll under the tables. It also comes as the government finalises its 2027 budget. Details of the new tables and their budget impact will show how much relief households actually receive."
+      ]
+    },
+    "nl": {
+      "title": "Curaçao past inkomstenbelastingtabellen voor 2027 aan om loontrekkers te ontlasten",
+      "standfirst": "De regering van Curaçao wil de belastingtabellen voor 2027 aanpassen, zodat werknemers en andere belastingplichtigen vanaf januari 2027 minder belasting over loon en inkomen betalen. Het doel is de koopkracht op peil te houden en de fiscale druk te beperken.",
+      "keypoints": [
+        "De tabellen voor de inkomstenbelasting worden voor 2027 aangepast.",
+        "Loon- en inkomstenbelasting dalen naar verwachting vanaf januari 2027.",
+        "De regering wil hiermee de koopkracht behouden.",
+        "De maatregel moet de belastingdruk voor individuele belastingplichtigen beperken."
+      ],
+      "body": [
+        "De regering van Curaçao heeft aangekondigd de tabellen voor de inkomstenbelasting voor 2027 te wijzigen. Volgens het bericht gaan werknemers en andere verdieners vanaf januari 2027 minder belasting betalen over loon en inkomen.",
+        "De regering presenteert de stap als een manier om de koopkracht van huishoudens te beschermen en de fiscale druk op belastingplichtigen te beperken. De bron noemt geen cijfers over schijfgrenzen, tarieven of de kosten voor de overheidsfinanciën.",
+        "De maatregel is van belang voor loontrekkers op het eiland en voor werkgevers, die hun loonadministratie op de tabellen baseren. Hij komt op het moment dat de regering de begroting voor 2027 afrondt. De uitwerking van de nieuwe tabellen en het effect op de begroting laten zien hoeveel verlichting huishoudens echt krijgen."
+      ]
+    },
+    "es": {
+      "title": "Curazao ajustará las tablas del impuesto sobre la renta para 2027 y aliviar a los asalariados",
+      "standfirst": "El gobierno de Curazao prevé ajustar las tablas del impuesto sobre la renta para 2027, de modo que trabajadores y otros contribuyentes paguen menos impuesto sobre salarios e ingresos desde enero de 2027. El objetivo declarado es mantener el poder adquisitivo y limitar la carga fiscal.",
+      "keypoints": [
+        "Las tablas del impuesto sobre la renta se ajustarán para 2027.",
+        "Se espera que el impuesto sobre salarios e ingresos baje desde enero de 2027.",
+        "El gobierno afirma que busca mantener el poder adquisitivo.",
+        "La medida pretende limitar la carga fiscal de los contribuyentes."
+      ],
+      "body": [
+        "El gobierno de Curazao anunció que modificará las tablas del impuesto sobre la renta para 2027. Según la nota, los trabajadores y otros perceptores de ingresos pagarán menos impuesto sobre salarios e ingresos a partir de enero de 2027.",
+        "El gobierno presenta la medida como una forma de proteger el poder adquisitivo de los hogares y contener la presión fiscal sobre los contribuyentes. La fuente no ofrece cifras sobre tramos, tasas ni el costo para las finanzas públicas.",
+        "La medida importa a los asalariados de la isla y a los empleadores, que calculan la nómina con base en las tablas. Llega mientras el gobierno cierra el presupuesto de 2027. El detalle de las nuevas tablas y su efecto presupuestario mostrará cuánto alivio recibirán realmente los hogares."
+      ]
+    }
+  },
+  {
     "id": "cc4a81ed8d42",
     "slug": "netherlands-rejects-curacao-s-request-to-extend-the-landspakket-cc4a81",
     "island": "curacao",
@@ -13751,62 +13872,6 @@
         "El gobierno neerlandés rechazó una propuesta de Curazao para prorrogar el Landspakket. Según Extra, Eric van der Burg, secretario de Estado responsable de Relaciones del Reino, no aceptó la solicitud del gobierno curazoleño del primer ministro Gilmar Pisas.",
         "El Landspakket es el conjunto de acuerdos de reforma que vincula el apoyo neerlandés a Curazao con cambios en las finanzas públicas y la gobernanza. Negarse a prorrogarlo es relevante porque define por cuánto tiempo y bajo qué condiciones continúan los compromisos de reforma con La Haya.",
         "Solo el inicio de la noticia es público. Aún no se conocen las razones del rechazo, una posible alternativa de Países Bajos ni el efecto sobre el presupuesto o el calendario de reformas de la isla. Es probable que ambos gobiernos den más declaraciones."
-      ]
-    }
-  },
-  {
-    "id": "96527b27d7c8",
-    "slug": "curacao-to-adjust-income-tax-tables-for-2027-to-ease-the-burden-on-wage-earners-96527b",
-    "island": "curacao",
-    "topic": "economy",
-    "published_at": "2026-12-12T08:00:00.000Z",
-    "source_id": "extra",
-    "source_name": "Extra",
-    "source_url": "https://extra.cw/for-di-yanuari-2027-menos-impuesto-riba-salario-i-entrada",
-    "also_covered": [],
-    "en": {
-      "title": "Curaçao to adjust income tax tables for 2027 to ease the burden on wage earners",
-      "standfirst": "Curaçao's government plans to adjust its income tax tables for 2027, so that employees and other taxpayers pay less tax on wages and income from January 2027. The stated aim is to protect purchasing power and limit the fiscal burden on taxpayers.",
-      "keypoints": [
-        "Income tax tables will be adjusted for 2027.",
-        "Wage and income tax is expected to fall from January 2027.",
-        "The government says the aim is to maintain purchasing power.",
-        "The measure is meant to limit the tax burden on individual taxpayers."
-      ],
-      "body": [
-        "The Curaçao government has announced that it will change the income tax tables for 2027. According to the report, the change will lower the tax that employees and other earners pay on wages and income from January 2027.",
-        "The government presents the step as a way to preserve household purchasing power and keep the fiscal burden on taxpayers in check. The source gives no figures on bracket thresholds, rates or the cost to public finances.",
-        "The measure matters for wage earners across the island and for employers, who run payroll under the tables. It also comes as the government finalises its 2027 budget. Details of the new tables and their budget impact will show how much relief households actually receive."
-      ]
-    },
-    "nl": {
-      "title": "Curaçao past inkomstenbelastingtabellen voor 2027 aan om loontrekkers te ontlasten",
-      "standfirst": "De regering van Curaçao wil de belastingtabellen voor 2027 aanpassen, zodat werknemers en andere belastingplichtigen vanaf januari 2027 minder belasting over loon en inkomen betalen. Het doel is de koopkracht op peil te houden en de fiscale druk te beperken.",
-      "keypoints": [
-        "De tabellen voor de inkomstenbelasting worden voor 2027 aangepast.",
-        "Loon- en inkomstenbelasting dalen naar verwachting vanaf januari 2027.",
-        "De regering wil hiermee de koopkracht behouden.",
-        "De maatregel moet de belastingdruk voor individuele belastingplichtigen beperken."
-      ],
-      "body": [
-        "De regering van Curaçao heeft aangekondigd de tabellen voor de inkomstenbelasting voor 2027 te wijzigen. Volgens het bericht gaan werknemers en andere verdieners vanaf januari 2027 minder belasting betalen over loon en inkomen.",
-        "De regering presenteert de stap als een manier om de koopkracht van huishoudens te beschermen en de fiscale druk op belastingplichtigen te beperken. De bron noemt geen cijfers over schijfgrenzen, tarieven of de kosten voor de overheidsfinanciën.",
-        "De maatregel is van belang voor loontrekkers op het eiland en voor werkgevers, die hun loonadministratie op de tabellen baseren. Hij komt op het moment dat de regering de begroting voor 2027 afrondt. De uitwerking van de nieuwe tabellen en het effect op de begroting laten zien hoeveel verlichting huishoudens echt krijgen."
-      ]
-    },
-    "es": {
-      "title": "Curazao ajustará las tablas del impuesto sobre la renta para 2027 y aliviar a los asalariados",
-      "standfirst": "El gobierno de Curazao prevé ajustar las tablas del impuesto sobre la renta para 2027, de modo que trabajadores y otros contribuyentes paguen menos impuesto sobre salarios e ingresos desde enero de 2027. El objetivo declarado es mantener el poder adquisitivo y limitar la carga fiscal.",
-      "keypoints": [
-        "Las tablas del impuesto sobre la renta se ajustarán para 2027.",
-        "Se espera que el impuesto sobre salarios e ingresos baje desde enero de 2027.",
-        "El gobierno afirma que busca mantener el poder adquisitivo.",
-        "La medida pretende limitar la carga fiscal de los contribuyentes."
-      ],
-      "body": [
-        "El gobierno de Curazao anunció que modificará las tablas del impuesto sobre la renta para 2027. Según la nota, los trabajadores y otros perceptores de ingresos pagarán menos impuesto sobre salarios e ingresos a partir de enero de 2027.",
-        "El gobierno presenta la medida como una forma de proteger el poder adquisitivo de los hogares y contener la presión fiscal sobre los contribuyentes. La fuente no ofrece cifras sobre tramos, tasas ni el costo para las finanzas públicas.",
-        "La medida importa a los asalariados de la isla y a los empleadores, que calculan la nómina con base en las tablas. Llega mientras el gobierno cierra el presupuesto de 2027. El detalle de las nuevas tablas y su efecto presupuestario mostrará cuánto alivio recibirán realmente los hogares."
       ]
     }
   },
@@ -16361,62 +16426,6 @@
     }
   },
   {
-    "id": "0bf403b113d7",
-    "slug": "netherlands-can-tax-disability-pensions-of-curacao-residents-report-says-0bf403",
-    "island": "curacao",
-    "topic": "economy",
-    "published_at": "2026-12-10T08:00:00.000Z",
-    "source_id": "extra",
-    "source_name": "Extra",
-    "source_url": "https://extra.cw/hulanda-por-kobra-impuesto-riba-penshun-di-inbalides-di-habitante-biba-na-korsou",
-    "also_covered": [],
-    "en": {
-      "title": "Netherlands can tax disability pensions of Curaçao residents, report says",
-      "standfirst": "Dutch authorities may levy tax on disability pensions paid to people who live in Curaçao, according to a report in Extra. The case involves a resident who received tax assessments for both 2020 and 2021.",
-      "keypoints": [
-        "Extra reports that the Netherlands can collect tax on disability pensions of Curaçao residents.",
-        "A Curaçao resident was assessed for tax on a disability pension for 2020 and again for 2021.",
-        "The issue affects pensioners on the island who receive benefits from the Netherlands.",
-        "The full reasoning and any ruling were not available in the accessible part of the article."
-      ],
-      "body": [
-        "Extra reports that the Netherlands is entitled to collect tax on disability pensions paid to people living in Curaçao. The report centres on a resident who received a tax assessment for the 2020 tax year and a separate one for 2021, both relating to a disability pension.",
-        "The finding matters for Curaçao households that depend on Dutch-paid benefits, since an unexpected assessment can reduce income that many rely on for daily living costs. It also touches on how tax rights are divided between the Netherlands and Curaçao within the Kingdom.",
-        "The accessible part of the article does not give the legal basis, the amounts or whether the decision can be appealed. Those details should be checked before drawing wider conclusions for other pensioners."
-      ]
-    },
-    "nl": {
-      "title": "Nederland mag belasting heffen over arbeidsongeschiktheidspensioen van inwoners van Curaçao",
-      "standfirst": "Nederland kan belasting heffen over arbeidsongeschiktheidspensioenen van mensen die op Curaçao wonen, meldt Extra. Het gaat om een inwoner die aanslagen kreeg voor zowel 2020 als 2021.",
-      "keypoints": [
-        "Extra meldt dat Nederland belasting kan innen over arbeidsongeschiktheidspensioenen van inwoners van Curaçao.",
-        "Een inwoner van Curaçao kreeg voor 2020 en opnieuw voor 2021 een aanslag over een arbeidsongeschiktheidspensioen.",
-        "De kwestie raakt gepensioneerden op het eiland die uitkeringen uit Nederland ontvangen.",
-        "De juridische onderbouwing en eventuele uitspraak waren in het toegankelijke deel van het artikel niet te vinden."
-      ],
-      "body": [
-        "Volgens Extra mag Nederland belasting heffen over arbeidsongeschiktheidspensioenen die worden uitgekeerd aan mensen die op Curaçao wonen. Het bericht gaat over een inwoner die een aanslag kreeg voor het belastingjaar 2020 en een aparte aanslag voor 2021, beide over een arbeidsongeschiktheidspensioen.",
-        "Dat is van belang voor Curaçaose huishoudens die afhankelijk zijn van uitkeringen uit Nederland. Een onverwachte aanslag kan het inkomen verlagen waarop veel mensen voor hun dagelijkse kosten rekenen. Ook raakt het de verdeling van heffingsrechten tussen Nederland en Curaçao binnen het Koninkrijk.",
-        "Het toegankelijke deel van het artikel noemt geen wettelijke grondslag, geen bedragen en niet of bezwaar of beroep mogelijk is. Die punten moeten worden nagegaan voordat conclusies voor andere pensioengerechtigden worden getrokken."
-      ]
-    },
-    "es": {
-      "title": "Países Bajos puede gravar las pensiones de invalidez de residentes de Curazao, según reporte",
-      "standfirst": "Las autoridades neerlandesas pueden cobrar impuestos sobre las pensiones de invalidez de personas que viven en Curazao, según Extra. El caso trata de un residente que recibió liquidaciones por 2020 y 2021.",
-      "keypoints": [
-        "Extra informa que Países Bajos puede cobrar impuestos sobre pensiones de invalidez de residentes de Curazao.",
-        "Un residente de Curazao recibió una liquidación de impuestos por una pensión de invalidez para 2020 y otra para 2021.",
-        "El tema afecta a pensionados de la isla que reciben beneficios desde Países Bajos.",
-        "El fundamento legal y cualquier fallo no estaban disponibles en la parte accesible del artículo."
-      ],
-      "body": [
-        "Según Extra, Países Bajos tiene derecho a cobrar impuestos sobre las pensiones de invalidez pagadas a personas que viven en Curazao. El reporte se centra en un residente que recibió una liquidación para el año fiscal 2020 y otra distinta para 2021, ambas sobre una pensión de invalidez.",
-        "Esto importa para los hogares de Curazao que dependen de beneficios pagados desde Países Bajos, ya que una liquidación inesperada puede reducir un ingreso con el que muchos cuentan para los gastos diarios. También toca la forma en que se reparten las competencias tributarias entre Países Bajos y Curazao dentro del Reino.",
-        "La parte accesible del artículo no indica la base legal, los montos ni si es posible apelar. Conviene verificar esos puntos antes de sacar conclusiones para otros pensionados."
-      ]
-    }
-  },
-  {
     "id": "9bfce6e1e6c2",
     "slug": "curacao-parliament-wants-permanent-xcg-150-000-a-year-for-da-costa-gomez-chair-9bfce6",
     "island": "curacao",
@@ -16469,6 +16478,62 @@
         "El Parlamento de Curazao ha pedido al Gobierno que asigne de forma estructural XCG 150.000 al año a la cátedra Doctor Da Costa Gomez. Según el diario Extra, el deseo fue expresado por los legisladores.",
         "Un aporte estructural significa que la suma se incluiría cada año en el presupuesto, en lugar de decidirse caso por caso. Eso daría a la cátedra un financiamiento previsible.",
         "El texto disponible no indica cómo ha respondido el Gobierno, con cargo a qué presupuesto se pagaría ni cuándo se tomaría una decisión. Esos puntos siguen abiertos."
+      ]
+    }
+  },
+  {
+    "id": "0bf403b113d7",
+    "slug": "netherlands-can-tax-disability-pensions-of-curacao-residents-report-says-0bf403",
+    "island": "curacao",
+    "topic": "economy",
+    "published_at": "2026-12-10T08:00:00.000Z",
+    "source_id": "extra",
+    "source_name": "Extra",
+    "source_url": "https://extra.cw/hulanda-por-kobra-impuesto-riba-penshun-di-inbalides-di-habitante-biba-na-korsou",
+    "also_covered": [],
+    "en": {
+      "title": "Netherlands can tax disability pensions of Curaçao residents, report says",
+      "standfirst": "Dutch authorities may levy tax on disability pensions paid to people who live in Curaçao, according to a report in Extra. The case involves a resident who received tax assessments for both 2020 and 2021.",
+      "keypoints": [
+        "Extra reports that the Netherlands can collect tax on disability pensions of Curaçao residents.",
+        "A Curaçao resident was assessed for tax on a disability pension for 2020 and again for 2021.",
+        "The issue affects pensioners on the island who receive benefits from the Netherlands.",
+        "The full reasoning and any ruling were not available in the accessible part of the article."
+      ],
+      "body": [
+        "Extra reports that the Netherlands is entitled to collect tax on disability pensions paid to people living in Curaçao. The report centres on a resident who received a tax assessment for the 2020 tax year and a separate one for 2021, both relating to a disability pension.",
+        "The finding matters for Curaçao households that depend on Dutch-paid benefits, since an unexpected assessment can reduce income that many rely on for daily living costs. It also touches on how tax rights are divided between the Netherlands and Curaçao within the Kingdom.",
+        "The accessible part of the article does not give the legal basis, the amounts or whether the decision can be appealed. Those details should be checked before drawing wider conclusions for other pensioners."
+      ]
+    },
+    "nl": {
+      "title": "Nederland mag belasting heffen over arbeidsongeschiktheidspensioen van inwoners van Curaçao",
+      "standfirst": "Nederland kan belasting heffen over arbeidsongeschiktheidspensioenen van mensen die op Curaçao wonen, meldt Extra. Het gaat om een inwoner die aanslagen kreeg voor zowel 2020 als 2021.",
+      "keypoints": [
+        "Extra meldt dat Nederland belasting kan innen over arbeidsongeschiktheidspensioenen van inwoners van Curaçao.",
+        "Een inwoner van Curaçao kreeg voor 2020 en opnieuw voor 2021 een aanslag over een arbeidsongeschiktheidspensioen.",
+        "De kwestie raakt gepensioneerden op het eiland die uitkeringen uit Nederland ontvangen.",
+        "De juridische onderbouwing en eventuele uitspraak waren in het toegankelijke deel van het artikel niet te vinden."
+      ],
+      "body": [
+        "Volgens Extra mag Nederland belasting heffen over arbeidsongeschiktheidspensioenen die worden uitgekeerd aan mensen die op Curaçao wonen. Het bericht gaat over een inwoner die een aanslag kreeg voor het belastingjaar 2020 en een aparte aanslag voor 2021, beide over een arbeidsongeschiktheidspensioen.",
+        "Dat is van belang voor Curaçaose huishoudens die afhankelijk zijn van uitkeringen uit Nederland. Een onverwachte aanslag kan het inkomen verlagen waarop veel mensen voor hun dagelijkse kosten rekenen. Ook raakt het de verdeling van heffingsrechten tussen Nederland en Curaçao binnen het Koninkrijk.",
+        "Het toegankelijke deel van het artikel noemt geen wettelijke grondslag, geen bedragen en niet of bezwaar of beroep mogelijk is. Die punten moeten worden nagegaan voordat conclusies voor andere pensioengerechtigden worden getrokken."
+      ]
+    },
+    "es": {
+      "title": "Países Bajos puede gravar las pensiones de invalidez de residentes de Curazao, según reporte",
+      "standfirst": "Las autoridades neerlandesas pueden cobrar impuestos sobre las pensiones de invalidez de personas que viven en Curazao, según Extra. El caso trata de un residente que recibió liquidaciones por 2020 y 2021.",
+      "keypoints": [
+        "Extra informa que Países Bajos puede cobrar impuestos sobre pensiones de invalidez de residentes de Curazao.",
+        "Un residente de Curazao recibió una liquidación de impuestos por una pensión de invalidez para 2020 y otra para 2021.",
+        "El tema afecta a pensionados de la isla que reciben beneficios desde Países Bajos.",
+        "El fundamento legal y cualquier fallo no estaban disponibles en la parte accesible del artículo."
+      ],
+      "body": [
+        "Según Extra, Países Bajos tiene derecho a cobrar impuestos sobre las pensiones de invalidez pagadas a personas que viven en Curazao. El reporte se centra en un residente que recibió una liquidación para el año fiscal 2020 y otra distinta para 2021, ambas sobre una pensión de invalidez.",
+        "Esto importa para los hogares de Curazao que dependen de beneficios pagados desde Países Bajos, ya que una liquidación inesperada puede reducir un ingreso con el que muchos cuentan para los gastos diarios. También toca la forma en que se reparten las competencias tributarias entre Países Bajos y Curazao dentro del Reino.",
+        "La parte accesible del artículo no indica la base legal, los montos ni si es posible apelar. Conviene verificar esos puntos antes de sacar conclusiones para otros pensionados."
       ]
     }
   },
@@ -20496,118 +20561,58 @@
     }
   },
   {
-    "id": "da357ac01b47",
-    "slug": "curacao-parliament-wants-tourist-entry-tax-in-force-in-first-quarter-of-2027-da357a",
-    "island": "curacao",
-    "topic": "economy",
+    "id": "b59afad62aee",
+    "slug": "vapvap-eats-launches-commission-free-taxi-booking-app-in-aruba-b59afa",
+    "island": "aruba",
+    "topic": "business",
     "published_at": "2026-12-08T08:00:00.000Z",
     "source_id": "extra",
     "source_name": "Extra",
-    "source_url": "https://extra.cw/parlamentu-ke-pa-implementa-tourist-entry-tax-durante-prome-trimestral-di-2027",
-    "also_covered": [
-      "https://www.curacao.nu/nieuws/economie/99566/curacao-verlaagt-verwachte-opbrengst-toeristenbelasting-met-34-miljoen-gulden",
-      "https://extra.cw/casha-kontra-entree-fee-di-65-doler",
-      "https://extra.cw/chata-desepshona-pa-kambio-akuerdonan-impuesto-turistiko"
-    ],
-    "en": {
-      "title": "Curaçao Parliament wants tourist entry tax in force in first quarter of 2027",
-      "standfirst": "Curaçao's Parliament is pressing the government to introduce a Tourist Entry Tax in the first quarter of 2027. That would require the draft law to be submitted to Parliament as soon as possible.",
-      "keypoints": [
-        "Parliament wants the Tourist Entry Tax implemented in Q1 2027.",
-        "The government must first present the bill to Parliament as soon as possible.",
-        "The tax has not yet been put to Parliament as legislation.",
-        "The paywalled report gives no rate, revenue estimate or legal details."
-      ],
-      "body": [
-        "Members of Curaçao's Parliament have said they want a Tourist Entry Tax to take effect during the first quarter of 2027. The timetable depends on the government, which has to bring the enabling legislation to Parliament without delay.",
-        "The call adds a deadline to a measure that has so far been discussed mainly in budget debates. The excerpt of the report that is publicly available does not say how high the levy would be, how it would be collected, or how much revenue it is expected to raise.",
-        "For the tourism sector, the proposal signals that a new visitor charge could arrive early in 2027 if the bill is submitted and passed in time. For public finances, the timing matters because the levy would have to be legislated before it could contribute to government revenue."
-      ]
-    },
-    "nl": {
-      "title": "Curaçaos Parlement wil toeristenheffing bij binnenkomst in eerste kwartaal 2027",
-      "standfirst": "Het Curaçaose Parlement dringt erop aan dat de Tourist Entry Tax in het eerste kwartaal van 2027 wordt ingevoerd. Daarvoor moet het wetsontwerp zo snel mogelijk bij het Parlement worden ingediend.",
-      "keypoints": [
-        "Het Parlement wil de Tourist Entry Tax in het eerste kwartaal van 2027 invoeren.",
-        "De regering moet eerst zo snel mogelijk het wetsontwerp indienen.",
-        "De belasting ligt nog niet als wetsvoorstel bij het Parlement.",
-        "Het artikel achter de betaalmuur noemt geen tarief, opbrengstraming of juridische details."
-      ],
-      "body": [
-        "Parlementsleden op Curaçao willen dat een Tourist Entry Tax in het eerste kwartaal van 2027 ingaat. Het tijdschema hangt af van de regering, die de benodigde wetgeving zonder uitstel aan het Parlement moet voorleggen.",
-        "De oproep verbindt een deadline aan een maatregel die tot nu toe vooral in begrotingsdebatten ter sprake kwam. In het openbare deel van het bericht staat niet hoe hoog de heffing wordt, hoe zij wordt geïnd of hoeveel zij naar verwachting oplevert.",
-        "Voor de toerismesector betekent het voorstel dat begin 2027 een nieuwe heffing voor bezoekers kan ingaan, mits het wetsontwerp op tijd wordt ingediend en aangenomen. Voor de overheidsfinanciën is de timing van belang, omdat de heffing eerst wettelijk moet worden vastgelegd voordat zij kan bijdragen aan de inkomsten."
-      ]
-    },
-    "es": {
-      "title": "El Parlamento de Curazao quiere el impuesto de entrada para turistas en el primer trimestre de 2027",
-      "standfirst": "El Parlamento de Curazao insta al gobierno a introducir un impuesto de entrada para turistas (Tourist Entry Tax) en el primer trimestre de 2027. Para ello, el proyecto de ley debe presentarse cuanto antes.",
-      "keypoints": [
-        "El Parlamento quiere implementar la Tourist Entry Tax en el primer trimestre de 2027.",
-        "El gobierno debe presentar primero el proyecto de ley lo antes posible.",
-        "El impuesto aún no se ha presentado al Parlamento como proyecto de ley.",
-        "La nota, tras un muro de pago, no indica tarifa, ingresos previstos ni detalles legales."
-      ],
-      "body": [
-        "Parlamentarios de Curazao han dicho que quieren que un impuesto de entrada para turistas entre en vigor durante el primer trimestre de 2027. El calendario depende del gobierno, que debe llevar al Parlamento sin demora la legislación necesaria.",
-        "El llamado fija un plazo para una medida que hasta ahora se había discutido sobre todo en los debates presupuestarios. La parte pública de la nota no indica el monto del gravamen, cómo se cobraría ni cuántos ingresos se espera que genere.",
-        "Para el sector turístico, la propuesta señala que un nuevo cargo a los visitantes podría llegar a comienzos de 2027 si el proyecto se presenta y se aprueba a tiempo. Para las finanzas públicas, el momento importa porque el gravamen debe ser aprobado por ley antes de poder aportar ingresos al gobierno."
-      ]
-    }
-  },
-  {
-    "id": "99a2eee0bdf7",
-    "slug": "curacao-politician-says-local-firms-such-as-curoil-could-run-the-bullenbaai-term-99a2ee",
-    "island": "curacao",
-    "topic": "politics",
-    "published_at": "2026-12-08T08:00:00.000Z",
-    "source_id": "extra",
-    "source_name": "Extra",
-    "source_url": "https://extra.cw/tin-sufisiente-hendekompania-lokal-eo-curoil-pa-maneha-bullenbaai",
+    "source_url": "https://extra.cw/vapvap-eats-ta-presenta-app-pa-taxi-sin-comision",
     "also_covered": [],
     "en": {
-      "title": "Curaçao politician says local firms such as Curoil could run the Bullenbaai terminal",
-      "standfirst": "Giselle McWilliam argues Curaçao has enough local people and companies, Curoil among them, to manage the Bullenbaai oil terminal. She also criticises how COT facilities are being leased out.",
+      "title": "VapVap Eats launches commission-free taxi booking app in Aruba",
+      "standfirst": "Local company VapVap Eats has introduced an Aruba-built app that lets residents and tourists book taxis. The service is presented as charging no commission.",
       "keypoints": [
-        "McWilliam says local firms, including Curoil, are capable of managing Bullenbaai.",
-        "She accuses a Venezuelan party of leasing COT facilities at a low price.",
-        "The company currently running activities at the terminal is the target of her criticism.",
-        "Only a teaser of the article is publicly available, so her claims are unverified."
+        "The app was developed in Aruba and is open to both residents and visitors.",
+        "It is pitched as a taxi-booking tool with no commission.",
+        "Company founder Gino Monsanto presented the launch.",
+        "It arrives as Aruba debates ride-hailing and public transport permits."
       ],
       "body": [
-        "Giselle McWilliam, speaking on the future of the Bullenbaai terminal in Willemstad, says Curaçao does not need to look abroad for operators. In her view there are enough local professionals and companies, Curoil among them, to run the site.",
-        "She also took aim at the current arrangement around the COT facilities. She says a Venezuelan party is renting them at a low price. These are her statements as reported in the article's introduction and have not been confirmed by the company or the authorities.",
-        "The full article is behind a paywall, so details on the lease terms, the parties involved and any official response are not available. The debate touches on who controls strategic energy infrastructure on the island and on whether local businesses should get a larger role."
+        "VapVap Eats, an Aruba-based company, has presented a mobile app that allows residents and tourists to reserve taxis. According to founder Gino Monsanto, the app was developed on the island. The announcement describes it as a commission-free platform.",
+        "The report is only partly available, so details such as pricing, the number of participating drivers, the start date and the licensing arrangements are not yet known.",
+        "The launch comes while the government has said that international ride-hailing apps such as Uber hold no permit to offer public transport. A locally developed booking app that works with existing taxi operators could become part of that discussion, particularly for visitors who want an easy way to book a ride."
       ]
     },
     "nl": {
-      "title": "Curaçaose politica: lokale bedrijven zoals Curoil kunnen Bullenbaai beheren",
-      "standfirst": "Giselle McWilliam stelt dat Curaçao genoeg lokale mensen en bedrijven heeft, waaronder Curoil, om de olieterminal Bullenbaai te beheren. Ze bekritiseert ook de verhuur van COT-faciliteiten.",
+      "title": "VapVap Eats lanceert taxi-app zonder commissie op Aruba",
+      "standfirst": "Het lokale bedrijf VapVap Eats heeft een op Aruba ontwikkelde app gepresenteerd waarmee inwoners en toeristen een taxi kunnen boeken. De dienst wordt gepresenteerd als commissievrij.",
       "keypoints": [
-        "McWilliam zegt dat lokale bedrijven, onder wie Curoil, Bullenbaai aankunnen.",
-        "Ze beschuldigt een Venezolaanse partij ervan COT-faciliteiten goedkoop te huren.",
-        "Haar kritiek richt zich op het bedrijf dat nu de activiteiten op de terminal beheert.",
-        "Alleen een inleiding van het artikel is openbaar, dus haar beweringen zijn niet geverifieerd."
+        "De app is op Aruba ontwikkeld en bedoeld voor inwoners én bezoekers.",
+        "De app wordt gepresenteerd als taxiboekingsplatform zonder commissie.",
+        "Oprichter Gino Monsanto presenteerde de lancering.",
+        "De lancering volgt op het Arubaanse debat over ride-hailing en vergunningen voor openbaar vervoer."
       ],
       "body": [
-        "Giselle McWilliam stelt in Willemstad dat Curaçao voor het beheer van de terminal Bullenbaai niet naar het buitenland hoeft te kijken. Volgens haar zijn er genoeg lokale professionals en bedrijven, waaronder Curoil, om de locatie te runnen.",
-        "Ook richt ze haar pijlen op de huidige constructie rond de COT-faciliteiten. Volgens haar huurt een Venezolaanse partij die tegen een lage prijs. Dit zijn haar uitspraken zoals weergegeven in de inleiding van het artikel. Het bedrijf en de autoriteiten hebben ze niet bevestigd.",
-        "Het volledige artikel zit achter een betaalmuur. Details over de huurvoorwaarden, de betrokken partijen en een officiële reactie zijn daarom niet beschikbaar. De discussie raakt aan de vraag wie strategische energie-infrastructuur op het eiland beheert en of lokale bedrijven een grotere rol moeten krijgen."
+        "VapVap Eats, een bedrijf van Aruba, heeft een mobiele app gepresenteerd waarmee inwoners en toeristen taxi's kunnen reserveren. Volgens oprichter Gino Monsanto is de app op het eiland ontwikkeld. In de aankondiging wordt het platform omschreven als commissievrij.",
+        "Het bericht is slechts gedeeltelijk beschikbaar. Details over tarieven, het aantal aangesloten chauffeurs, de startdatum en de vergunningsregeling zijn daarom nog niet bekend.",
+        "De lancering komt op een moment dat de overheid heeft gezegd dat internationale ride-hailingapps zoals Uber geen vergunning hebben voor openbaar vervoer. Een lokaal ontwikkelde boekingsapp die samenwerkt met bestaande taxibedrijven kan een rol gaan spelen in die discussie, zeker voor bezoekers die gemakkelijk een rit willen boeken."
       ]
     },
     "es": {
-      "title": "Política curazoleña: empresas locales como Curoil pueden gestionar Bullenbaai",
-      "standfirst": "Giselle McWilliam sostiene que Curazao tiene suficientes personas y empresas locales, entre ellas Curoil, para gestionar la terminal petrolera de Bullenbaai. También critica cómo se arriendan las instalaciones de COT.",
+      "title": "VapVap Eats lanza en Aruba una app de taxis sin comisión",
+      "standfirst": "La empresa local VapVap Eats presentó una app desarrollada en Aruba que permite a residentes y turistas reservar taxis. El servicio se presenta como libre de comisión.",
       "keypoints": [
-        "McWilliam afirma que empresas locales, incluida Curoil, pueden gestionar Bullenbaai.",
-        "Acusa a una parte venezolana de arrendar instalaciones de COT a bajo precio.",
-        "Su crítica apunta a la empresa que hoy administra las actividades en la terminal.",
-        "Solo está disponible un adelanto del artículo, por lo que sus afirmaciones no están verificadas."
+        "La app fue desarrollada en Aruba y está dirigida a residentes y visitantes.",
+        "Se plantea como plataforma de reserva de taxis sin comisión.",
+        "El fundador, Gino Monsanto, presentó el lanzamiento.",
+        "Llega en medio del debate en Aruba sobre el transporte por aplicación y los permisos de transporte público."
       ],
       "body": [
-        "Giselle McWilliam sostiene en Willemstad que Curazao no necesita buscar operadores en el exterior para la terminal de Bullenbaai. A su juicio, hay suficientes profesionales y empresas locales, entre ellas Curoil, para administrar el sitio.",
-        "También critica el arreglo actual en torno a las instalaciones de COT. Según ella, una parte venezolana las alquila a un precio bajo. Son declaraciones suyas, tal como aparecen en la introducción del artículo, y ni la empresa ni las autoridades las han confirmado.",
-        "El artículo completo está tras un muro de pago, así que no hay detalles sobre las condiciones del arriendo, las partes involucradas ni una respuesta oficial. El debate toca la cuestión de quién controla infraestructura energética estratégica en la isla y si las empresas locales deben tener un papel mayor."
+        "VapVap Eats, una empresa con sede en Aruba, presentó una aplicación móvil que permite a residentes y turistas reservar taxis. Según su fundador, Gino Monsanto, la app fue desarrollada en la isla. El anuncio describe la plataforma como libre de comisión.",
+        "El reporte solo está disponible en parte, por lo que aún no se conocen detalles como las tarifas, el número de conductores participantes, la fecha de inicio ni el régimen de licencias.",
+        "El lanzamiento coincide con la postura del gobierno de que aplicaciones internacionales como Uber no tienen permiso para ofrecer transporte público. Una app local que trabaje con los operadores de taxi existentes podría entrar en esa discusión, sobre todo para visitantes que buscan una forma sencilla de reservar un viaje."
       ]
     }
   },
@@ -20673,58 +20678,118 @@
     }
   },
   {
-    "id": "b59afad62aee",
-    "slug": "vapvap-eats-launches-commission-free-taxi-booking-app-in-aruba-b59afa",
-    "island": "aruba",
-    "topic": "business",
+    "id": "99a2eee0bdf7",
+    "slug": "curacao-politician-says-local-firms-such-as-curoil-could-run-the-bullenbaai-term-99a2ee",
+    "island": "curacao",
+    "topic": "politics",
     "published_at": "2026-12-08T08:00:00.000Z",
     "source_id": "extra",
     "source_name": "Extra",
-    "source_url": "https://extra.cw/vapvap-eats-ta-presenta-app-pa-taxi-sin-comision",
+    "source_url": "https://extra.cw/tin-sufisiente-hendekompania-lokal-eo-curoil-pa-maneha-bullenbaai",
     "also_covered": [],
     "en": {
-      "title": "VapVap Eats launches commission-free taxi booking app in Aruba",
-      "standfirst": "Local company VapVap Eats has introduced an Aruba-built app that lets residents and tourists book taxis. The service is presented as charging no commission.",
+      "title": "Curaçao politician says local firms such as Curoil could run the Bullenbaai terminal",
+      "standfirst": "Giselle McWilliam argues Curaçao has enough local people and companies, Curoil among them, to manage the Bullenbaai oil terminal. She also criticises how COT facilities are being leased out.",
       "keypoints": [
-        "The app was developed in Aruba and is open to both residents and visitors.",
-        "It is pitched as a taxi-booking tool with no commission.",
-        "Company founder Gino Monsanto presented the launch.",
-        "It arrives as Aruba debates ride-hailing and public transport permits."
+        "McWilliam says local firms, including Curoil, are capable of managing Bullenbaai.",
+        "She accuses a Venezuelan party of leasing COT facilities at a low price.",
+        "The company currently running activities at the terminal is the target of her criticism.",
+        "Only a teaser of the article is publicly available, so her claims are unverified."
       ],
       "body": [
-        "VapVap Eats, an Aruba-based company, has presented a mobile app that allows residents and tourists to reserve taxis. According to founder Gino Monsanto, the app was developed on the island. The announcement describes it as a commission-free platform.",
-        "The report is only partly available, so details such as pricing, the number of participating drivers, the start date and the licensing arrangements are not yet known.",
-        "The launch comes while the government has said that international ride-hailing apps such as Uber hold no permit to offer public transport. A locally developed booking app that works with existing taxi operators could become part of that discussion, particularly for visitors who want an easy way to book a ride."
+        "Giselle McWilliam, speaking on the future of the Bullenbaai terminal in Willemstad, says Curaçao does not need to look abroad for operators. In her view there are enough local professionals and companies, Curoil among them, to run the site.",
+        "She also took aim at the current arrangement around the COT facilities. She says a Venezuelan party is renting them at a low price. These are her statements as reported in the article's introduction and have not been confirmed by the company or the authorities.",
+        "The full article is behind a paywall, so details on the lease terms, the parties involved and any official response are not available. The debate touches on who controls strategic energy infrastructure on the island and on whether local businesses should get a larger role."
       ]
     },
     "nl": {
-      "title": "VapVap Eats lanceert taxi-app zonder commissie op Aruba",
-      "standfirst": "Het lokale bedrijf VapVap Eats heeft een op Aruba ontwikkelde app gepresenteerd waarmee inwoners en toeristen een taxi kunnen boeken. De dienst wordt gepresenteerd als commissievrij.",
+      "title": "Curaçaose politica: lokale bedrijven zoals Curoil kunnen Bullenbaai beheren",
+      "standfirst": "Giselle McWilliam stelt dat Curaçao genoeg lokale mensen en bedrijven heeft, waaronder Curoil, om de olieterminal Bullenbaai te beheren. Ze bekritiseert ook de verhuur van COT-faciliteiten.",
       "keypoints": [
-        "De app is op Aruba ontwikkeld en bedoeld voor inwoners én bezoekers.",
-        "De app wordt gepresenteerd als taxiboekingsplatform zonder commissie.",
-        "Oprichter Gino Monsanto presenteerde de lancering.",
-        "De lancering volgt op het Arubaanse debat over ride-hailing en vergunningen voor openbaar vervoer."
+        "McWilliam zegt dat lokale bedrijven, onder wie Curoil, Bullenbaai aankunnen.",
+        "Ze beschuldigt een Venezolaanse partij ervan COT-faciliteiten goedkoop te huren.",
+        "Haar kritiek richt zich op het bedrijf dat nu de activiteiten op de terminal beheert.",
+        "Alleen een inleiding van het artikel is openbaar, dus haar beweringen zijn niet geverifieerd."
       ],
       "body": [
-        "VapVap Eats, een bedrijf van Aruba, heeft een mobiele app gepresenteerd waarmee inwoners en toeristen taxi's kunnen reserveren. Volgens oprichter Gino Monsanto is de app op het eiland ontwikkeld. In de aankondiging wordt het platform omschreven als commissievrij.",
-        "Het bericht is slechts gedeeltelijk beschikbaar. Details over tarieven, het aantal aangesloten chauffeurs, de startdatum en de vergunningsregeling zijn daarom nog niet bekend.",
-        "De lancering komt op een moment dat de overheid heeft gezegd dat internationale ride-hailingapps zoals Uber geen vergunning hebben voor openbaar vervoer. Een lokaal ontwikkelde boekingsapp die samenwerkt met bestaande taxibedrijven kan een rol gaan spelen in die discussie, zeker voor bezoekers die gemakkelijk een rit willen boeken."
+        "Giselle McWilliam stelt in Willemstad dat Curaçao voor het beheer van de terminal Bullenbaai niet naar het buitenland hoeft te kijken. Volgens haar zijn er genoeg lokale professionals en bedrijven, waaronder Curoil, om de locatie te runnen.",
+        "Ook richt ze haar pijlen op de huidige constructie rond de COT-faciliteiten. Volgens haar huurt een Venezolaanse partij die tegen een lage prijs. Dit zijn haar uitspraken zoals weergegeven in de inleiding van het artikel. Het bedrijf en de autoriteiten hebben ze niet bevestigd.",
+        "Het volledige artikel zit achter een betaalmuur. Details over de huurvoorwaarden, de betrokken partijen en een officiële reactie zijn daarom niet beschikbaar. De discussie raakt aan de vraag wie strategische energie-infrastructuur op het eiland beheert en of lokale bedrijven een grotere rol moeten krijgen."
       ]
     },
     "es": {
-      "title": "VapVap Eats lanza en Aruba una app de taxis sin comisión",
-      "standfirst": "La empresa local VapVap Eats presentó una app desarrollada en Aruba que permite a residentes y turistas reservar taxis. El servicio se presenta como libre de comisión.",
+      "title": "Política curazoleña: empresas locales como Curoil pueden gestionar Bullenbaai",
+      "standfirst": "Giselle McWilliam sostiene que Curazao tiene suficientes personas y empresas locales, entre ellas Curoil, para gestionar la terminal petrolera de Bullenbaai. También critica cómo se arriendan las instalaciones de COT.",
       "keypoints": [
-        "La app fue desarrollada en Aruba y está dirigida a residentes y visitantes.",
-        "Se plantea como plataforma de reserva de taxis sin comisión.",
-        "El fundador, Gino Monsanto, presentó el lanzamiento.",
-        "Llega en medio del debate en Aruba sobre el transporte por aplicación y los permisos de transporte público."
+        "McWilliam afirma que empresas locales, incluida Curoil, pueden gestionar Bullenbaai.",
+        "Acusa a una parte venezolana de arrendar instalaciones de COT a bajo precio.",
+        "Su crítica apunta a la empresa que hoy administra las actividades en la terminal.",
+        "Solo está disponible un adelanto del artículo, por lo que sus afirmaciones no están verificadas."
       ],
       "body": [
-        "VapVap Eats, una empresa con sede en Aruba, presentó una aplicación móvil que permite a residentes y turistas reservar taxis. Según su fundador, Gino Monsanto, la app fue desarrollada en la isla. El anuncio describe la plataforma como libre de comisión.",
-        "El reporte solo está disponible en parte, por lo que aún no se conocen detalles como las tarifas, el número de conductores participantes, la fecha de inicio ni el régimen de licencias.",
-        "El lanzamiento coincide con la postura del gobierno de que aplicaciones internacionales como Uber no tienen permiso para ofrecer transporte público. Una app local que trabaje con los operadores de taxi existentes podría entrar en esa discusión, sobre todo para visitantes que buscan una forma sencilla de reservar un viaje."
+        "Giselle McWilliam sostiene en Willemstad que Curazao no necesita buscar operadores en el exterior para la terminal de Bullenbaai. A su juicio, hay suficientes profesionales y empresas locales, entre ellas Curoil, para administrar el sitio.",
+        "También critica el arreglo actual en torno a las instalaciones de COT. Según ella, una parte venezolana las alquila a un precio bajo. Son declaraciones suyas, tal como aparecen en la introducción del artículo, y ni la empresa ni las autoridades las han confirmado.",
+        "El artículo completo está tras un muro de pago, así que no hay detalles sobre las condiciones del arriendo, las partes involucradas ni una respuesta oficial. El debate toca la cuestión de quién controla infraestructura energética estratégica en la isla y si las empresas locales deben tener un papel mayor."
+      ]
+    }
+  },
+  {
+    "id": "da357ac01b47",
+    "slug": "curacao-parliament-wants-tourist-entry-tax-in-force-in-first-quarter-of-2027-da357a",
+    "island": "curacao",
+    "topic": "economy",
+    "published_at": "2026-12-08T08:00:00.000Z",
+    "source_id": "extra",
+    "source_name": "Extra",
+    "source_url": "https://extra.cw/parlamentu-ke-pa-implementa-tourist-entry-tax-durante-prome-trimestral-di-2027",
+    "also_covered": [
+      "https://www.curacao.nu/nieuws/economie/99566/curacao-verlaagt-verwachte-opbrengst-toeristenbelasting-met-34-miljoen-gulden",
+      "https://extra.cw/casha-kontra-entree-fee-di-65-doler",
+      "https://extra.cw/chata-desepshona-pa-kambio-akuerdonan-impuesto-turistiko"
+    ],
+    "en": {
+      "title": "Curaçao Parliament wants tourist entry tax in force in first quarter of 2027",
+      "standfirst": "Curaçao's Parliament is pressing the government to introduce a Tourist Entry Tax in the first quarter of 2027. That would require the draft law to be submitted to Parliament as soon as possible.",
+      "keypoints": [
+        "Parliament wants the Tourist Entry Tax implemented in Q1 2027.",
+        "The government must first present the bill to Parliament as soon as possible.",
+        "The tax has not yet been put to Parliament as legislation.",
+        "The paywalled report gives no rate, revenue estimate or legal details."
+      ],
+      "body": [
+        "Members of Curaçao's Parliament have said they want a Tourist Entry Tax to take effect during the first quarter of 2027. The timetable depends on the government, which has to bring the enabling legislation to Parliament without delay.",
+        "The call adds a deadline to a measure that has so far been discussed mainly in budget debates. The excerpt of the report that is publicly available does not say how high the levy would be, how it would be collected, or how much revenue it is expected to raise.",
+        "For the tourism sector, the proposal signals that a new visitor charge could arrive early in 2027 if the bill is submitted and passed in time. For public finances, the timing matters because the levy would have to be legislated before it could contribute to government revenue."
+      ]
+    },
+    "nl": {
+      "title": "Curaçaos Parlement wil toeristenheffing bij binnenkomst in eerste kwartaal 2027",
+      "standfirst": "Het Curaçaose Parlement dringt erop aan dat de Tourist Entry Tax in het eerste kwartaal van 2027 wordt ingevoerd. Daarvoor moet het wetsontwerp zo snel mogelijk bij het Parlement worden ingediend.",
+      "keypoints": [
+        "Het Parlement wil de Tourist Entry Tax in het eerste kwartaal van 2027 invoeren.",
+        "De regering moet eerst zo snel mogelijk het wetsontwerp indienen.",
+        "De belasting ligt nog niet als wetsvoorstel bij het Parlement.",
+        "Het artikel achter de betaalmuur noemt geen tarief, opbrengstraming of juridische details."
+      ],
+      "body": [
+        "Parlementsleden op Curaçao willen dat een Tourist Entry Tax in het eerste kwartaal van 2027 ingaat. Het tijdschema hangt af van de regering, die de benodigde wetgeving zonder uitstel aan het Parlement moet voorleggen.",
+        "De oproep verbindt een deadline aan een maatregel die tot nu toe vooral in begrotingsdebatten ter sprake kwam. In het openbare deel van het bericht staat niet hoe hoog de heffing wordt, hoe zij wordt geïnd of hoeveel zij naar verwachting oplevert.",
+        "Voor de toerismesector betekent het voorstel dat begin 2027 een nieuwe heffing voor bezoekers kan ingaan, mits het wetsontwerp op tijd wordt ingediend en aangenomen. Voor de overheidsfinanciën is de timing van belang, omdat de heffing eerst wettelijk moet worden vastgelegd voordat zij kan bijdragen aan de inkomsten."
+      ]
+    },
+    "es": {
+      "title": "El Parlamento de Curazao quiere el impuesto de entrada para turistas en el primer trimestre de 2027",
+      "standfirst": "El Parlamento de Curazao insta al gobierno a introducir un impuesto de entrada para turistas (Tourist Entry Tax) en el primer trimestre de 2027. Para ello, el proyecto de ley debe presentarse cuanto antes.",
+      "keypoints": [
+        "El Parlamento quiere implementar la Tourist Entry Tax en el primer trimestre de 2027.",
+        "El gobierno debe presentar primero el proyecto de ley lo antes posible.",
+        "El impuesto aún no se ha presentado al Parlamento como proyecto de ley.",
+        "La nota, tras un muro de pago, no indica tarifa, ingresos previstos ni detalles legales."
+      ],
+      "body": [
+        "Parlamentarios de Curazao han dicho que quieren que un impuesto de entrada para turistas entre en vigor durante el primer trimestre de 2027. El calendario depende del gobierno, que debe llevar al Parlamento sin demora la legislación necesaria.",
+        "El llamado fija un plazo para una medida que hasta ahora se había discutido sobre todo en los debates presupuestarios. La parte pública de la nota no indica el monto del gravamen, cómo se cobraría ni cuántos ingresos se espera que genere.",
+        "Para el sector turístico, la propuesta señala que un nuevo cargo a los visitantes podría llegar a comienzos de 2027 si el proyecto se presenta y se aprueba a tiempo. Para las finanzas públicas, el momento importa porque el gravamen debe ser aprobado por ley antes de poder aportar ingresos al gobierno."
       ]
     }
   },
@@ -22634,62 +22699,6 @@
     }
   },
   {
-    "id": "95205293a339",
-    "slug": "bonaire-consumer-survey-finds-worry-over-high-water-and-power-tariffs-and-unclea-952052",
-    "island": "bonaire",
-    "topic": "economy",
-    "published_at": "2026-12-07T08:00:00.000Z",
-    "source_id": "extra",
-    "source_name": "Extra",
-    "source_url": "https://extra.cw/preokupashon-relashona-ku-tarifa-haltu-i-kuenta-ku-falta-di-klaridat",
-    "also_covered": [],
-    "en": {
-      "title": "Bonaire consumer survey finds worry over high water and power tariffs and unclear bills",
-      "standfirst": "A consumer survey on water and electricity on Bonaire drew 627 residents. Their main concerns were high tariffs and bills that are hard to understand.",
-      "keypoints": [
-        "627 residents took part in the consumer survey on water and electricity.",
-        "Respondents raised high tariffs as a main concern.",
-        "Residents also said their bills lack clarity.",
-        "The survey was organised by a local foundation that works on consumer issues."
-      ],
-      "body": [
-        "A survey of consumers on Bonaire has recorded public concern about the cost and transparency of water and electricity services. A total of 627 residents gave their views, according to the report from Kralendijk.",
-        "The headline findings are twofold. Residents are worried about tariff levels, and they say the bills they receive are not clear enough for them to understand what they are paying for. The report names a local foundation as the organiser. Its full name is cut off in the available text.",
-        "Utility costs weigh directly on household budgets and on the running costs of businesses on the island. Complaints about unclear billing may add to pressure on the utility providers and on the authorities that oversee tariffs. The available text does not give detailed figures, the providers' response or any planned follow-up. Most of the article is behind a paywall."
-      ]
-    },
-    "nl": {
-      "title": "Enquête op Bonaire toont zorgen over hoge water- en stroomtarieven en onduidelijke rekeningen",
-      "standfirst": "Een consumentenenquête over water en elektriciteit op Bonaire trok 627 deelnemers. Hun belangrijkste zorgen zijn hoge tarieven en rekeningen die onduidelijk zijn.",
-      "keypoints": [
-        "627 inwoners deden mee aan de consumentenenquête over water en elektriciteit.",
-        "Respondenten noemden hoge tarieven als belangrijke zorg.",
-        "Inwoners zeggen ook dat hun rekeningen onduidelijk zijn.",
-        "De enquête is georganiseerd door een lokale stichting die zich met consumentenzaken bezighoudt."
-      ],
-      "body": [
-        "Uit een consumentenenquête op Bonaire blijkt dat inwoners zich zorgen maken over de kosten en de transparantie van water en elektriciteit. In totaal lieten 627 inwoners van zich horen, meldt het bericht uit Kralendijk.",
-        "De uitkomsten zijn tweeledig. Inwoners maken zich zorgen over het niveau van de tarieven. Ook vinden ze de rekeningen die ze ontvangen niet duidelijk genoeg om te begrijpen waarvoor ze betalen. Het bericht noemt een lokale stichting als organisator. De volledige naam is in de beschikbare tekst afgekapt.",
-        "Nutskosten drukken direct op huishoudbudgetten en op de bedrijfskosten van bedrijven op het eiland. Klachten over onduidelijke facturering kunnen de druk op de nutsbedrijven en op de toezichthouders op de tarieven vergroten. De beschikbare tekst bevat geen gedetailleerde cijfers, geen reactie van de leveranciers en geen aangekondigd vervolg. Het grootste deel van het artikel staat achter een betaalmuur."
-      ]
-    },
-    "es": {
-      "title": "Encuesta en Bonaire revela preocupación por tarifas altas de agua y electricidad y facturas poco claras",
-      "standfirst": "Una encuesta a consumidores sobre agua y electricidad en Bonaire reunió a 627 residentes. Sus principales preocupaciones son las tarifas altas y las facturas poco claras.",
-      "keypoints": [
-        "627 residentes participaron en la encuesta de consumidores sobre agua y electricidad.",
-        "Los encuestados señalaron las tarifas altas como una preocupación principal.",
-        "Los residentes también dicen que sus facturas no son claras.",
-        "La encuesta fue organizada por una fundación local dedicada a temas de consumidores."
-      ],
-      "body": [
-        "Una encuesta a consumidores en Bonaire muestra la preocupación de los residentes por el costo y la transparencia de los servicios de agua y electricidad. En total, 627 residentes expresaron su opinión, según el reporte desde Kralendijk.",
-        "Los hallazgos principales son dos. Los residentes se preocupan por el nivel de las tarifas y consideran que las facturas que reciben no son lo bastante claras para entender qué están pagando. El reporte menciona a una fundación local como organizadora, pero su nombre completo aparece cortado en el texto disponible.",
-        "Los costos de los servicios públicos afectan directamente los presupuestos de los hogares y los costos operativos de las empresas de la isla. Las quejas por facturación poco clara pueden aumentar la presión sobre los proveedores y sobre las autoridades que supervisan las tarifas. El texto disponible no incluye cifras detalladas, la respuesta de los proveedores ni medidas de seguimiento. La mayor parte del artículo está tras un muro de pago."
-      ]
-    }
-  },
-  {
     "id": "a907d8b29b7a",
     "slug": "curacao-parliament-asks-government-to-order-independent-technical-probe-of-aqual-a907d8",
     "island": "curacao",
@@ -22744,6 +22753,62 @@
         "El Parlamento de Curazao aprobó el viernes pasado una moción que solicita al Gobierno examinar los medidores inteligentes que Aqualectra ha puesto en marcha. La moción pide una investigación técnica independiente, y no una revisión realizada por la propia empresa.",
         "Aqualectra suministra electricidad y agua a hogares y empresas de la isla, por lo que cualquier duda sobre el funcionamiento de sus medidores afecta directamente a los clientes. El texto disponible no detalla las preocupaciones concretas detrás de la moción ni indica plazos o quién realizaría el estudio.",
         "Una moción es una petición política y no inicia por sí sola la investigación. Ahora el Gobierno debe decidir cómo responder. No hubo más detalles disponibles porque el artículo completo está tras un muro de pago."
+      ]
+    }
+  },
+  {
+    "id": "95205293a339",
+    "slug": "bonaire-consumer-survey-finds-worry-over-high-water-and-power-tariffs-and-unclea-952052",
+    "island": "bonaire",
+    "topic": "economy",
+    "published_at": "2026-12-07T08:00:00.000Z",
+    "source_id": "extra",
+    "source_name": "Extra",
+    "source_url": "https://extra.cw/preokupashon-relashona-ku-tarifa-haltu-i-kuenta-ku-falta-di-klaridat",
+    "also_covered": [],
+    "en": {
+      "title": "Bonaire consumer survey finds worry over high water and power tariffs and unclear bills",
+      "standfirst": "A consumer survey on water and electricity on Bonaire drew 627 residents. Their main concerns were high tariffs and bills that are hard to understand.",
+      "keypoints": [
+        "627 residents took part in the consumer survey on water and electricity.",
+        "Respondents raised high tariffs as a main concern.",
+        "Residents also said their bills lack clarity.",
+        "The survey was organised by a local foundation that works on consumer issues."
+      ],
+      "body": [
+        "A survey of consumers on Bonaire has recorded public concern about the cost and transparency of water and electricity services. A total of 627 residents gave their views, according to the report from Kralendijk.",
+        "The headline findings are twofold. Residents are worried about tariff levels, and they say the bills they receive are not clear enough for them to understand what they are paying for. The report names a local foundation as the organiser. Its full name is cut off in the available text.",
+        "Utility costs weigh directly on household budgets and on the running costs of businesses on the island. Complaints about unclear billing may add to pressure on the utility providers and on the authorities that oversee tariffs. The available text does not give detailed figures, the providers' response or any planned follow-up. Most of the article is behind a paywall."
+      ]
+    },
+    "nl": {
+      "title": "Enquête op Bonaire toont zorgen over hoge water- en stroomtarieven en onduidelijke rekeningen",
+      "standfirst": "Een consumentenenquête over water en elektriciteit op Bonaire trok 627 deelnemers. Hun belangrijkste zorgen zijn hoge tarieven en rekeningen die onduidelijk zijn.",
+      "keypoints": [
+        "627 inwoners deden mee aan de consumentenenquête over water en elektriciteit.",
+        "Respondenten noemden hoge tarieven als belangrijke zorg.",
+        "Inwoners zeggen ook dat hun rekeningen onduidelijk zijn.",
+        "De enquête is georganiseerd door een lokale stichting die zich met consumentenzaken bezighoudt."
+      ],
+      "body": [
+        "Uit een consumentenenquête op Bonaire blijkt dat inwoners zich zorgen maken over de kosten en de transparantie van water en elektriciteit. In totaal lieten 627 inwoners van zich horen, meldt het bericht uit Kralendijk.",
+        "De uitkomsten zijn tweeledig. Inwoners maken zich zorgen over het niveau van de tarieven. Ook vinden ze de rekeningen die ze ontvangen niet duidelijk genoeg om te begrijpen waarvoor ze betalen. Het bericht noemt een lokale stichting als organisator. De volledige naam is in de beschikbare tekst afgekapt.",
+        "Nutskosten drukken direct op huishoudbudgetten en op de bedrijfskosten van bedrijven op het eiland. Klachten over onduidelijke facturering kunnen de druk op de nutsbedrijven en op de toezichthouders op de tarieven vergroten. De beschikbare tekst bevat geen gedetailleerde cijfers, geen reactie van de leveranciers en geen aangekondigd vervolg. Het grootste deel van het artikel staat achter een betaalmuur."
+      ]
+    },
+    "es": {
+      "title": "Encuesta en Bonaire revela preocupación por tarifas altas de agua y electricidad y facturas poco claras",
+      "standfirst": "Una encuesta a consumidores sobre agua y electricidad en Bonaire reunió a 627 residentes. Sus principales preocupaciones son las tarifas altas y las facturas poco claras.",
+      "keypoints": [
+        "627 residentes participaron en la encuesta de consumidores sobre agua y electricidad.",
+        "Los encuestados señalaron las tarifas altas como una preocupación principal.",
+        "Los residentes también dicen que sus facturas no son claras.",
+        "La encuesta fue organizada por una fundación local dedicada a temas de consumidores."
+      ],
+      "body": [
+        "Una encuesta a consumidores en Bonaire muestra la preocupación de los residentes por el costo y la transparencia de los servicios de agua y electricidad. En total, 627 residentes expresaron su opinión, según el reporte desde Kralendijk.",
+        "Los hallazgos principales son dos. Los residentes se preocupan por el nivel de las tarifas y consideran que las facturas que reciben no son lo bastante claras para entender qué están pagando. El reporte menciona a una fundación local como organizadora, pero su nombre completo aparece cortado en el texto disponible.",
+        "Los costos de los servicios públicos afectan directamente los presupuestos de los hogares y los costos operativos de las empresas de la isla. Las quejas por facturación poco clara pueden aumentar la presión sobre los proveedores y sobre las autoridades que supervisan las tarifas. El texto disponible no incluye cifras detalladas, la respuesta de los proveedores ni medidas de seguimiento. La mayor parte del artículo está tras un muro de pago."
       ]
     }
   },
@@ -22923,127 +22988,6 @@
         "El ministro de Vivienda, Infraestructura, Servicios Internos y Telecomunicaciones, Rene Herdé, dijo que la reforma busca evitar que los departamentos trabajen en sentido contrario o repitan tareas. Señaló la falta de comunicación y de intercambio de información como problemas que la nueva estructura debe atender.",
         "La modernización es central. El Gobierno quiere renovar computadoras, software y material digital, y mejorar los procedimientos internos, para atender mejor a residentes y usuarios.",
         "Según Herdé, los siguientes pasos para poner en marcha la estructura comenzarán en enero de 2027. En ese momento el Gobierno publicará oficialmente las vacantes e invitará a las personas interesadas y calificadas a postularse. La fuente no ofrece cifras sobre costos ni sobre el tamaño del personal."
-      ]
-    }
-  },
-  {
-    "id": "e9e8dbcc1b10",
-    "slug": "aruba-passes-afl-500-monthly-allowance-for-parents-of-children-needing-intensive-e9e8db",
-    "island": "aruba",
-    "topic": "politics",
-    "published_at": "2026-12-06T23:30:00.000Z",
-    "source_id": "24ora",
-    "source_name": "24ora",
-    "source_url": "https://24ora.com/dennerich-kelly-ta-cuestiona-moral-dobel-di-lider-di-oposicion/",
-    "also_covered": [
-      "https://diario.aw/categories/noticia/politica/parlamentario-kelly-di-avp-ta-cuestiona-moral-dobel-di-lider-di-oposicion",
-      "https://24ora.com/jennifer-arends-reyes-avp-mayornan-por-solicita-sosten-di-500-florin-desde-1-di-januari/",
-      "https://diario.aw/categories/noticia/politica/gobierno-ta-destina-cerca-di-afl-4-miyon-pa-sostene-mayornan-di-muchanan-cu-necesidad-intensivo-di-cuido"
-    ],
-    "en": {
-      "title": "Aruba passes Afl. 500 monthly allowance for parents of children needing intensive care",
-      "standfirst": "Parliament has approved a national ordinance giving parents of children under 18 who need intensive care a monthly payment of Afl. 500. AVP MP Dennerich Kelly also pressed the government and AZV for clarity on the hospital's finances.",
-      "keypoints": [
-        "The new law provides Afl. 500 a month to parents of under-18s needing intensive care.",
-        "Kelly says all MPs present voted in favour except opposition leader Evelyn Wever-Croes (MEP).",
-        "He says the hospital has warned since 2013 that its funding is insufficient and asks what the previous government did from 2017.",
-        "He wants clarity on unpaid bills for visitors and undocumented patients, and on collection efforts before AZV covers them."
-      ],
-      "body": [
-        "Parliament has approved a national ordinance introducing a monthly financial contribution of Afl. 500 for parents of children under 18 who need intensive care. AVP MP Dennerich Kelly welcomed the vote and said every MP present backed it except opposition leader Evelyn Wever-Croes of MEP. He argued that many of these families lose part of their income when care limits their working hours, while monthly costs stay the same.",
-        "Kelly also commented on the hospital's financial position. He said documents show the hospital has warned since 2013 that its funding falls short, and asked what steps the previous government took from 2017. He noted that Health Minister Mervin Wyatt Ras is in talks with AZV and the hospital, and that AZV has already given some support.",
-        "Kelly backed the minister's request that the hospital open its books to show where its request for extra support comes from and why the picture changed since early in the year. He also asked about outstanding bills for visitors and undocumented patients, and whether collection was attempted before AZV took over the costs. He said the priority is continuity of patient care and clear agreements between the government, AZV and the hospital."
-      ]
-    },
-    "nl": {
-      "title": "Aruba keurt maandelijkse toelage van Afl. 500 goed voor ouders van kinderen die intensieve zorg nodig hebben",
-      "standfirst": "Het parlement heeft een landsverordening aangenomen die ouders van kinderen onder de 18 met intensieve zorgbehoefte een maandelijkse bijdrage van Afl. 500 geeft. AVP-Statenlid Dennerich Kelly vroeg bovendien om duidelijkheid over de financiën van het ziekenhuis.",
-      "keypoints": [
-        "De nieuwe wet geeft ouders van kinderen onder de 18 met intensieve zorgbehoefte Afl. 500 per maand.",
-        "Volgens Kelly stemden alle aanwezige Statenleden voor, behalve oppositieleider Evelyn Wever-Croes (MEP).",
-        "Hij stelt dat het ziekenhuis sinds 2013 waarschuwt voor te lage financiering en vraagt wat de vorige regering vanaf 2017 deed.",
-        "Hij wil duidelijkheid over openstaande rekeningen van bezoekers en ongedocumenteerden en over de inning voordat AZV de kosten overneemt."
-      ],
-      "body": [
-        "Het parlement heeft een landsverordening aangenomen die een maandelijkse bijdrage van Afl. 500 invoert voor ouders van kinderen onder de 18 die intensieve zorg nodig hebben. AVP-Statenlid Dennerich Kelly verwelkomde de stemming en zei dat alle aanwezige Statenleden voorstemden, behalve oppositieleider Evelyn Wever-Croes van MEP. Volgens hem verliezen veel van deze gezinnen een deel van hun inkomen doordat de zorg hun werkuren beperkt, terwijl de maandelijkse lasten gelijk blijven.",
-        "Kelly ging ook in op de financiële positie van het ziekenhuis. Volgens hem blijkt uit documenten dat het ziekenhuis sinds 2013 waarschuwt dat de financiering tekortschiet, en hij vroeg welke stappen de vorige regering vanaf 2017 nam. Minister van Volksgezondheid Mervin Wyatt Ras overlegt met AZV en het ziekenhuis, en AZV heeft al enige steun gegeven.",
-        "Kelly steunde het verzoek van de minister dat het ziekenhuis zijn boeken opent, zodat duidelijk wordt waarop de vraag om extra steun is gebaseerd en waarom het beeld sinds begin dit jaar is veranderd. Ook vroeg hij naar openstaande rekeningen van bezoekers en ongedocumenteerde patiënten en of er is geprobeerd deze te innen voordat AZV de kosten overnam. Prioriteit is volgens hem de continuïteit van zorg en duidelijke afspraken tussen de overheid, AZV en het ziekenhuis."
-      ]
-    },
-    "es": {
-      "title": "Aruba aprueba un aporte mensual de Afl. 500 para padres de menores que requieren cuidado intensivo",
-      "standfirst": "El Parlamento aprobó una ordenanza nacional que otorga un pago mensual de Afl. 500 a padres de menores de 18 años que necesitan cuidado intensivo. El parlamentario del AVP Dennerich Kelly también pidió claridad sobre las finanzas del hospital.",
-      "keypoints": [
-        "La nueva ley da Afl. 500 al mes a padres de menores de 18 años que requieren cuidado intensivo.",
-        "Según Kelly, todos los parlamentarios presentes votaron a favor, salvo la líder opositora Evelyn Wever-Croes (MEP).",
-        "Afirma que el hospital advierte desde 2013 que su financiamiento no alcanza y pregunta qué hizo el gobierno anterior desde 2017.",
-        "Pide claridad sobre las cuentas pendientes de visitantes e indocumentados y sobre su cobro antes de que AZV asuma los gastos."
-      ],
-      "body": [
-        "El Parlamento aprobó una ordenanza nacional que introduce un aporte financiero mensual de Afl. 500 para padres de menores de 18 años que necesitan cuidado intensivo. El parlamentario del AVP Dennerich Kelly celebró la votación y dijo que todos los presentes votaron a favor, salvo la líder de la oposición, Evelyn Wever-Croes, del MEP. Según él, muchas de estas familias pierden parte de sus ingresos porque el cuidado limita sus horas de trabajo, mientras los gastos mensuales siguen iguales.",
-        "Kelly también se refirió a la situación financiera del hospital. Dijo que los documentos muestran que el hospital advierte desde 2013 que su financiamiento es insuficiente, y preguntó qué medidas tomó el gobierno anterior desde 2017. Señaló que el ministro de Salud, Mervin Wyatt Ras, conversa con AZV y el hospital, y que AZV ya brindó cierto apoyo.",
-        "Kelly respaldó la petición del ministro de que el hospital abra sus libros para aclarar en qué se basa su solicitud de apoyo adicional y por qué el panorama cambió desde comienzos de año. También preguntó por las cuentas pendientes de visitantes y pacientes indocumentados, y si se intentó cobrarlas antes de que AZV asumiera los gastos. Su prioridad, dijo, es la continuidad de la atención y acuerdos claros entre el gobierno, AZV y el hospital."
-      ]
-    }
-  },
-  {
-    "id": "ed008c713b98",
-    "slug": "aruba-lifts-public-investment-fund-to-awg-98-8-million-after-second-2026-supplem-ed008c",
-    "island": "aruba",
-    "topic": "economy",
-    "published_at": "2026-12-06T23:17:14.000Z",
-    "source_id": "24ora",
-    "source_name": "24ora",
-    "source_url": "https://24ora.com/minister-geoffrey-wever-aiof-ta-conta-cu-awg-988-miyon-pa-inversion-publico/",
-    "also_covered": [
-      "https://diario.aw/categories/noticia/general/segundo-cambio-di-presupuesto-2026-ta-cumpli-cu-ley",
-      "https://extra.cw/aiof-ta-conta-cu-afl-988-miyon-pa-inversion-publico",
-      "https://noticiacla.com/news/42938",
-      "https://diario.aw/categories/noticia/general/aiof-ta-conta-cu-afl-98-8-miyon-pa-inversion-publico"
-    ],
-    "en": {
-      "title": "Aruba lifts public investment fund to AWG 98.8 million after second 2026 supplementary budget",
-      "standfirst": "Parliament's approval of the second 2026 supplementary budget adds AWG 63 million to Aruba's General Investment and Development Fund (AIOF). Finance Minister Geoffrey Wever says the fund now holds AWG 98.8 million for public investment.",
-      "keypoints": [
-        "AIOF financing rises by AWG 63 million to a total of AWG 98.8 million.",
-        "AWG 52 million comes from budget windfalls under the LAft rule that splits them between debt repayment and investment.",
-        "The approved 2026-2027 programme is AWG 59.5 million, leaving AWG 39.3 million of extra room for future projects.",
-        "The projected 2026 result still improves to AWG 139.5 million, or 1.7% of GDP."
-      ],
-      "body": [
-        "The second 2026 supplementary budget gives AIOF an extra AWG 63 million. The fund was set up in 2025 with AWG 33.3 million and received a further AWG 2.6 million in the first 2026 supplementary budget. The latest round includes AWG 11 million for renovating Arubahuis, the MFA in San Nicolas, the fire brigade's Post Oscar and urgent repairs at the Aruba correctional institute (KIA).",
-        "The other AWG 52 million comes from budget windfalls. AWG 15.8 million sits in the second supplementary budget and AWG 36.2 million was added through a Nota van Wijziging approved during the budget debate on 3 December 2026. Under the LAft windfall rule, half of such windfalls go to repaying national debt and half to public investment.",
-        "The approved 2026-2027 AIOF programme covers infrastructure, urban renewal, education, digitalisation, the primary sector and public services. Wever says the fund lets the government plan investment over several years. Despite the extra transfers, the projected 2026 result improves to AWG 139.5 million."
-      ]
-    },
-    "nl": {
-      "title": "Aruba verhoogt investeringsfonds naar AWG 98,8 miljoen na tweede suppletoire begroting 2026",
-      "standfirst": "Door goedkeuring van de tweede suppletoire begroting 2026 krijgt het Algemeen Investerings- en Ontwikkelingsfonds (AIOF) van Aruba AWG 63 miljoen extra. Minister van Financiën Geoffrey Wever zegt dat het fonds nu AWG 98,8 miljoen voor publieke investeringen heeft.",
-      "keypoints": [
-        "De financiering van het AIOF stijgt met AWG 63 miljoen naar in totaal AWG 98,8 miljoen.",
-        "AWG 52 miljoen komt uit meevallers, op basis van de LAft-regel die die verdeelt over schuldaflossing en investeringen.",
-        "Het goedgekeurde programma 2026-2027 bedraagt AWG 59,5 miljoen, waardoor AWG 39,3 miljoen extra ruimte overblijft voor toekomstige projecten.",
-        "Het geraamde resultaat over 2026 verbetert toch naar AWG 139,5 miljoen, oftewel 1,7% van het bbp."
-      ],
-      "body": [
-        "De tweede suppletoire begroting 2026 geeft het AIOF AWG 63 miljoen extra. Het fonds startte in 2025 met AWG 33,3 miljoen en kreeg in de eerste suppletoire begroting van 2026 nog AWG 2,6 miljoen erbij. De nieuwste ronde omvat AWG 11 miljoen voor de renovatie van Arubahuis, het MFA in San Nicolas en Post Oscar van de brandweer, en voor dringende reparaties aan het Korrektie Instituut Aruba (KIA).",
-        "De overige AWG 52 miljoen komt uit meevallers. AWG 15,8 miljoen staat in de tweede suppletoire begroting en AWG 36,2 miljoen is toegevoegd via een Nota van Wijziging die tijdens de begrotingsbehandeling op 3 december 2026 is goedgekeurd. Volgens de LAft-regel voor meevallers gaat de helft naar aflossing van de landsschuld en de helft naar publieke investeringen.",
-        "Het goedgekeurde AIOF-programma 2026-2027 omvat infrastructuur, stedelijke vernieuwing, onderwijs, digitalisering, de primaire sector en publieke dienstverlening. Volgens Wever kan de overheid met het fonds meerjarig investeren. Ondanks de extra overdrachten verbetert het geraamde resultaat over 2026 naar AWG 139,5 miljoen."
-      ]
-    },
-    "es": {
-      "title": "Aruba eleva su fondo de inversión pública a AWG 98,8 millones tras el segundo presupuesto suplementario de 2026",
-      "standfirst": "Con la aprobación del segundo presupuesto suplementario de 2026, el Fondo General de Inversión y Desarrollo (AIOF) de Aruba recibe AWG 63 millones adicionales. El ministro de Finanzas, Geoffrey Wever, indica que el fondo cuenta ahora con AWG 98,8 millones para inversión pública.",
-      "keypoints": [
-        "El financiamiento del AIOF sube AWG 63 millones, hasta un total de AWG 98,8 millones.",
-        "AWG 52 millones provienen de excedentes presupuestarios, según la regla de la LAft que los reparte entre pago de deuda e inversión.",
-        "El programa aprobado para 2026-2027 es de AWG 59,5 millones, lo que deja AWG 39,3 millones de margen adicional para futuros proyectos.",
-        "El resultado proyectado de 2026 mejora igualmente a AWG 139,5 millones, el 1,7% del PIB."
-      ],
-      "body": [
-        "El segundo presupuesto suplementario de 2026 otorga al AIOF AWG 63 millones adicionales. El fondo arrancó en 2025 con AWG 33,3 millones y recibió otros AWG 2,6 millones en el primer suplementario de 2026. La nueva ronda incluye AWG 11 millones para renovar Arubahuis, el MFA de San Nicolás y el Post Oscar de los bomberos, además de reparaciones urgentes en el Instituto Correccional de Aruba (KIA).",
-        "Los otros AWG 52 millones provienen de excedentes. AWG 15,8 millones figuran en el segundo suplementario y AWG 36,2 millones se añadieron mediante una Nota de Modificación aprobada durante el debate presupuestario del 3 de diciembre de 2026. Según la regla de excedentes de la LAft, la mitad se destina a pagar deuda nacional y la otra mitad a inversión pública.",
-        "El programa aprobado del AIOF para 2026-2027 abarca infraestructura, renovación urbana, educación, digitalización, el sector primario y los servicios públicos. Wever afirma que el fondo permite planificar inversiones a varios años. Pese a los aportes adicionales, el resultado proyectado de 2026 mejora a AWG 139,5 millones."
       ]
     }
   }
