@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:34:45.854Z",
+  "updated_at": "2026-12-24T17:27:26.302Z",
   "items": [
     {
       "id": "usd-eur",
@@ -11,10 +11,10 @@
       "url": "https://www.ecb.europa.eu",
       "note_en": null,
       "note_nl": null,
-      "value": "0.936",
-      "period": "2026-12-23",
+      "value": "0.935",
+      "period": "2026-12-24",
       "change": null,
-      "updated_at": "2026-12-23T17:34:45.854Z"
+      "updated_at": "2026-12-24T17:27:26.302Z"
     },
     {
       "id": "eur-awg",
@@ -26,10 +26,10 @@
       "url": "https://www.cbaruba.org",
       "note_en": null,
       "note_nl": null,
-      "value": "1.911",
-      "period": "2026-12-23",
+      "value": "1.914",
+      "period": "2026-12-24",
       "change": null,
-      "updated_at": "2026-12-23T17:34:45.854Z"
+      "updated_at": "2026-12-24T17:27:26.302Z"
     },
     {
       "id": "usd-cop",
@@ -41,10 +41,10 @@
       "url": "https://www.exchangerate-api.com",
       "note_en": null,
       "note_nl": null,
-      "value": "3,446",
-      "period": "2026-12-23",
+      "value": "3,480",
+      "period": "2026-12-24",
       "change": null,
-      "updated_at": "2026-12-23T17:34:45.854Z"
+      "updated_at": "2026-12-24T17:27:26.302Z"
     },
     {
       "id": "brent",
@@ -56,10 +56,10 @@
       "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
       "note_en": null,
       "note_nl": null,
-      "value": "83.33",
-      "period": "2026-12-15",
+      "value": "93.05",
+      "period": "2026-12-22",
       "change": null,
-      "updated_at": "2026-12-23T17:34:45.854Z"
+      "updated_at": "2026-12-24T17:27:26.302Z"
     },
     {
       "id": "cpi-aw",
@@ -103,7 +103,7 @@
       "value": "+16.2",
       "period": "Oct 2026",
       "change": null,
-      "updated_at": "2026-12-23T17:34:45.854Z"
+      "updated_at": "2026-12-24T17:27:26.302Z"
     },
     {
       "id": "arrivals-cw",
@@ -118,7 +118,7 @@
       "value": "+11.7",
       "period": "Oct 2026",
       "change": null,
-      "updated_at": "2026-12-23T17:34:45.854Z"
+      "updated_at": "2026-12-24T17:27:26.302Z"
     },
     {
       "id": "fuel-aw",
